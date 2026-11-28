@@ -1,0 +1,30 @@
+{
+ "unit": "USD billions",
+ "candidates": [],
+ "points": [
+  {
+   "y": 2021,
+   "v": 2.6,
+   "src": "Chainalysis via Nasdaq",
+   "u": false
+  },
+  {
+   "y": 2022,
+   "v": 1.3,
+   "src": "Chainalysis via Nasdaq",
+   "u": false
+  },
+  {
+   "y": 2024,
+   "v": 2.0,
+   "src": "Chainalysis 2025 report",
+   "u": false
+  },
+  {
+   "y": 2025,
+   "v": 2.6,
+   "src": "Chainalysis 2026 report",
+   "u": false
+  }
+ ]
+}
