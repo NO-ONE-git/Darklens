@@ -248,8 +248,33 @@ function stats(){var el=document.getElementById('stats');if(!el)return;if(BS&&BS
 if(l)h+='<div class="card"><div class="big">LATEST</div><div>'+esc(l.h)+'</div><div class="src">'+esc(l.s)+' &middot; '+mon(l.d)+'</div></div>';
 PICK.forEach(function(x){h+='<div class="card"><div class="big">'+esc(x[0])+'</div><div>'+esc(x[1])+'</div><div class="src">'+esc(x[2])+'</div></div>'});
 el.innerHTML=h}
+function drawMoney(P){
+P=P.slice().sort(function(a,b){return a.y-b.y});if(!P.length)return;
+var n=P.length,y0=P[0].y,y1=P[n-1].y,mx=0,i,c;P.forEach(function(p){if(p.v>mx)mx=p.v});mx*=1.12;var R=170/mx;
+var YE=Math.max(y1,2029);function X(y){return 50+(y-y0)/((YE-y0)||1)*440}
+function Y(v){return 210-v*R}
+var st=mx<=4?1:mx<=10?2:5,g='',s='',d='',miss=[],fut=[],fy='';for(var yy=y1+1;yy<=YE;yy++){fut.push(yy);fy+='<line x1="'+X(yy)+'" y1="60" x2="'+X(yy)+'" y2="210" stroke="var(--bd)" stroke-dasharray="2 5"/><text x="'+X(yy)+'" y="232" text-anchor="middle" style="opacity:.5">'+yy+'</text><text x="'+X(yy)+'" y="140" text-anchor="middle" style="opacity:.45">?</text>'}
+for(var v=st;v<mx;v+=st)g+='<line x1="50" x2="500" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="var(--bd)" stroke-dasharray="3 4"/><text x="8" y="'+(Y(v)+4)+'">$'+v+'B</text>';
+for(i=1;i<n;i++){var a=P[i-1],b=P[i],up=b.v>=a.v,gap=b.y-a.y>1,pc=Math.round((b.v/a.v-1)*100);c=up?'var(--new)':'var(--seiz)';
+s+='<line x1="'+X(a.y)+'" y1="'+Y(a.v)+'" x2="'+X(b.y)+'" y2="'+Y(b.v)+'" stroke="'+c+'" stroke-width="3" stroke-linecap="round"'+(gap?' stroke-dasharray="8 6"':'')+'/>';
+s+='<text x="'+((X(a.y)+X(b.y))/2)+'" y="'+(((Y(a.v)+Y(b.v))/2)-14)+'" text-anchor="middle" font-weight="700" style="fill:'+c+'">'+(up?'\u25b2 +':'\u25bc ')+pc+'%</text>';
+for(var m=a.y+1;m<b.y;m++)miss.push(m)}
+P.forEach(function(p,i){c=i==0?'var(--ac)':(p.v>=P[i-1].v?'var(--new)':'var(--seiz)');var x=X(p.y),y=Y(p.v);
+d+='<circle cx="'+x+'" cy="'+y+'" r="6" fill="'+(p.u?'var(--bg)':c)+'" stroke="'+c+'" stroke-width="3"/><text x="'+x+'" y="'+(y-12)+'" text-anchor="middle" font-weight="700">$'+p.v.toFixed(1)+'B'+(p.u?'*':'')+'</text><text x="'+x+'" y="232" text-anchor="middle">'+p.y+'</text>'});
+document.getElementById('chart').innerHTML=g+fy+s+d+'<line x1="20" x2="510" y1="210" y2="210" stroke="var(--bd)"/>';
+var slots=YE-y0+1,sp=440/slots,bw=Math.min(60,Math.floor(sp)-8),bs='',k,pt;
+for(k=0;k<slots;k++){var yr=y0+k,x=40+k*sp+(sp-bw)/2;pt=null;P.forEach(function(q){if(q.y==yr)pt=q});
+if(pt){var h=pt.v*R;bs+='<rect x="'+x+'" y="'+(210-h)+'" width="'+bw+'" height="'+h+'" rx="6" fill="var(--ac)" fill-opacity="'+(pt.u?.45:1)+'"/><text x="'+(x+bw/2)+'" y="'+(202-h)+'" text-anchor="middle" font-weight="700">$'+pt.v.toFixed(1)+'B'+(pt.u?'*':'')+'</text><text x="'+(x+bw/2)+'" y="232" text-anchor="middle">'+yr+'</text>'}
+else{bs+='<rect x="'+x+'" y="186" width="'+bw+'" height="24" rx="4" fill="none" stroke="var(--bd)" stroke-dasharray="3 3"/><text x="'+(x+bw/2)+'" y="202" text-anchor="middle" style="opacity:.5">?</text><text x="'+(x+bw/2)+'" y="232" text-anchor="middle" style="opacity:.5">'+yr+'</text>'}}
+document.getElementById('bars').innerHTML=bs+'<line x1="20" x2="510" y1="210" y2="210" stroke="var(--bd)"/>';
+var L2=P[n-1],pv=n>1?P[n-2]:null,t=document.getElementById('tick');
+if(t)t.innerHTML=pv?'<b class="'+(L2.v>=pv.v?'t-New':'t-Crash')+'">'+(L2.v>=pv.v?'\u25b2 +':'\u25bc ')+Math.round((L2.v/pv.v-1)*100)+'% vs '+pv.y+'</b> \u00b7 $'+L2.v.toFixed(1)+'B in '+L2.y:'$'+L2.v.toFixed(1)+'B in '+L2.y;
+var note=document.getElementById('mnote');if(!note){note=document.createElement('div');note.id='mnote';note.className='src';document.getElementById('chart').parentNode.appendChild(note)}
+note.textContent=(fut.length?'Awaiting data: '+fut.join(', ')+'. Annual figures are published after the year ends, and nothing here is a prediction. ':'')+(miss.length?'No confirmed figure for: '+miss.join(', ')+'. ':'')+(P.some(function(p){return p.u})?'* hollow dot or faded bar = added by the bot from a trusted source, not yet confirmed. ':'')+'Chart data comes from money.json, kept by the bot.'}
 function refreshAll(){rf();render();banner();stats()}
 stats();
+drawMoney([{y:2021,v:2.6},{y:2022,v:1.3},{y:2024,v:2.0},{y:2025,v:2.6}]);
+fetch('money.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(!d||!Array.isArray(d.points))return;var P=d.points.filter(function(p){return p&&Number.isInteger(p.y)&&p.y>2000&&p.y<2100&&typeof p.v=='number'&&p.v>0&&p.v<1000}).map(function(p){return{y:p.y,v:p.v,u:!!p.u}});if(P.length)drawMoney(P)}).catch(function(){});
 fetch('stats.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(!d||!Array.isArray(d.cards))return;BS=d.cards.slice(0,4).map(function(c){return[String(c.big||''),String(c.text||''),String(c.src||'')]});stats()}).catch(function(){});
 function banner(){var n=L.concat(B).filter(isNew).length,b=document.getElementById("banner");if(!n){b.style.display="none";return}b.style.display="block";b.innerHTML='<b>'+n+' new update'+(n>1?'s':'')+'</b> since you were last here. <button id="mk" style="font:inherit;margin-left:8px;padding:3px 10px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer">Mark as read</button>';document.getElementById("mk").onclick=function(){seen=Date.now();try{localStorage.setItem("dl_seen",String(seen))}catch(e){}refreshAll()}}
 var ready=false,dk=null;

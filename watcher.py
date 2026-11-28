@@ -32,6 +32,14 @@ KEYWORDS = [
 SEEN_FILE = "seen.json"
 FEED_FILE = "feed.json"
 STATS_FILE = "stats.json"
+MONEY_FILE = "money.json"
+# Money figures are only added to the charts automatically from these sources.
+TRUSTED = ("Chainalysis",)
+MONEY_RE = re.compile(r"(?:darknet|dark web)[^.]{0,140}?\$\s?(\d[\d,.]*)\s?(billion|million|B|M)\b", re.I)
+YEAR_RE = re.compile(r"\b(20[12]\d)\b")
+# Sentences with these words are forecasts or partial-year figures: never added automatically.
+NOT_FINAL = ("forecast", "projected", "projection", "expected to", "will reach", "predict",
+             "so far", "first half", "year-to-date", "ytd", "h1 ", "q1", "q2", "q3", "by 20")
 MAX_ALERTS_PER_RUN = 10
 MAX_FEED_ITEMS = 100
 MAX_AI_PER_RUN = 10
@@ -178,6 +186,33 @@ def build_stats(feed, now_ms, now_dt):
     return cards
 
 
+def find_money(title, summary):
+    """Look for a dollar amount about the dark web in one sentence, with a year if present."""
+    for sent in re.split(r"(?<=[.!?])\s+", title + ". " + summary):
+        m = MONEY_RE.search(sent)
+        if not m:
+            continue
+        try:
+            num = float(m.group(1).replace(",", "").rstrip("."))
+        except ValueError:
+            continue
+        v = num if m.group(2).lower() in ("billion", "b") else num / 1000
+        years = YEAR_RE.findall(sent)
+        low = sent.lower()
+        return {"v": round(v, 2), "y": int(years[-1]) if years else None, "sentence": sent[:240],
+                "final": not any(k in low for k in NOT_FINAL)}
+    return None
+
+
+def default_money():
+    return {"unit": "USD billions", "candidates": [], "points": [
+        {"y": 2021, "v": 2.6, "src": "Chainalysis via Nasdaq", "u": False},
+        {"y": 2022, "v": 1.3, "src": "Chainalysis via Nasdaq", "u": False},
+        {"y": 2024, "v": 2.0, "src": "Chainalysis 2025 report", "u": False},
+        {"y": 2025, "v": 2.6, "src": "Chainalysis 2026 report", "u": False},
+    ]}
+
+
 def load_json(path, default):
     try:
         with open(path, encoding="utf-8") as f:
@@ -251,6 +286,34 @@ def main():
 
     with open(FEED_FILE, "w", encoding="utf-8") as f:
         json.dump(feed, f, ensure_ascii=False, indent=1)
+    # Money charts: the bot spots dollar figures and keeps money.json
+    money = load_json(MONEY_FILE, None)
+    if not isinstance(money, dict) or not isinstance(money.get("points"), list):
+        money = default_money()
+    years = {p.get("y") for p in money["points"]}
+    cands = money.setdefault("candidates", [])
+    for name, title, link, summary in found:
+        hit = find_money(title, summary)
+        if not hit:
+            continue
+        if name in TRUSTED and hit["y"] and hit["final"] and hit["y"] <= datetime.now(timezone.utc).year \
+                and hit["y"] not in years:
+            money["points"].append({"y": hit["y"], "v": hit["v"], "src": f"{name} (added by bot)",
+                                    "u": True, "l": link})
+            years.add(hit["y"])
+            status = "Added to the money charts as UNCONFIRMED (hollow dot). Please check the source."
+        elif link not in {c.get("l") for c in cands}:
+            cands.append({"v": hit["v"], "y": hit["y"], "s": name, "l": link, "t": title})
+            status = "NOT added to the charts. Please check it."
+        else:
+            continue
+        if not first_run:
+            send(token, chat_id, f"Money figure spotted: ${hit['v']}B\n{hit['sentence']}\n"
+                                 f"Source: {name}\n{link}\n\n{status}")
+    money["candidates"] = cands[-30:]
+    with open(MONEY_FILE, "w", encoding="utf-8") as f:
+        json.dump(money, f, ensure_ascii=False, indent=1)
+
     with open(STATS_FILE, "w", encoding="utf-8") as f:
         json.dump({"updated": ts, "cards": build_stats(feed, ts, now)}, f, ensure_ascii=False, indent=1)
     with open(SEEN_FILE, "w", encoding="utf-8") as f:
