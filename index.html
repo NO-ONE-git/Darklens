@@ -86,6 +86,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:98;bac
 <div class="card"><div class="big">TorZon</div><div>Named the dominant Western-facing market after Abacus vanished</div><div class="src">Chainalysis, 2026</div></div>
 </div>
 <h2>What’s new</h2><div id="feed"></div>
+<h2>Live from the bot</h2><p class="mut" id="botmeta">Stories found automatically from public news feeds, checked about every 30 minutes. Headlines link to the original source.</p><div id="botfeed"></div>
 <p><a href="#timeline">See the full timeline →</a></p></section>
 
 <section id="timeline"><h1>Timeline</h1>
@@ -218,6 +219,14 @@ N.forEach(function(q,i){var p=pr(q[0],q[1],R,a,b);if(p[2]<=0)return;var s=7+3*Ma
 gsize();addEventListener('resize',gsize);
 if(rm){for(var i=0;i<40;i++)rain();gdraw(0)}else{var last=0;(function frame(t){requestAnimationFrame(frame);if(document.hidden)return;ang+=.004+(M.on?(M.x/innerWidth-.5)*.01:0);if(M.on)tl+=((.3+(M.y/innerHeight-.5)*.6)-tl)*.05;if(t-last>45){last=t;rain()}gdraw(t)})(0)}
 })();
+(function(){var bf=document.getElementById('botfeed');if(!bf)return;
+function ok(u){return /^https?:\/\//.test(u||'')}
+fetch('feed.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(a){
+if(!Array.isArray(a)||!a.length){bf.innerHTML='<p class="mut">No stories from the bot yet.</p>';return}
+var day=864e5,now=Date.now();
+bf.innerHTML=a.slice(0,15).map(function(e){var nw=e.ts&&now-e.ts<day;
+return '<div class="ev"><span class="tag t-Report">BOT</span> <span class="d">'+esc(String(e.d||''))+'</span>'+(nw?' <span class="tag t-New">NEW</span>':'')+'<h3>'+(ok(e.l)?'<a href="'+ak(e.l)+'" rel="noopener" target="_blank" style="color:inherit">'+esc(String(e.t||''))+'</a>':esc(String(e.t||'')))+'</h3><div class="src">Source: '+esc(String(e.s||''))+'</div></div>'}).join('')
+}).catch(function(){bf.innerHTML='<p class="mut">The bot feed is not available here yet.</p>'})})();
 function refreshAll(){rf();render();banner()}
 function banner(){var n=L.filter(isNew).length,b=document.getElementById("banner");if(!n){b.style.display="none";return}b.style.display="block";b.innerHTML='<b>'+n+' new update'+(n>1?'s':'')+'</b> since you were last here. <button id="mk" style="font:inherit;margin-left:8px;padding:3px 10px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer">Mark as read</button>';document.getElementById("mk").onclick=function(){seen=Date.now();try{localStorage.setItem("dl_seen",String(seen))}catch(e){}refreshAll()}}
 var ready=false,dk=null;

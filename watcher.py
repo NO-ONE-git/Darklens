@@ -1,12 +1,15 @@
-"""DarkLens watcher: reads public news feeds and sends new dark web stories to Telegram.
+"""DarkLens watcher: reads public news feeds, sends new dark web stories to Telegram,
+and saves them to feed.json so the website can show them.
 Uses only Python's standard library. Reads public RSS/Atom feeds only."""
 import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
 
 # Edit this list freely. Open each URL in a browser first to check it works.
 FEEDS = {
@@ -16,7 +19,7 @@ FEEDS = {
     "Chainalysis": "https://www.chainalysis.com/blog/feed/",
 }
 
-# A story is sent only if its title or summary contains one of these (lowercase).
+# A story is kept only if its title or summary contains one of these (lowercase).
 KEYWORDS = [
     "dark web", "darkweb", "darknet", "dark-web", "dark net",
     "underground market", "stolen credentials", "leak site",
@@ -24,7 +27,9 @@ KEYWORDS = [
 ]
 
 SEEN_FILE = "seen.json"
+FEED_FILE = "feed.json"
 MAX_ALERTS_PER_RUN = 10
+MAX_FEED_ITEMS = 100
 ATOM = "{http://www.w3.org/2005/Atom}"
 
 
@@ -69,6 +74,14 @@ def send(token, chat_id, text):
     ).read()
 
 
+def load_json(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return default
+
+
 def main():
     token = os.environ.get("TELEGRAM_TOKEN")
     chat_id = os.environ.get("TELEGRAM_CHAT_ID")
@@ -76,22 +89,28 @@ def main():
         sys.exit("Missing TELEGRAM_TOKEN or TELEGRAM_CHAT_ID")
 
     first_run = not os.path.exists(SEEN_FILE)
-    seen = set()
-    if not first_run:
-        with open(SEEN_FILE, encoding="utf-8") as f:
-            seen = set(json.load(f))
+    seen = set(load_json(SEEN_FILE, []))
+    feed_exists = os.path.exists(FEED_FILE)
+    feed = load_json(FEED_FILE, [])
+    if not isinstance(feed, list):
+        feed = []
 
-    found = []
+    found = []        # new matching stories since the last run
+    matching = []     # every matching story currently in the feeds
     for name, url in FEEDS.items():
         try:
             for uid, title, link, summary in parse(fetch(url)):
+                is_match = matches(title, summary)
+                if is_match:
+                    matching.append((name, title, link))
                 if uid and uid not in seen:
                     seen.add(uid)
-                    if matches(title, summary):
+                    if is_match:
                         found.append((name, title, link))
         except Exception as e:  # one broken feed must not stop the others
             print(f"WARNING: could not read {name}: {e}")
 
+    # Telegram alerts
     if first_run:
         send(token, chat_id, "DarkLens alerts are on. You will get new dark web stories here.")
     else:
@@ -100,9 +119,23 @@ def main():
         if len(found) > MAX_ALERTS_PER_RUN:
             send(token, chat_id, f"...and {len(found) - MAX_ALERTS_PER_RUN} more new stories.")
 
+    # Website feed: the first time, fill it with what is matching now
+    now = datetime.now(timezone.utc)
+    ts = int(time.time() * 1000)
+    to_add = found if feed_exists else matching[:20]
+    known = {item.get("l") for item in feed if isinstance(item, dict)}
+    for name, title, link in to_add:
+        if link and link not in known:
+            known.add(link)
+            feed.insert(0, {"t": title, "s": name, "l": link,
+                            "d": now.strftime("%Y-%m-%d"), "ts": ts})
+    feed = feed[:MAX_FEED_ITEMS]
+
+    with open(FEED_FILE, "w", encoding="utf-8") as f:
+        json.dump(feed, f, ensure_ascii=False, indent=1)
     with open(SEEN_FILE, "w", encoding="utf-8") as f:
         json.dump(sorted(seen)[-3000:], f)
-    print(f"Done. {len(found)} matching new stories.")
+    print(f"Done. {len(found)} new matching stories. Website feed has {len(feed)} items.")
 
 
 if __name__ == "__main__":
