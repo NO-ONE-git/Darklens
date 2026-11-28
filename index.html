@@ -24,7 +24,7 @@ p{margin:8px 0}.mut{color:var(--mut);font-size:14px}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 16px}
 .big{font-size:30px;font-weight:800;letter-spacing:-1px}
 .tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;border:1px solid currentColor}
-.t-New{color:var(--new)}.t-Update{color:var(--upd)}.t-Crash{color:var(--crash)}.t-Seizure{color:var(--seiz)}.t-Report{color:var(--rep)}
+.t-New{color:var(--new)}.t-Update{color:var(--upd)}.t-Crash{color:var(--crash)}.t-Seizure{color:var(--seiz)}.t-Report{color:var(--rep)}.t-Bot{color:var(--ac)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
 .chips button{font:inherit;font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer}
 .chips button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
@@ -51,15 +51,15 @@ header{background:rgba(4,7,10,.75);backdrop-filter:blur(10px);border-bottom-colo
 @keyframes gl{0%{text-shadow:2px 0 #ff2d6f,-2px 0 #00e5ff}50%{text-shadow:-2px 0 #ff2d6f,2px 0 #00e5ff}100%{text-shadow:0 0 14px rgba(0,255,156,.55)}}
 nav a:hover{color:var(--ac)}nav a.on{background:var(--ac);color:#02130c;box-shadow:0 0 16px rgba(0,255,156,.5)}
 .card,.note,.more{background:var(--card);backdrop-filter:blur(8px);border:1px solid var(--bd);box-shadow:0 10px 30px rgba(0,0,0,.45)}
-.card,details.ev{transform-style:preserve-3d;transition:transform .15s ease-out,box-shadow .2s,border-color .2s;will-change:transform}
+.card,details.ev,div.ev{transform-style:preserve-3d;transition:transform .15s ease-out,box-shadow .2s,border-color .2s;will-change:transform}
 .card:hover{border-color:var(--ac);box-shadow:0 0 22px rgba(0,255,156,.22),0 14px 36px rgba(0,0,0,.55)}
 .grid,#tl,#feed{perspective:900px}
 .big{color:var(--ac);text-shadow:0 0 18px rgba(0,255,156,.45)}
 h1{font-size:clamp(26px,5vw,40px)}
 .chips button{background:rgba(8,20,18,.7)}.chips button.on{background:var(--ac);color:#02130c}
 input[type=search]{background:rgba(8,20,18,.8);border-color:var(--bd);color:var(--tx)}
-details.ev{border-left:3px solid var(--ac);padding:10px 12px;margin:12px 0;background:rgba(8,20,18,.55);border-radius:0 12px 12px 0;backdrop-filter:blur(6px)}
-details.ev:hover{box-shadow:0 0 18px rgba(0,255,156,.18)}
+div.ev,details.ev{border-left:3px solid var(--ac);padding:10px 12px;margin:12px 0;background:rgba(8,20,18,.55);border-radius:0 12px 12px 0;backdrop-filter:blur(6px)}
+div.ev:hover,details.ev:hover{box-shadow:0 0 18px rgba(0,255,156,.18)}
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:8px;align-items:center;margin:4px 0 8px}
 @media(max-width:640px){.hero{grid-template-columns:1fr}}
 #globe{width:100%;aspect-ratio:1/1;max-height:340px;display:block}
@@ -86,7 +86,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:98;bac
 <div class="card"><div class="big">TorZon</div><div>Named the dominant Western-facing market after Abacus vanished</div><div class="src">Chainalysis, 2026</div></div>
 </div>
 <h2>What’s new</h2><div id="feed"></div>
-<h2>Live from the bot</h2><p class="mut" id="botmeta">Stories found automatically from public news feeds, checked about every 30 minutes. Headlines link to the original source.</p><div id="botfeed"></div>
+<p class="note"><span class="tag t-Bot">BOT</span> stories are found automatically by the DarkLens bot from public news feeds, about every 30 minutes. Other tags are hand-checked entries with explanations. Every story shows its source.</p>
 <p><a href="#timeline">See the full timeline →</a></p></section>
 
 <section id="timeline"><h1>Timeline</h1>
@@ -144,7 +144,14 @@ var E=[
 {d:"2025-05-22",t:"Seizure",h:"Operation RapTOR: 270 arrests",b:"Infrastructure from Nemesis, Tor2Door, Bohemia and Kingdom markets seized, with record JCODE seizures.",s:"US ICE"},
 {d:"2025-02-01",t:"Update",h:"Kraken market leads 2024 revenue",b:"Kraken received about $737M on-chain in 2024, up 68%, overtaking Mega as the top market by revenue.",s:"Chainalysis 2025 report via KoinX"},
 {d:"2022-10-01",t:"Crash",h:"Brain Dumps stolen-card shop collapses",b:"The biggest stolen banking data shop of 2022 saw revenue fall almost to zero in October, for unknown reasons.",s:"Chainalysis via Nasdaq"},
-{d:"2022-04-01",t:"Seizure",h:"Hydra seized by US and German authorities",b:"Hydra held over 75% of market revenue in 2021. Total flows fell from $2.6B (2021) to $1.3B (2022).",s:"Chainalysis; Axis Intelligence"}
+{d:"2022-04-01",t:"Seizure",h:"Hydra seized by US and German authorities",b:"Hydra held over 75% of market revenue in 2021. Total flows fell from $2.6B (2021) to $1.3B (2022).",s:"Chainalysis; Axis Intelligence"},
+{"d": "2026-11-23", "t": "New", "h": "ShinyHunters claims comeback on a new Tor leak site", "b": "A statement claiming to come from the ShinyHunters extortion group appeared on a new Tor leak site on 23 November 2026, announcing its return about two months after arrests.", "s": "SOCRadar, 25 Nov 2026", "r": "The post uses revoked PGP keys to claim continuity with the old group. It is a claim from a criminal site, and it has not been independently confirmed that the original operators are behind it. Groups often reappear under a familiar name after arrests, whether or not the same people are involved.", "m": "It shows the replacement pattern again: arrests do not necessarily end an extortion brand. Companies should treat a claimed leak as a prompt to check their own exposure, not as proof of a breach."},
+{"d": "2026-11-20", "t": "Update", "h": "Kazakhstan court database listed for sale on dark web", "b": "A seller claimed a Kazakhstan Supreme Court database and listed data on about 16.6 million citizens for $50,000.", "s": "SOCRadar weekly roundup; Dark Web Decoded (Nov 2026)", "r": "These are sale listings posted by an unknown seller on an underground forum, and the sources report them as claims. They have not been confirmed by Kazakh authorities in the material found here.", "m": "Large government-linked data sales show that a breach often reaches the dark web only after the data has been stolen. Affected people should watch for phishing that uses real personal details."},
+{"d": "2026-11-16", "t": "Report", "h": "NordVPN finds $200 dark web kit aimed at GTA 6 gamers", "b": "NordVPN researchers found a roughly $200 malware bundle on 16 November 2026, built to exploit PC gamers searching for the upcoming GTA 6.", "s": "Dark Web Decoded, citing NordVPN threat intelligence", "r": "Criminals sell ready-made scam kits that attach themselves to a popular upcoming release, because many people search for early access and fake downloads. A low price lets almost anyone run the scam.", "m": "It shows how the dark web economy sells tools as well as stolen data. Download games and updates only from official stores."},
+{"d": "2026-11-09", "t": "Update", "h": "Richmond Public Schools says data from October attack may be on dark web", "b": "On 9 November 2026 the school system confirmed that data from a 21 October cyberattack may have been posted on the dark web.", "s": "Dark Web Decoded; Government Technology (reported Nov 2026)", "r": "The school system said the data may have been posted, which is not a confirmation of exactly what was taken. Ransomware groups often post stolen data when a victim does not pay.", "m": "Schools hold sensitive data on students and staff. Families should watch for fraud attempts and change passwords on any linked accounts."},
+{"d": "2026-11-06", "t": "Crash", "h": "Omerta Market shuts down after server IP leak", "b": "Omerta, a market launched on 21 Nov 2025, was forced to close after a security breach exposed its real server infrastructure. The report links the failure to careless, AI-assisted coding.", "s": "GBHackers, 6 Nov 2026"},
+{"d": "2026-10-07", "t": "Update", "h": "Empire Market co-creator sentenced to 40 years", "b": "A Virginia man who co-created and operated the Empire Market dark web marketplace received a 40-year federal prison sentence.", "s": "US Department of Justice (N.D. Illinois), 7 Oct 2026"},
+{"d": "2026-03-05", "t": "Seizure", "h": "FBI and Europol seize LeakBase stolen-credentials forum", "b": "The forum used to trade stolen credentials was seized in March 2026. Its admin was later reported arrested in Russia (25 Mar 2026).", "s": "The Hacker News"}
 ];
 var L=[],seen=0;try{var sv=localStorage.getItem("dl_seen");if(sv===null){seen=Date.now();localStorage.setItem("dl_seen",String(seen))}else seen=+sv||0}catch(e){}
 function isNew(e){return !!e.ts&&e.ts>seen}
@@ -165,15 +172,19 @@ var X={
 'Empire Market co-creator sentenced to 40 years':{r:'A Virginia man who co-created and operated the Empire Market marketplace was convicted and received a 40-year federal prison sentence, announced by the US Department of Justice.',m:'Prosecutions continue long after a market goes offline, and operators can face very long sentences.'},
 'FBI and Europol seize LeakBase stolen-credentials forum':{r:'The FBI and Europol seized the forum used to trade stolen credentials on 5 March 2026. Its admin was reported arrested in Russia on 25 March.',m:'Hubs that trade stolen logins are enforcement targets. For businesses and individuals, leaked credentials are a real risk, so change reused passwords and turn on two-factor authentication.'}
 };
-function more(e){var x=X[e.h]||{},r=e.r||x.r,m=e.m||x.m;if(!r&&!m)return '';return '<div class="more">'+(r?'<b>What happened and why</b>'+esc(r):'')+(m?'<b>Why it matters</b>'+esc(m):'')+'</div>'}
+function more(e){var x=X[e.h]||{},r=e.r||x.r,m=e.m||x.m;if(!r&&!m)return '';return '<div class="more">'+(r?'<b>'+(e.bot&&!e.ai?'What the source says':'What happened and why')+'</b>'+esc(r):'')+(m?'<b>Why it matters</b>'+esc(m):'')+'</div>'}
 document.addEventListener('toggle',function(ev){var d=ev.target;if(d&&d.dataset&&d.dataset.k!==undefined){if(d.open)OPEN[d.dataset.k]=1;else delete OPEN[d.dataset.k]}},true);
-var types=["All","New","Update","Crash","Seizure","Report"],cur="All";
+var types=["All","New","Update","Crash","Seizure","Report","Bot"],cur="All",B=[];
 function mon(d){var m=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],p=d.split("-");return m[+p[1]-1]+" "+p[0]}
 function esc(s){return s.replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
-function card(e){return '<details class="ev"'+(OPEN[e.h]?' open':'')+' data-k="'+ak(e.h)+'"><summary><span class="tag t-'+e.t+'">'+e.t+'</span> <span class="d">'+mon(e.d)+'</span>'+(isNew(e)?' <span class="tag t-New">NEW</span>':'')+'<h3>'+esc(e.h)+'</h3><span class="chev">▾</span><div>'+esc(e.b)+'</div><div class="src">Source: '+esc(e.s)+'</div></summary>'+more(e)+'</details>'}
-function sorted(){return E.concat(L).sort(function(a,b){return a.d<b.d?1:a.d>b.d?-1:(b.ts||0)-(a.ts||0)})}
+var LK={"Operation TorNado: 354 arrests": "https://www.bleepingcomputer.com/news/security/police-arrest-354-vendors-buyers-in-global-cybercrime-crackdown/", "Operation Alice: 373,000 dark web sites taken offline": "https://www.techradar.com/pro/security/global-europol-crackdown-knocks-over-373-000-dark-web-sites-offline", "Chainalysis: darknet flows near $2.6B in 2025": "https://www.cryptotimes.io/2026/02/19/darknet-crypto-drug-markets-hit-2-5b-despite-crackdown-chainalysis/", "Archetyp Market dismantled (Operation Deep Sentinel)": "https://www.theregister.com/2025/06/16/archetyp_takedown_eurocops_arrest_suspected/", "Operation RapTOR: 270 arrests": "https://www.ice.gov/news/releases/ice-europol-law-enforcement-partners-dismantle-major-illicit-drug-networks-global", "Kraken market leads 2024 revenue": "https://www.koinx.com/stats/darknet-crypto-tax-statistics", "Brain Dumps stolen-card shop collapses": "https://www.nasdaq.com/articles/darknet-revenues-fell-after-hydras-shutdown:-chainalysis", "Hydra seized by US and German authorities": "https://www.nasdaq.com/articles/darknet-revenues-fell-after-hydras-shutdown:-chainalysis", "Omerta Market shuts down after server IP leak": "https://gbhackers.com/?p=172398", "Empire Market co-creator sentenced to 40 years": "https://www.justice.gov/usao-ndil/pr/co-creator-dark-web-marketplace-sentenced-40-years-federal-prison"};
+function card(e){var x=X[e.h]||{},ex=!!(e.r||e.m||x.r||x.m),lk=e.l||LK[e.h],src='Source: '+esc(e.s)+(lk&&/^https?:\/\//.test(lk)?' &middot; <a href="'+ak(lk)+'" target="_blank" rel="noopener" style="color:var(--ac)">Read source &rarr;</a>':'');
+var head='<span class="tag t-'+e.t+'">'+e.t+'</span>'+(e.bot?' <span class="tag t-Bot">BOT</span>':'')+' <span class="d">'+mon(e.d)+'</span>'+(isNew(e)?' <span class="tag t-New">NEW</span>':'')+'<h3>'+esc(e.h)+'</h3>';
+if(!ex)return '<div class="ev">'+head+(e.b?'<div>'+esc(e.b)+'</div>':'')+'<div class="src">'+src+'</div></div>';
+return '<details class="ev"'+(OPEN[e.h]?' open':'')+' data-k="'+ak(e.h)+'"><summary>'+head+'<span class="chev">\u25be</span><div>'+esc(e.b)+'</div><div class="src">'+src+'</div></summary>'+more(e)+'</details>'}
+function sorted(){return E.concat(L,B).sort(function(a,b){return a.d<b.d?1:a.d>b.d?-1:(b.ts||0)-(a.ts||0)})}
 function render(){var q=document.getElementById("q").value.toLowerCase(),h="";
-sorted().forEach(function(e){if((cur=="All"||e.t==cur)&&(e.h+e.b+e.s).toLowerCase().indexOf(q)>-1)h+=card(e)});
+sorted().forEach(function(e){if((cur=="All"||e.t==cur||(cur=="Bot"&&e.bot))&&(e.h+e.b+e.s).toLowerCase().indexOf(q)>-1)h+=card(e)});
 document.getElementById("tl").innerHTML=h||'<p class="mut">No matches.</p>'}
 function chips(){var c=document.getElementById("chips");c.innerHTML="";types.forEach(function(t){var b=document.createElement("button");b.textContent=t;b.className=t==cur?"on":"";b.onclick=function(){cur=t;chips();render()};c.appendChild(b)})}
 function rf(){document.getElementById("feed").innerHTML=sorted().slice(0,3).map(card).join("")}rf();
@@ -197,7 +208,7 @@ window.addEventListener("hashchange",route);route();
 (function(){
 var rm=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(pointer:fine)').matches,dpr=Math.min(devicePixelRatio||1,2),M={x:-999,y:-999,on:false},T=null;
 if(fine&&!rm)document.body.classList.add('fx');
-function tilt(e){if(!fine||rm)return;var t=e.target.closest&&e.target.closest('.card,details.ev');if(T&&T!==t)T.style.transform='';T=t;if(!t)return;var r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform='perspective(800px) rotateX('+(-y*8).toFixed(2)+'deg) rotateY('+(x*10).toFixed(2)+'deg) translateZ(6px)'}
+function tilt(e){if(!fine||rm)return;var t=e.target.closest&&e.target.closest('.card,details.ev,div.ev');if(T&&T!==t)T.style.transform='';T=t;if(!t)return;var r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform='perspective(800px) rotateX('+(-y*8).toFixed(2)+'deg) rotateY('+(x*10).toFixed(2)+'deg) translateZ(6px)'}
 addEventListener('pointermove',function(e){M.x=e.clientX;M.y=e.clientY;M.on=true;if(fine&&!rm){var c=document.getElementById('cur');c.style.opacity=1;c.style.transform='translate('+e.clientX+'px,'+e.clientY+'px)';c.classList.toggle('hot',!!(e.target.closest&&e.target.closest('a,button,summary,input')))}tilt(e)});
 document.documentElement.addEventListener('pointerleave',function(){M.on=false;if(T){T.style.transform='';T=null}document.getElementById('cur').style.opacity=0});
 var cv=document.getElementById('px'),cx=cv.getContext('2d'),W,H,cols,drops,fs=16,CH='0123456789ABCDEF<>/{}#$%';
@@ -219,16 +230,10 @@ N.forEach(function(q,i){var p=pr(q[0],q[1],R,a,b);if(p[2]<=0)return;var s=7+3*Ma
 gsize();addEventListener('resize',gsize);
 if(rm){for(var i=0;i<40;i++)rain();gdraw(0)}else{var last=0;(function frame(t){requestAnimationFrame(frame);if(document.hidden)return;ang+=.004+(M.on?(M.x/innerWidth-.5)*.01:0);if(M.on)tl+=((.3+(M.y/innerHeight-.5)*.6)-tl)*.05;if(t-last>45){last=t;rain()}gdraw(t)})(0)}
 })();
-(function(){var bf=document.getElementById('botfeed');if(!bf)return;
-function ok(u){return /^https?:\/\//.test(u||'')}
-fetch('feed.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(a){
-if(!Array.isArray(a)||!a.length){bf.innerHTML='<p class="mut">No stories from the bot yet.</p>';return}
-var day=864e5,now=Date.now();
-bf.innerHTML=a.slice(0,15).map(function(e){var nw=e.ts&&now-e.ts<day;
-return '<div class="ev"><span class="tag t-Report">BOT</span> <span class="d">'+esc(String(e.d||''))+'</span>'+(nw?' <span class="tag t-New">NEW</span>':'')+'<h3>'+(ok(e.l)?'<a href="'+ak(e.l)+'" rel="noopener" target="_blank" style="color:inherit">'+esc(String(e.t||''))+'</a>':esc(String(e.t||'')))+'</h3><div class="src">Source: '+esc(String(e.s||''))+'</div></div>'}).join('')
-}).catch(function(){bf.innerHTML='<p class="mut">The bot feed is not available here yet.</p>'})})();
+(function(){fetch('feed.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(a){if(!Array.isArray(a))return;
+B=a.slice(0,60).filter(function(e){return e&&e.t&&/^\d{4}-\d\d-\d\d$/.test(e.d||'')}).map(function(e){return{d:e.d,t:['Seizure','Crash','Update','New','Report'].indexOf(e.k)>-1?e.k:'Report',bot:true,ai:!!e.ai,h:String(e.t),b:'',r:String(e.r||''),m:String(e.m||''),s:String(e.s||''),l:String(e.l||''),ts:+e.ts||0}});refreshAll()}).catch(function(){})})();
 function refreshAll(){rf();render();banner()}
-function banner(){var n=L.filter(isNew).length,b=document.getElementById("banner");if(!n){b.style.display="none";return}b.style.display="block";b.innerHTML='<b>'+n+' new update'+(n>1?'s':'')+'</b> since you were last here. <button id="mk" style="font:inherit;margin-left:8px;padding:3px 10px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer">Mark as read</button>';document.getElementById("mk").onclick=function(){seen=Date.now();try{localStorage.setItem("dl_seen",String(seen))}catch(e){}refreshAll()}}
+function banner(){var n=L.concat(B).filter(isNew).length,b=document.getElementById("banner");if(!n){b.style.display="none";return}b.style.display="block";b.innerHTML='<b>'+n+' new update'+(n>1?'s':'')+'</b> since you were last here. <button id="mk" style="font:inherit;margin-left:8px;padding:3px 10px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer">Mark as read</button>';document.getElementById("mk").onclick=function(){seen=Date.now();try{localStorage.setItem("dl_seen",String(seen))}catch(e){}refreshAll()}}
 var ready=false,dk=null;
 (async function(){try{
 if(!window.claude)return;
