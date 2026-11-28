@@ -53,7 +53,7 @@ nav a:hover{color:var(--ac)}nav a.on{background:var(--ac);color:#02130c;box-shad
 .card,.note,.more{background:var(--card);backdrop-filter:blur(8px);border:1px solid var(--bd);box-shadow:0 10px 30px rgba(0,0,0,.45)}
 .card,details.ev,div.ev{transform-style:preserve-3d;transition:transform .15s ease-out,box-shadow .2s,border-color .2s;will-change:transform}
 .card:hover{border-color:var(--ac);box-shadow:0 0 22px rgba(0,255,156,.22),0 14px 36px rgba(0,0,0,.55)}
-.grid,#tl,#feed{perspective:900px}
+.grid,#tl,#feed{perspective:900px}.big{overflow-wrap:anywhere;word-break:break-word}
 .big{color:var(--ac);text-shadow:0 0 18px rgba(0,255,156,.45)}
 h1{font-size:clamp(26px,5vw,40px)}
 .chips button{background:rgba(8,20,18,.7)}.chips button.on{background:var(--ac);color:#02130c}
@@ -79,12 +79,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:98;bac
 
 <section id="overview"><div class="hero"><div><p class="term">&gt; scanning public sources<i></i></p><h1>The dark web economy, at a glance</h1></div><canvas id="globe" aria-hidden="true"></canvas></div>
 <p class="mut">Figures come from published reports and news. Each one names its source. This is a snapshot, last updated 28 Nov 2026.</p>
-<div class="grid">
-<div class="card"><div class="big">≈ $2.6B</div><div>Estimated crypto flows to darknet markets in 2025</div><div class="src">Chainalysis, 2026 Crypto Crime Report (some outlets report “just over $2.5B”)</div></div>
-<div class="card"><div class="big">354</div><div>Arrests in Operation TorNado (May 2025 to Oct 2026)</div><div class="src">Europol, reported 13 Nov 2026</div></div>
-<div class="card"><div class="big">$737M</div><div>Largest single market in 2024 (Kraken) before later shifts</div><div class="src">Chainalysis, 2025 report</div></div>
-<div class="card"><div class="big">TorZon</div><div>Named the dominant Western-facing market after Abacus vanished</div><div class="src">Chainalysis, 2026</div></div>
-</div>
+<div class="grid" id="stats"></div>
 <h2>What’s new</h2><div id="feed"></div>
 <p class="note"><span class="tag t-Bot">BOT</span> stories are found automatically by the DarkLens bot from public news feeds, about every 30 minutes. Other tags are hand-checked entries with explanations. Every story shows its source.</p>
 <p><a href="#timeline">See the full timeline →</a></p></section>
@@ -232,7 +227,30 @@ if(rm){for(var i=0;i<40;i++)rain();gdraw(0)}else{var last=0;(function frame(t){r
 })();
 (function(){fetch('feed.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(a){if(!Array.isArray(a))return;
 B=a.slice(0,60).filter(function(e){return e&&e.t&&/^\d{4}-\d\d-\d\d$/.test(e.d||'')}).map(function(e){return{d:e.d,t:['Seizure','Crash','Update','New','Report'].indexOf(e.k)>-1?e.k:'Report',bot:true,ai:!!e.ai,h:String(e.t),b:'',r:String(e.r||''),m:String(e.m||''),s:String(e.s||''),l:String(e.l||''),ts:+e.ts||0}});refreshAll()}).catch(function(){})})();
-function refreshAll(){rf();render();banner()}
+var STATS=[
+['\u2248 $2.6B','Estimated crypto flows to darknet markets in 2025','Chainalysis, 2026 Crypto Crime Report'],
+['354','Arrests in Operation TorNado (May 2025 to Oct 2026)','Europol, reported 13 Nov 2026'],
+['$737M','Largest single market in 2024 (Kraken) before later shifts','Chainalysis, 2025 report'],
+['TorZon','Named the dominant Western-facing market after Abacus vanished','Chainalysis, 2026'],
+['373,000','Dark web sites taken offline in Operation Alice, March 2026','Europol via TechRadar'],
+['600,000+','Users of Archetyp Market, the longest-running drug market, taken down June 2025','Eurojust; The Register'],
+['\u2265 \u20ac250M','Transaction volume of Archetyp Market','The Register, Jun 2025'],
+['270','Arrests in Operation RapTOR, May 2025','US ICE'],
+['$1.3B','Estimated darknet market flows in 2022, down from $2.6B after Hydra was seized','Chainalysis via Nasdaq'],
+['$4.2M \u2192 $447K','Average daily market revenue before and after the Hydra seizure','Chainalysis via Nasdaq'],
+['$87.5M','Fraud-shop revenue in 2025, down from about $225M','Chainalysis 2026 via KoinX'],
+['40 years','Federal prison sentence for the Empire Market co-creator','US Department of Justice, Oct 2026'],
+['16.6M','Citizen records claimed in a listing for a Kazakhstan court database (unconfirmed claim)','SOCRadar; Dark Web Decoded']
+];
+var PICK=(function(){var a=STATS.slice(),i,j,t;for(i=a.length-1;i>0;i--){j=Math.floor(Math.random()*(i+1));t=a[i];a[i]=a[j];a[j]=t}return a.slice(0,3)})();
+var BS=null;
+function stats(){var el=document.getElementById('stats');if(!el)return;if(BS&&BS.length){el.innerHTML=BS.map(function(x){return '<div class="card"><div class="big">'+esc(x[0])+'</div><div>'+esc(x[1])+'</div><div class="src">'+esc(x[2])+'</div></div>'}).join('');return}var l=sorted()[0],h='';
+if(l)h+='<div class="card"><div class="big">LATEST</div><div>'+esc(l.h)+'</div><div class="src">'+esc(l.s)+' &middot; '+mon(l.d)+'</div></div>';
+PICK.forEach(function(x){h+='<div class="card"><div class="big">'+esc(x[0])+'</div><div>'+esc(x[1])+'</div><div class="src">'+esc(x[2])+'</div></div>'});
+el.innerHTML=h}
+function refreshAll(){rf();render();banner();stats()}
+stats();
+fetch('stats.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(!d||!Array.isArray(d.cards))return;BS=d.cards.slice(0,4).map(function(c){return[String(c.big||''),String(c.text||''),String(c.src||'')]});stats()}).catch(function(){});
 function banner(){var n=L.concat(B).filter(isNew).length,b=document.getElementById("banner");if(!n){b.style.display="none";return}b.style.display="block";b.innerHTML='<b>'+n+' new update'+(n>1?'s':'')+'</b> since you were last here. <button id="mk" style="font:inherit;margin-left:8px;padding:3px 10px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer">Mark as read</button>';document.getElementById("mk").onclick=function(){seen=Date.now();try{localStorage.setItem("dl_seen",String(seen))}catch(e){}refreshAll()}}
 var ready=false,dk=null;
 (async function(){try{

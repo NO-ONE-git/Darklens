@@ -8,6 +8,7 @@ import os
 import re
 import sys
 import time
+from collections import Counter
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -30,6 +31,7 @@ KEYWORDS = [
 
 SEEN_FILE = "seen.json"
 FEED_FILE = "feed.json"
+STATS_FILE = "stats.json"
 MAX_ALERTS_PER_RUN = 10
 MAX_FEED_ITEMS = 100
 MAX_AI_PER_RUN = 10
@@ -155,6 +157,27 @@ def fmt(it):
     return "\n".join(lines)[:4000]
 
 
+def build_stats(feed, now_ms, now_dt):
+    """The four headline cards on the website, made from what the bot has actually found."""
+    if not feed:
+        return [{"big": "0", "text": "dark web stories found so far", "src": "DarkLens bot"}]
+    week = [i for i in feed if now_ms - int(i.get("ts", 0)) < 7 * 86400 * 1000]
+    top = feed[0]
+    cards = [
+        {"big": "LATEST", "text": top.get("t", ""), "src": f"{top.get('s', '')} \u00b7 {top.get('d', '')}"},
+        {"big": str(len(week)), "text": "dark web stories found in the last 7 days",
+         "src": f"{len(feed)} tracked in total \u00b7 checked {now_dt:%H:%M} UTC"},
+    ]
+    if week:
+        kind, n = Counter(i.get("k", "Report") for i in week).most_common(1)[0]
+        cards.append({"big": kind.upper(), "text": f"most common story type this week ({n} of {len(week)})",
+                      "src": "Types are guessed from keywords unless AI is enabled"})
+        src, n = Counter(i.get("s", "") for i in week).most_common(1)[0]
+        cards.append({"big": src, "text": f"source with the most dark web stories this week ({n})",
+                      "src": "DarkLens bot"})
+    return cards
+
+
 def load_json(path, default):
     try:
         with open(path, encoding="utf-8") as f:
@@ -228,6 +251,8 @@ def main():
 
     with open(FEED_FILE, "w", encoding="utf-8") as f:
         json.dump(feed, f, ensure_ascii=False, indent=1)
+    with open(STATS_FILE, "w", encoding="utf-8") as f:
+        json.dump({"updated": ts, "cards": build_stats(feed, ts, now)}, f, ensure_ascii=False, indent=1)
     with open(SEEN_FILE, "w", encoding="utf-8") as f:
         json.dump(sorted(seen)[-3000:], f)
     print(f"Done. {len(found)} new matching stories. Website feed has {len(feed)} items.")
