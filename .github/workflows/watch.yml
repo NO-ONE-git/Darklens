@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 jobs:
   watch:
@@ -21,9 +22,11 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      - name: Save what was already seen
+      - name: Save notes and website feed
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "darklens-bot"
           git config user.email "darklens-bot@users.noreply.github.com"
-          git add seen.json
-          git diff --cached --quiet || (git commit -m "update seen stories" && git push)
+          git add seen.json feed.json
+          git diff --cached --quiet || (git commit -m "update stories" && git push && (gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || true))
