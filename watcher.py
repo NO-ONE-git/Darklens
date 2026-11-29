@@ -20,12 +20,18 @@ FEEDS = {
     "The Hacker News": "https://feeds.feedburner.com/TheHackersNews",
     "SecurityWeek": "https://feeds.feedburner.com/securityweek",
     "Chainalysis": "https://www.chainalysis.com/blog/feed/",
+    "Krebs on Security": "https://krebsonsecurity.com/feed/",
+    "Dark Reading": "https://www.darkreading.com/rss.xml",
+    "The Record": "https://therecord.media/feed",
+    "SOCRadar": "https://socradar.io/feed/",
 }
 
 # A story is kept only if its title or summary contains one of these (lowercase).
 KEYWORDS = [
-    "dark web", "darkweb", "darknet", "dark-web", "dark net",
-    "underground market", "stolen credentials", "leak site",
+    "dark web", "darkweb", "darknet", "dark-web", "dark net", "onion site", "tor network",
+    "underground market", "underground forum", "hacker forum", "cybercrime forum",
+    "stolen credentials", "leak site", "data leak", "leaked data", "infostealer",
+    "initial access broker", "ransomware gang", "ransomware group", "extortion group",
     "marketplace seized", "marketplace takedown", "europol", "operation tornado",
 ]
 
@@ -40,7 +46,7 @@ YEAR_RE = re.compile(r"\b(20[12]\d)\b")
 # Sentences with these words are forecasts or partial-year figures: never added automatically.
 NOT_FINAL = ("forecast", "projected", "projection", "expected to", "will reach", "predict",
              "so far", "first half", "year-to-date", "ytd", "h1 ", "q1", "q2", "q3", "by 20")
-MAX_ALERTS_PER_RUN = 10
+MAX_ALERTS_PER_RUN = 6
 MAX_FEED_ITEMS = 100
 MAX_AI_PER_RUN = 10
 AI_MODEL = "claude-haiku-5-5"
