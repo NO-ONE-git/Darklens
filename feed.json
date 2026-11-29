@@ -1,5 +1,60 @@
 [
  {
+  "t": "Extortion Group Luna Moth Flits Into Law Firms a Second Time",
+  "s": "Dark Reading",
+  "l": "https://www.darkreading.com/data-privacy/extortion-luna-moth-law-firms-second-time",
+  "k": "Report",
+  "r": "The cybercriminals are retargeting law firms that refused to pay its first ransom, with a social engineering con aimed at stealing Microsoft access tokens.",
+  "m": "",
+  "ai": false,
+  "d": "2026-11-29",
+  "ts": 1795937603130
+ },
+ {
+  "t": "Ransomware Attacks Increase Behind AI, but Payments Decline",
+  "s": "Dark Reading",
+  "l": "https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline",
+  "k": "Report",
+  "r": "Large language models and other AI systems allow a growing number of ransomware groups to create convincing phishing emails and identify sensitive data quickly.",
+  "m": "",
+  "ai": false,
+  "d": "2026-11-29",
+  "ts": 1795937603130
+ },
+ {
+  "t": "U.K. Sanctions Cryptomus for RU Money Laundering",
+  "s": "Krebs on Security",
+  "l": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
+  "k": "Report",
+  "r": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial restrictions.",
+  "m": "",
+  "ai": false,
+  "d": "2026-11-29",
+  "ts": 1795937603130
+ },
+ {
+  "t": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
+  "s": "Krebs on Security",
+  "l": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
+  "k": "Report",
+  "r": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity has learned.",
+  "m": "",
+  "ai": false,
+  "d": "2026-11-29",
+  "ts": 1795937603130
+ },
+ {
+  "t": "Who Runs the Ransomware Group Qilin?",
+  "s": "Krebs on Security",
+  "l": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+  "k": "Report",
+  "r": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone.",
+  "m": "",
+  "ai": false,
+  "d": "2026-11-29",
+  "ts": 1795937603130
+ },
+ {
   "t": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
   "s": "The Hacker News",
   "l": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",

@@ -1,24 +1,24 @@
 {
- "updated": 1795934759358,
+ "updated": 1795937603130,
  "cards": [
   {
    "big": "LATEST",
-   "text": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
-   "src": "The Hacker News · 2026-11-28"
+   "text": "Extortion Group Luna Moth Flits Into Law Firms a Second Time",
+   "src": "Dark Reading · 2026-11-29"
   },
   {
-   "big": "1",
+   "big": "6",
    "text": "dark web stories found in the last 7 days",
-   "src": "1 tracked in total · checked 06:45 UTC"
+   "src": "6 tracked in total · checked 07:33 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (1 of 1)",
+   "text": "most common story type this week (6 of 6)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
-   "big": "The Hacker News",
-   "text": "source with the most dark web stories this week (1)",
+   "big": "Krebs on Security",
+   "text": "source with the most dark web stories this week (3)",
    "src": "DarkLens bot"
   }
  ]
