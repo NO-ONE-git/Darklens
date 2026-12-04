@@ -1,24 +1,24 @@
 {
- "updated": 1796298606660,
+ "updated": 1796369286183,
  "cards": [
   {
    "big": "LATEST",
-   "text": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
-   "src": "The Record · 2026-12-03"
+   "text": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+   "src": "SecurityWeek · 2026-12-04"
   },
   {
-   "big": "9",
+   "big": "14",
    "text": "dark web stories found in the last 7 days",
-   "src": "9 tracked in total · checked 11:50 UTC"
+   "src": "14 tracked in total · checked 07:28 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (8 of 9)",
+   "text": "most common story type this week (13 of 14)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
-   "big": "Krebs on Security",
-   "text": "source with the most dark web stories this week (3)",
+   "big": "The Hacker News",
+   "text": "source with the most dark web stories this week (4)",
    "src": "DarkLens bot"
   }
  ]

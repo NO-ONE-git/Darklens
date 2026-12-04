@@ -1,5 +1,60 @@
 [
  {
+  "t": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+  "k": "Report",
+  "r": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data.",
+  "m": "",
+  "ai": false,
+  "d": "2026-12-04",
+  "ts": 1796369286183
+ },
+ {
+  "t": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+  "k": "Report",
+  "r": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom.",
+  "m": "",
+  "ai": false,
+  "d": "2026-12-04",
+  "ts": 1796369286183
+ },
+ {
+  "t": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+  "k": "Report",
+  "r": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.",
+  "m": "",
+  "ai": false,
+  "d": "2026-12-04",
+  "ts": 1796369286183
+ },
+ {
+  "t": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+  "k": "Report",
+  "r": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials.",
+  "m": "",
+  "ai": false,
+  "d": "2026-12-04",
+  "ts": 1796369286183
+ },
+ {
+  "t": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+  "k": "Report",
+  "r": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.",
+  "m": "",
+  "ai": false,
+  "d": "2026-12-04",
+  "ts": 1796369286183
+ },
+ {
   "t": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
   "s": "The Record",
   "l": "https://therecord.media/accenture-foxconn-ransomware-cyber",
