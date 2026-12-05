@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DarkLens: dark web news and numbers</title>
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
+<script type="application/json" id="claude-artifacts-manifest">{"permissions":["notifications"]}</script>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f7fb;--card:#fff;--tx:#14161f;--mut:#5d6378;--bd:#dfe2ec;--ac:#5b3df5;--new:#16805a;--upd:#2563eb;--crash:#c2410c;--seiz:#b91c1c;--rep:#7c3aed;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d0f17;--card:#161926;--tx:#eceef6;--mut:#9aa1b8;--bd:#272b3d;--ac:#8f7bff;--new:#34d399;--upd:#60a5fa;--crash:#fb923c;--seiz:#f87171;--rep:#c4b5fd;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d0f17;--card:#161926;--tx:#eceef6;--mut:#9aa1b8;--bd:#272b3d;--ac:#8f7bff;--new:#34d399;--upd:#60a5fa;--crash:#fb923c;--seiz:#f87171;--rep:#c4b5fd;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--bd);z-index:5}
+.w{max-width:960px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;gap:12px;padding:12px 0}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.5px}.logo b{color:var(--ac)}
+nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px}
+nav a{white-space:nowrap;padding:6px 12px;border-radius:999px;color:var(--mut);text-decoration:none;font-size:14px;border:1px solid transparent}
+nav a.on{background:var(--ac);color:#fff}
+section{display:none;padding:20px 0 40px}section.on{display:block}
+h1{font-size:28px;line-height:1.2;margin:8px 0}h2{font-size:20px;margin:24px 0 8px}
+p{margin:8px 0}.mut{color:var(--mut);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 16px}
+.big{font-size:30px;font-weight:800;letter-spacing:-1px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;border:1px solid currentColor}
+.t-New{color:var(--new)}.t-Update{color:var(--upd)}.t-Crash{color:var(--crash)}.t-Seizure{color:var(--seiz)}.t-Report{color:var(--rep)}.t-Bot{color:var(--ac)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.chips button{font:inherit;font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer}
+.chips button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx)}
+.ev{border-left:3px solid var(--bd);padding:2px 0 2px 14px;margin:14px 0}
+.ev h3{margin:4px 0;font-size:17px}.ev .d{font-size:13px;color:var(--mut)}
+.src{font-size:12px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.note{border:1px dashed var(--bd);border-radius:12px;padding:12px 14px;background:var(--card);font-size:14px}
+ul{padding-left:20px}
+details.ev>summary{list-style:none;cursor:pointer}details.ev>summary::-webkit-details-marker{display:none}.chev{float:right;margin-left:8px;color:var(--mut);transition:transform .2s}details.ev[open] .chev{transform:rotate(180deg)}.more{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--card);border:1px solid var(--bd);font-size:15px}.more b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);margin-top:8px}.more b:first-child{margin-top:0}
+.case summary{cursor:pointer;list-style:none}.case summary::-webkit-details-marker{display:none}.case ol{padding-left:18px}.case li{margin:8px 0}.case a,.stbl a{color:var(--ac)}.stbl{width:100%;border-collapse:collapse;font-size:14px}.stbl td,.stbl th{padding:8px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.btn{display:inline-block;padding:9px 16px;border-radius:999px;border:1px solid var(--bd);color:var(--tx);text-decoration:none;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:14px;background:rgba(8,20,18,.7)}.btn:hover{border-color:var(--ac);color:var(--ac)}.btn.pri{background:var(--ac);color:#02130c;border-color:var(--ac);box-shadow:0 0 16px rgba(0,255,156,.4)}
+.status{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;color:var(--mut);margin:8px 0}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--new);margin-right:8px;box-shadow:0 0 10px var(--new)}.dot.warn{background:var(--crash);box-shadow:0 0 10px var(--crash)}
+.tile{display:block;text-decoration:none;color:var(--tx)}.tile:hover b{color:var(--ac)}.steps .big{font-size:26px}.card p a,.card .src a{color:var(--ac)}
+footer{border-top:1px solid var(--bd);padding:20px 0;font-size:12px;color:var(--mut)}
+svg text{fill:var(--tx);font:12px system-ui,sans-serif}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{--bg:#04070a;--card:rgba(8,20,18,.68);--tx:#dffbee;--mut:#86ab98;--bd:rgba(0,255,156,.2);--ac:#00ff9c;--new:#3dffb0;--upd:#4db8ff;--crash:#ffb347;--seiz:#ff5c7a;--rep:#c9a7ff;color-scheme:dark;font-family:'Space Grotesk',system-ui,sans-serif}
+#px{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.5}
+main,footer{position:relative;z-index:2}
+header{background:rgba(4,7,10,.75);backdrop-filter:blur(10px);border-bottom-color:var(--bd)}
+.logo,h1,h2,.big,.tag,nav a,.chips button,.d,.src,.term,input[type=search]{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+.logo{text-shadow:0 0 14px rgba(0,255,156,.55)}
+.logo:hover{animation:gl .3s steps(2) 2}
+@keyframes gl{0%{text-shadow:2px 0 #ff2d6f,-2px 0 #00e5ff}50%{text-shadow:-2px 0 #ff2d6f,2px 0 #00e5ff}100%{text-shadow:0 0 14px rgba(0,255,156,.55)}}
+nav a:hover{color:var(--ac)}nav a.on{background:var(--ac);color:#02130c;box-shadow:0 0 16px rgba(0,255,156,.5)}
+.card,.note,.more{background:var(--card);backdrop-filter:blur(8px);border:1px solid var(--bd);box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.card,details.ev,div.ev{transform-style:preserve-3d;transition:transform .15s ease-out,box-shadow .2s,border-color .2s;will-change:transform}
+.card:hover{border-color:var(--ac);box-shadow:0 0 22px rgba(0,255,156,.22),0 14px 36px rgba(0,0,0,.55)}
+.grid,#tl,#feed{perspective:900px}.big{overflow-wrap:anywhere;word-break:break-word}
+.big{color:var(--ac);text-shadow:0 0 18px rgba(0,255,156,.45)}
+h1{font-size:clamp(26px,5vw,40px)}
+.chips button{background:rgba(8,20,18,.7)}.chips button.on{background:var(--ac);color:#02130c}
+input[type=search]{background:rgba(8,20,18,.8);border-color:var(--bd);color:var(--tx)}
+div.ev,details.ev{border-left:3px solid var(--ac);padding:10px 12px;margin:12px 0;background:rgba(8,20,18,.55);border-radius:0 12px 12px 0;backdrop-filter:blur(6px)}
+div.ev:hover,details.ev:hover{box-shadow:0 0 18px rgba(0,255,156,.18)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:8px;align-items:center;margin:4px 0 8px}
+@media(max-width:640px){.hero{grid-template-columns:1fr}}
+#globe{width:100%;aspect-ratio:1/1;max-height:340px;display:block}
+.term{font-size:13px;color:var(--ac);margin:0 0 6px}
+.term i{display:inline-block;width:8px;height:15px;background:var(--ac);vertical-align:-2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+#cur{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border:1px solid var(--ac);border-radius:50%;pointer-events:none;z-index:99;opacity:0;box-shadow:0 0 18px rgba(0,255,156,.55),inset 0 0 10px rgba(0,255,156,.25);transition:width .15s,height .15s,margin .15s,background .15s}
+#cur::after{content:'';position:absolute;left:50%;top:50%;width:4px;height:4px;margin:-2px;background:var(--ac)}
+#cur.hot{width:54px;height:54px;margin:-27px 0 0 -27px;background:rgba(0,255,156,.1)}
+body.fx,body.fx *{cursor:none!important}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:98;background:repeating-linear-gradient(0deg,rgba(0,0,0,.14) 0 1px,transparent 1px 3px);opacity:.3}
+@media(prefers-reduced-motion:reduce){.logo:hover,.term i{animation:none}}
+</style></head><body><canvas id="px" aria-hidden="true"></canvas><div id="cur"></div>
+<header><div class="w"><div class="top"><div class="logo">Dark<b>Lens</b></div><span class="mut">what’s happening on the dark web, with sources</span><span id="live" class="tag" style="margin-left:auto;font-size:11px;color:var(--mut)">snapshot</span></div>
+<nav id="nav"><a href="#overview">Overview</a><a href="#timeline">Timeline</a><a href="#money">Money</a><a href="#breaches">Breaches</a><a href="#learn">Learn</a><a href="#outlook">Outlook</a><a href="#sources">Sources</a></nav></div></header>
+<main class="w"><div id="banner" class="note" style="display:none;margin-top:16px"></div>
+
+<section id="overview">
+<div class="hero"><div>
+<p class="term">&gt; scanning public sources<i></i></p>
+<h1>The dark web economy, followed as it happens</h1>
+<p>DarkLens tracks what is publicly reported about dark web markets: takedowns, crashes, arrests, leaks and the money moving through them. A bot reads news and research feeds around the clock, and every story shows where it came from.</p>
+<div class="btns"><a class="btn pri" href="#timeline">Explore the timeline</a><a class="btn" href="#money">See the money</a><a class="btn" href="#sources">Check the sources</a></div>
+</div><canvas id="globe" aria-hidden="true"></canvas></div>
+<p class="status" id="botstat">Checking the bot…</p>
+<div class="grid" id="stats"></div>
+
+<h2>The dark web economy in three minutes</h2>
+<div class="grid">
+<div class="card"><b>What it is</b><p>Darknet markets are websites reached through the Tor network where illegal goods and stolen data are sold. Tor itself is legal and used for privacy and journalism. Markets are one small, criminal corner of it.</p></div>
+<div class="card"><b>How the money moves</b><p>Buyers pay in cryptocurrency. Research firms such as Chainalysis follow payments to known market addresses. That shows money moving, not profit, and it cannot show what was bought.</p></div>
+<div class="card"><b>Why markets fall</b><p>Police seize the servers, operators vanish in exit scams, or poor security exposes them. Another market usually takes their place within months. <a href="#learn">Read the case files →</a></p></div>
+</div>
+
+<h2>Key findings so far</h2>
+<div class="grid">
+<div class="card"><b>Flows recovered</b><p>Estimated darknet market flows fell from $2.6B in 2021 to $1.3B in 2022 after Hydra was seized, then climbed back to about $2.6B in 2025.</p><div class="src">Chainalysis · <a href="#money">see the charts</a></div></div>
+<div class="card"><b>Police now chase people</b><p>Operation TorNado arrested 354 vendors and buyers tied to markets that were already closed.</p><div class="src">Europol, Nov 2026 · <a href="#timeline">timeline</a></div></div>
+<div class="card"><b>Markets replace each other</b><p>After Hydra fell, OMG!OMG! took over more than half its revenue. After Abacus vanished in 2025, TorZon took its place.</p><div class="src">Chainalysis · <a href="#outlook">outlook</a></div></div>
+<div class="card"><b>Fraud shops shrank</b><p>Revenue of fraud shops tied to darknet markets fell from about $225M to $87.5M in 2025.</p><div class="src">Chainalysis 2026 via KoinX</div></div>
+</div>
+
+<h2>What’s new</h2><div id="feed"></div>
+<p class="note"><span class="tag t-Bot">BOT</span> stories are found automatically by the DarkLens bot from public news feeds, about every 30 minutes. Other tags are hand-checked entries with explanations. Every story shows its source. Press a story with an arrow to open the reasons behind it.</p>
+<p><a href="#timeline">See the full timeline →</a></p>
+
+<h2>How DarkLens works</h2>
+<div class="grid steps">
+<div class="card"><div class="big">1</div><b>Read</b><p>A bot checks 15 public news, law-enforcement and research feeds about every 30 minutes.</p></div>
+<div class="card"><div class="big">2</div><b>Filter</b><p>It keeps stories about the dark web, leaks, takedowns and cybercrime markets, and ignores the rest.</p></div>
+<div class="card"><div class="big">3</div><b>Publish</b><p>New stories go to this site, the four cards above and a Telegram alert. Dollar figures are cross-checked before they reach the charts.</p></div>
+<div class="card"><div class="big">4</div><b>You verify</b><p>Every card links to its source. Hand-checked entries add the reasons and why it matters.</p></div>
+</div>
+
+<h2>Explore</h2>
+<div class="grid">
+<a class="card tile" href="#timeline"><b>Timeline</b><p>Every takedown, crash, update and report, with filters and search.</p></a>
+<a class="card tile" href="#money"><b>Money</b><p>Yearly flows as a trading-style chart and a histogram, with the years still to come.</p></a>
+<a class="card tile" href="#breaches"><b>Breaches</b><p>Leaks and stolen data, and how to protect yourself.</p></a>
+<a class="card tile" href="#learn"><b>Learn</b><p>How markets work, and case files on Hydra and Archetyp.</p></a>
+<a class="card tile" href="#outlook"><b>Outlook</b><p>Patterns in the data, labeled as estimates and not predictions.</p></a>
+<a class="card tile" href="#sources"><b>Sources</b><p>Every source the site and bot use, and how often each appears.</p></a>
+</div>
+
+<h2>What DarkLens does not do</h2>
+<p class="note">It does not predict the future, and its money charts show crypto flows, not profit. Claims made by criminals on their own sites are labeled as claims. It never links to, visits or helps anyone use illegal marketplaces. Figures are estimates from third parties and may be revised.</p>
+</section>
+
+<section id="timeline"><h1>Timeline</h1>
+<p class="mut">New markets, updates, crashes, seizures and reports. Filter or search. Tap any item to open it and read what happened, the reasons and why it matters. Tap again to close.</p>
+<div class="chips" id="chips"></div><input type="search" id="q" placeholder="Search: Hydra, Archetyp, Europol…" aria-label="Search timeline">
+<div id="tl"></div></section>
+
+<section id="money"><h1>Money: the estimated numbers</h1>
+<p>Chainalysis tracks crypto sent to known darknet market addresses. That is <b>money moving</b>, not profit. It cannot show what was bought or what operators kept.</p>
+<div class="card scroll"><b>DNM flows (USD billions)</b> <span id="tick" style="margin-left:8px;font-size:13px"></span>
+<svg id="chart" viewBox="0 0 520 250" width="100%" role="img" aria-label="Trading-style line chart of darknet market flows: 2021 2.6, 2022 1.3 (down 50 percent), 2024 2.0, 2025 2.6 billion dollars (up 30 percent)"></svg>
+<div class="src">Sources: Chainalysis via Nasdaq (2021, 2022); Chainalysis 2025 and 2026 reports as reported by Axis Intelligence and Crypto Times (2024, 2025). 2023 is omitted because a clean figure was not confirmed, so the dashed line spans two years. Green means up and red means down versus the previous data point. Chainalysis revises past years, so values differ slightly between reports.</div></div>
+<br><div class="card scroll"><b>Histogram: yearly flows (USD billions)</b>
+<svg id="bars" viewBox="0 0 520 250" width="100%" role="img" aria-label="Bar chart of darknet market flows: 2021 2.6, 2022 1.3, 2024 2.0, 2025 2.6 billion dollars"></svg>
+<div class="src">Same data and sources as the chart above. 2023 omitted (no confirmed figure).</div></div>
+<h2>Losses and shocks</h2>
+<div class="grid">
+<div class="card"><b>Hydra seized, 2022</b><p>Average daily market revenue fell from about $4.2M to about $447K right after the shutdown.</p><div class="src">Chainalysis via Nasdaq</div></div>
+<div class="card"><b>Fraud shops, 2025</b><p>Revenue of fraud shops tied to darknet markets fell from about $225M to $87.5M.</p><div class="src">Chainalysis 2026 via KoinX</div></div>
+<div class="card"><b>Archetyp, 2025</b><p>At least €250M in transaction volume; about €7.8M seized from its biggest vendor.</p><div class="src">The Register, Jun 2025</div></div>
+<div class="card"><b>Operation TorNado</b><p>US: over €150M in cash and crypto seized. Europe: over €60M.</p><div class="src">Europol via Help Net Security</div></div>
+</div>
+<p class="note">Reading tip: a market “crash” moves money elsewhere more often than it removes it. After Hydra fell, former Hydra users drove over half of OMG!OMG!’s revenue (Chainalysis).</p></section>
+
+<section id="breaches"><h1>Breaches and leaks</h1>
+<div class="note"><b>Not in this version yet.</b> A trustworthy breach feed needs a data provider and a backend, and I did not want to show unverified numbers. Phase 2 adds a searchable list and a “check my company” box.</div>
+<h2>Check yourself today</h2>
+<ul><li>Search your email at <a href="https://haveibeenpwned.com" rel="noopener">haveibeenpwned.com</a> (free).</li><li>Turn on two-factor authentication, and use a password manager with unique passwords.</li><li>Businesses: watch for leaked staff credentials and rotate any that appear.</li></ul>
+<p class="src">Context from Chainalysis: fraud-shop revenue (stolen card and data sales) dropped sharply in 2025, but stolen data still circulates.</p></section>
+
+<section id="learn"><h1>Learn</h1>
+<div class="card"><b>What is the dark web?</b><p>Websites only reachable through special software such as Tor. Tor has legitimate uses (privacy, journalism). Darknet <i>markets</i> are the illegal-goods part, and a small piece of it.</p></div><br>
+<div class="card"><b>Why do markets collapse?</b><ul><li><b>Police action:</b> infrastructure seized, admins arrested (Hydra, Archetyp).</li><li><b>Exit scams:</b> operators vanish with funds (Abacus disappeared July 2025).</li><li><b>Attacks and rivalry:</b> for example DDoS attacks hit OMG!OMG! in 2022.</li></ul></div><br>
+<div class="card"><b>How long do markets last?</b><p>Chainalysis (via Axis Intelligence) estimates about 807 to 959 days for half of market-type sites to still be active.</p></div><br>
+<div class="card"><b>Stay safe</b><ul><li>Marketplaces are crime scenes: buyers get arrested too (TorNado made 354 arrests).</li><li>Counterfeit pills can contain meth or fentanyl.</li><li>Many “dark web” sites are scams.</li></ul></div>
+<br><details class="card case"><summary><b>Case file: the fall of Hydra (2015 to 2022)</b><span class="chev">▾</span></summary>
+<p class="mut">The world’s largest darknet market, and what happened when police pulled the plug.</p>
+<ol>
+<li><b>2015 to 2022:</b> Hydra received about $5.2 billion in cryptocurrency, according to the US Justice Department.</li>
+<li><b>2021:</b> The Justice Department estimates Hydra made up about 80% of all darknet market cryptocurrency transactions. Chainalysis puts its share of market revenue at over 75%. The two figures use different methods.</li>
+<li><b>August 2021:</b> Germany’s Federal Criminal Police (BKA) and its cybercrime prosecutors began the investigation, with US partners (UPI).</li>
+<li><b>5 April 2022:</b> German police seized Hydra’s servers and 543 bitcoin, worth over $25 million that morning (CyberScoop, citing the BKA).</li>
+<li><b>Same day:</b> The US charged Russian resident Dmitry Pavlov, 30, with conspiracy to distribute narcotics and money laundering, for allegedly running the servers behind Hydra (The Register). The US Treasury sanctioned Hydra and the Garantex exchange (UPI).</li>
+<li><b>No arrests in the takedown itself,</b> a BKA spokesperson told BleepingComputer.</li>
+<li><b>The aftermath:</b> Chainalysis found total darknet market flows fell from $2.6B (2021) to $1.3B (2022). Average daily revenue dropped from about $4.2M to about $447K, and rivals OMG!OMG!, Mega and Blacksprut grew (Chainalysis via Nasdaq).</li>
+</ol>
+<p><b>Why it matters:</b> one takedown halved the money within a year, but the market did not disappear: the money moved to rivals. SiliconANGLE called takedowns a game of Whac-A-Mole.</p>
+<p class="src">Sources: <a href="https://www.justice.gov/opa/pr/justice-department-investigation-leads-shutdown-largest-online-darknet-marketplace" target="_blank" rel="noopener">US Justice Department</a> · <a href="https://www.bleepingcomputer.com/news/legal/germany-takes-down-hydra-worlds-largest-darknet-market/" target="_blank" rel="noopener">BleepingComputer</a> · <a href="https://cyberscoop.com/hydra-market-sting-germany-bka/" target="_blank" rel="noopener">CyberScoop</a> · <a href="https://www.theregister.com/2022/04/05/us_germany_hydra" target="_blank" rel="noopener">The Register</a> · <a href="https://www.upi.com/Top_News/World-News/2022/04/06/German-US-authorities-seize-worlds-largest-darknet-marketplace/4051649215738/" target="_blank" rel="noopener">UPI</a> · <a href="https://siliconangle.com/2022/04/05/worlds-largest-darknet-market-hydra-taken-german-police/" target="_blank" rel="noopener">SiliconANGLE</a> · <a href="https://www.nasdaq.com/articles/darknet-revenues-fell-after-hydras-shutdown:-chainalysis" target="_blank" rel="noopener">Nasdaq (Chainalysis)</a></p></details>
+<br><details class="card case"><summary><b>Case file: Archetyp Market, from rise to takedown (2025)</b><span class="chev">▾</span></summary>
+<p class="mut">The longest-running drug market of its time, and the operations that followed its fall.</p>
+<ol>
+<li><b>Before June 2025:</b> Archetyp had over 600,000 users and at least €250 million in transactions (Eurojust, The Register). It was one of the few markets to allow fentanyl and other synthetic opioids.</li>
+<li><b>June 2025 (Operation Deep Sentinel):</b> Police seized servers in the Netherlands, arrested the administrator in Barcelona, and targeted a moderator and six top vendors. About €7.8 million was seized from its biggest vendor.</li>
+<li><b>May 2025 to October 2026 (Operation TorNado):</b> Europol and 14 countries arrested 354 vendors and buyers tied to five closed markets, including Archetyp (BleepingComputer, Help Net Security).</li>
+</ol>
+<p><b>Why it matters:</b> police now follow the money and the users of a market after it is gone, so shutting a site is the start of the case, not the end.</p>
+<p class="src">Sources: <a href="https://www.theregister.com/2025/06/16/archetyp_takedown_eurocops_arrest_suspected/" target="_blank" rel="noopener">The Register</a> · <a href="https://www.eurojust.europa.eu/news/largest-illegal-trading-platform-drugs-taken-down" target="_blank" rel="noopener">Eurojust</a> · <a href="https://www.bleepingcomputer.com/news/security/police-arrest-354-vendors-buyers-in-global-cybercrime-crackdown/" target="_blank" rel="noopener">BleepingComputer</a></p></details></section>
+
+<section id="outlook"><h1>Outlook (estimates, not predictions)</h1>
+<p>Nobody can say what will happen. These are patterns seen in the data so far:</p>
+<div class="grid">
+<div class="card"><b>Replacement is fast</b><p>After Hydra fell, OMG!OMG!, Mega and Blacksprut rose. After Abacus vanished, TorZon rose. Europol’s 2026 assessment names quick replacement as a current trend.</p></div>
+<div class="card"><b>Totals rebound</b><p>Flows dropped in 2022, then climbed to about $2.6B by 2025 despite repeated takedowns.</p></div>
+<div class="card"><b>Enforcement is shifting to people</b><p>Recent operations (RapTOR, TorNado) chase vendors and buyers of markets already offline.</p></div>
+<div class="card"><b>Product mix is changing</b><p>On-chain fentanyl flows fell sharply in 2025 per Chainalysis.</p></div></div>
+<p class="note">If this pattern holds, expect more takedowns followed by new markets. That is a trend, not a forecast.</p></section>
+<section id="sources"><h1>Sources</h1><p class="mut" id="srcsum"></p>
+<p class="note"><b>How to read this.</b> Primary sources are police, courts and the research firms that measured the data. Secondary sources are news outlets and aggregators. Every story on DarkLens names its source, and claims from criminals’ own sites are labeled as claims. Counts show how many stories mention each source.</p>
+<div id="srclist"></div></section>
+</main>
+<footer><div class="w">DarkLens reports on publicly published research and news. It does not link to, access or help anyone use illegal marketplaces. Figures are estimates from third parties and may be revised. Sources: Chainalysis, Europol, Eurojust, ICE, The Register, Help Net Security, Nasdaq, Crypto Times, KoinX, Axis Intelligence.</div></footer>
+<script>
+var E=[
+{d:"2026-11-13",t:"Seizure",h:"Operation TorNado: 354 arrests",b:"Europol and 14 countries targeted vendors and buyers of five already-closed markets (Archetyp, Bohemia, Nemesis, Kingdom, Tor2Door). Seized: US over €150M in cash and crypto and 4.8 tonnes of drugs; Europe over €60M and 950 kg.",s:"Europol via Help Net Security"},
+{d:"2026-03-09",t:"Seizure",h:"Operation Alice: 373,000 dark web sites taken offline",b:"Europol dismantled a large scam network, seizing 105 servers and identifying the operator.",s:"TechRadar"},
+{d:"2026-02-19",t:"Report",h:"Chainalysis: darknet flows near $2.6B in 2025",b:"Flows kept rising despite enforcement. On-chain fentanyl activity fell sharply. Fraud-shop revenue dropped from about $225M to $87.5M. TorZon named dominant Western-facing market.",s:"Chainalysis 2026 Crypto Crime Report"},
+{d:"2025-07-01",t:"Crash",h:"Abacus Market disappears",b:"Abacus, the top Western-facing market in 2024 (about $43.3M on-chain), vanished in July 2025.",s:"Chainalysis, as summarized by darknet-market-guide-2026"},
+{d:"2025-07-02",t:"New",h:"TorZon becomes the leading Western-facing market",b:"Chainalysis describes TorZon as Abacus’s dominant successor and a central node in supplier networks between markets.",s:"Chainalysis via Gizmodo"},
+{d:"2025-06-16",t:"Seizure",h:"Archetyp Market dismantled (Operation Deep Sentinel)",b:"Longest-running drug market, over 600,000 users, at least €250M volume. Admin arrested in Barcelona; about €7.8M seized from its biggest vendor.",s:"The Register; Eurojust"},
+{d:"2025-05-22",t:"Seizure",h:"Operation RapTOR: 270 arrests",b:"Infrastructure from Nemesis, Tor2Door, Bohemia and Kingdom markets seized, with record JCODE seizures.",s:"US ICE"},
+{d:"2025-02-01",t:"Update",h:"Kraken market leads 2024 revenue",b:"Kraken received about $737M on-chain in 2024, up 68%, overtaking Mega as the top market by revenue.",s:"Chainalysis 2025 report via KoinX"},
+{d:"2022-10-01",t:"Crash",h:"Brain Dumps stolen-card shop collapses",b:"The biggest stolen banking data shop of 2022 saw revenue fall almost to zero in October, for unknown reasons.",s:"Chainalysis via Nasdaq"},
+{d:"2022-04-01",t:"Seizure",h:"Hydra seized by US and German authorities",b:"Hydra held over 75% of market revenue in 2021. Total flows fell from $2.6B (2021) to $1.3B (2022).",s:"Chainalysis; Axis Intelligence"},
+{"d": "2026-11-23", "t": "New", "h": "ShinyHunters claims comeback on a new Tor leak site", "b": "A statement claiming to come from the ShinyHunters extortion group appeared on a new Tor leak site on 23 November 2026, announcing its return about two months after arrests.", "s": "SOCRadar, 25 Nov 2026", "r": "The post uses revoked PGP keys to claim continuity with the old group. It is a claim from a criminal site, and it has not been independently confirmed that the original operators are behind it. Groups often reappear under a familiar name after arrests, whether or not the same people are involved.", "m": "It shows the replacement pattern again: arrests do not necessarily end an extortion brand. Companies should treat a claimed leak as a prompt to check their own exposure, not as proof of a breach."},
+{"d": "2026-11-20", "t": "Update", "h": "Kazakhstan court database listed for sale on dark web", "b": "A seller claimed a Kazakhstan Supreme Court database and listed data on about 16.6 million citizens for $50,000.", "s": "SOCRadar weekly roundup; Dark Web Decoded (Nov 2026)", "r": "These are sale listings posted by an unknown seller on an underground forum, and the sources report them as claims. They have not been confirmed by Kazakh authorities in the material found here.", "m": "Large government-linked data sales show that a breach often reaches the dark web only after the data has been stolen. Affected people should watch for phishing that uses real personal details."},
+{"d": "2026-11-16", "t": "Report", "h": "NordVPN finds $200 dark web kit aimed at GTA 6 gamers", "b": "NordVPN researchers found a roughly $200 malware bundle on 16 November 2026, built to exploit PC gamers searching for the upcoming GTA 6.", "s": "Dark Web Decoded, citing NordVPN threat intelligence", "r": "Criminals sell ready-made scam kits that attach themselves to a popular upcoming release, because many people search for early access and fake downloads. A low price lets almost anyone run the scam.", "m": "It shows how the dark web economy sells tools as well as stolen data. Download games and updates only from official stores."},
+{"d": "2026-11-09", "t": "Update", "h": "Richmond Public Schools says data from October attack may be on dark web", "b": "On 9 November 2026 the school system confirmed that data from a 21 October cyberattack may have been posted on the dark web.", "s": "Dark Web Decoded; Government Technology (reported Nov 2026)", "r": "The school system said the data may have been posted, which is not a confirmation of exactly what was taken. Ransomware groups often post stolen data when a victim does not pay.", "m": "Schools hold sensitive data on students and staff. Families should watch for fraud attempts and change passwords on any linked accounts."},
+{"d": "2026-11-06", "t": "Crash", "h": "Omerta Market shuts down after server IP leak", "b": "Omerta, a market launched on 21 Nov 2025, was forced to close after a security breach exposed its real server infrastructure. The report links the failure to careless, AI-assisted coding.", "s": "GBHackers, 6 Nov 2026"},
+{"d": "2026-10-07", "t": "Update", "h": "Empire Market co-creator sentenced to 40 years", "b": "A Virginia man who co-created and operated the Empire Market dark web marketplace received a 40-year federal prison sentence.", "s": "US Department of Justice (N.D. Illinois), 7 Oct 2026"},
+{"d": "2026-03-05", "t": "Seizure", "h": "FBI and Europol seize LeakBase stolen-credentials forum", "b": "The forum used to trade stolen credentials was seized in March 2026. Its admin was later reported arrested in Russia (25 Mar 2026).", "s": "The Hacker News"}
+];
+var L=[],seen=0;try{var sv=localStorage.getItem("dl_seen");if(sv===null){seen=Date.now();localStorage.setItem("dl_seen",String(seen))}else seen=+sv||0}catch(e){}
+function isNew(e){return !!e.ts&&e.ts>seen}
+var OPEN={};
+function ak(s){return String(s).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;")}
+var X={
+'Operation TorNado: 354 arrests':{r:'Europol and police in 14 countries spent May 2025 to October 2026 going after vendors and buyers who used five markets that were already shut: Archetyp, Bohemia, Nemesis, Kingdom and Tor2Door. Earlier takedowns gave investigators intelligence, and police traced the money to identify people.',m:'Enforcement is moving from closing websites to arresting users. Europol’s 2026 assessment also notes that criminals move quickly to new platforms after a shutdown.'},
+'Operation Alice: 373,000 dark web sites taken offline':{r:'Europol began investigating this scam network in 2021. On 9 March 2026 it launched Operation Alice, first targeting the platform’s operator, then taking down the network: more than 373,000 sites and 105 servers.',m:'One operator can run a huge number of sites, so a lot of what looks like a busy dark web is a single network. It is also a reminder that many dark web shops are scams.'},
+'Chainalysis: darknet flows near $2.6B in 2025':{r:'Chainalysis says flows kept rising despite repeated enforcement. Contributing shifts it reports: Abacus vanished and TorZon took over as the leading Western-facing market, on-chain fentanyl activity fell sharply, and fraud-shop revenue dropped from about $225M to $87.5M.',m:'Takedowns have not shrunk the total for long. Note that these are crypto flows to known market addresses, not profit.'},
+'Abacus Market disappears':{r:'Abacus was the top Western-facing market in 2024, receiving about $43.3M on-chain, and disappeared in July 2025. The sources here do not state why. Sudden disappearances like this are often called exit scams, but that is not confirmed in this case.',m:'When a top market vanishes, its users move on. Here they moved to TorZon, which Chainalysis calls the dominant successor.'},
+'TorZon becomes the leading Western-facing market':{r:'After Abacus closed, Chainalysis describes TorZon as the dominant Western-facing market and a central node in the supply links between markets.',m:'It is the replacement pattern in action: one market falls and another takes its place within months.'},
+'Archetyp Market dismantled (Operation Deep Sentinel)':{r:'Police spent years mapping the platform’s technical setup and following transactions and forensic evidence with international partners. Servers in the Netherlands were seized, the German administrator was arrested in Barcelona, and a moderator and six top vendors were targeted. Archetyp was one of the few markets to allow fentanyl and other synthetic opioids.',m:'It was the longest-running market, with over 600,000 users and at least €250M in transactions, so its fall removed a major supply route.'},
+'Operation RapTOR: 270 arrests':{r:'It built on earlier joint operations (JCODE). Police seized the infrastructure of Nemesis, Tor2Door, Bohemia and Kingdom markets, which gave investigators worldwide leads and evidence.',m:'It produced record seizures, and the leads later fed operations such as TorNado.'},
+'Kraken market leads 2024 revenue':{r:'Chainalysis reports Kraken received about $737M on-chain in 2024, up 68%, overtaking Mega as the top market by revenue. The report does not give a single cause for the growth.',m:'Revenue is concentrated in a few Russian-language markets, so one takedown can change the whole picture.'},
+'Brain Dumps stolen-card shop collapses':{r:'Brain Dumps was the biggest shop for stolen banking data in 2022, and its revenue fell almost to zero in October. Chainalysis said the reason was unknown.',m:'Fraud shops can collapse suddenly without any police announcement, which makes their revenue volatile.'},
+'Hydra seized by US and German authorities':{r:'US and German authorities took Hydra down in April 2022. It had more than 19,000 seller accounts and over 17 million customers, and held over 75% of market revenue in 2021.',m:'Total flows fell from $2.6B (2021) to $1.3B (2022), and average daily revenue dropped from about $4.2M to about $447K. Rivals OMG!OMG!, Mega and Blacksprut rose, and over half of OMG!OMG!’s revenue came from former Hydra users.'},
+'Omerta Market shuts down after server IP leak':{r:'A critical security breach exposed Omertà’s real server infrastructure, forcing it to close less than a year after its November 2025 launch. The report blames operators who put profit ahead of real security, and a growing reliance on AI-written code.',m:'New markets can fail from weak security alone, without any police action.'},
+'Empire Market co-creator sentenced to 40 years':{r:'A Virginia man who co-created and operated the Empire Market marketplace was convicted and received a 40-year federal prison sentence, announced by the US Department of Justice.',m:'Prosecutions continue long after a market goes offline, and operators can face very long sentences.'},
+'FBI and Europol seize LeakBase stolen-credentials forum':{r:'The FBI and Europol seized the forum used to trade stolen credentials on 5 March 2026. Its admin was reported arrested in Russia on 25 March.',m:'Hubs that trade stolen logins are enforcement targets. For businesses and individuals, leaked credentials are a real risk, so change reused passwords and turn on two-factor authentication.'}
+};
+function more(e){var x=X[e.h]||{},r=e.r||x.r,m=e.m||x.m;if(!r&&!m)return '';return '<div class="more">'+(r?'<b>'+(e.bot&&!e.ai?'What the source says':'What happened and why')+'</b>'+esc(r):'')+(m?'<b>Why it matters</b>'+esc(m):'')+'</div>'}
+document.addEventListener('toggle',function(ev){var d=ev.target;if(d&&d.dataset&&d.dataset.k!==undefined){if(d.open)OPEN[d.dataset.k]=1;else delete OPEN[d.dataset.k]}},true);
+var types=["All","New","Update","Crash","Seizure","Report","Bot"],cur="All",B=[];
+function mon(d){var m=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],p=d.split("-");return m[+p[1]-1]+" "+p[0]}
+function esc(s){return s.replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
+var LK={"Operation TorNado: 354 arrests": "https://www.bleepingcomputer.com/news/security/police-arrest-354-vendors-buyers-in-global-cybercrime-crackdown/", "Operation Alice: 373,000 dark web sites taken offline": "https://www.techradar.com/pro/security/global-europol-crackdown-knocks-over-373-000-dark-web-sites-offline", "Chainalysis: darknet flows near $2.6B in 2025": "https://www.cryptotimes.io/2026/02/19/darknet-crypto-drug-markets-hit-2-5b-despite-crackdown-chainalysis/", "Archetyp Market dismantled (Operation Deep Sentinel)": "https://www.theregister.com/2025/06/16/archetyp_takedown_eurocops_arrest_suspected/", "Operation RapTOR: 270 arrests": "https://www.ice.gov/news/releases/ice-europol-law-enforcement-partners-dismantle-major-illicit-drug-networks-global", "Kraken market leads 2024 revenue": "https://www.koinx.com/stats/darknet-crypto-tax-statistics", "Brain Dumps stolen-card shop collapses": "https://www.nasdaq.com/articles/darknet-revenues-fell-after-hydras-shutdown:-chainalysis", "Hydra seized by US and German authorities": "https://www.nasdaq.com/articles/darknet-revenues-fell-after-hydras-shutdown:-chainalysis", "Omerta Market shuts down after server IP leak": "https://gbhackers.com/?p=172398", "Empire Market co-creator sentenced to 40 years": "https://www.justice.gov/usao-ndil/pr/co-creator-dark-web-marketplace-sentenced-40-years-federal-prison"};
+function card(e){var x=X[e.h]||{},ex=!!(e.r||e.m||x.r||x.m),lk=e.l||LK[e.h],src='Source: '+esc(e.s)+(lk&&/^https?:\/\//.test(lk)?' &middot; <a href="'+ak(lk)+'" target="_blank" rel="noopener" style="color:var(--ac)">Read source &rarr;</a>':'');
+var head='<span class="tag t-'+e.t+'">'+e.t+'</span>'+(e.bot?' <span class="tag t-Bot">BOT</span>':'')+' <span class="d">'+mon(e.d)+'</span>'+(isNew(e)?' <span class="tag t-New">NEW</span>':'')+'<h3>'+esc(e.h)+'</h3>';
+if(!ex)return '<div class="ev">'+head+(e.b?'<div>'+esc(e.b)+'</div>':'')+'<div class="src">'+src+'</div></div>';
+return '<details class="ev"'+(OPEN[e.h]?' open':'')+' data-k="'+ak(e.h)+'"><summary>'+head+'<span class="chev">\u25be</span><div>'+esc(e.b)+'</div><div class="src">'+src+'</div></summary>'+more(e)+'</details>'}
+function sorted(){return E.concat(L,B).sort(function(a,b){return a.d<b.d?1:a.d>b.d?-1:(b.ts||0)-(a.ts||0)})}
+function render(){var q=document.getElementById("q").value.toLowerCase(),h="";
+sorted().forEach(function(e){if((cur=="All"||e.t==cur||(cur=="Bot"&&e.bot))&&(e.h+e.b+e.s).toLowerCase().indexOf(q)>-1)h+=card(e)});
+document.getElementById("tl").innerHTML=h||'<p class="mut">No matches.</p>'}
+function chips(){var c=document.getElementById("chips");c.innerHTML="";types.forEach(function(t){var b=document.createElement("button");b.textContent=t;b.className=t==cur?"on":"";b.onclick=function(){cur=t;chips();render()};c.appendChild(b)})}
+function rf(){document.getElementById("feed").innerHTML=sorted().slice(0,3).map(card).join("")}rf();
+document.getElementById("q").oninput=render;chips();render();
+var D=[["2021",2.6],["2022",1.3],["2024",2.0],["2025",2.6]],s="",chartSvg="";
+(function(){var X={"2021":50,"2022":150,"2024":350,"2025":450},gl="",sg="",dt="";
+[1,2].forEach(function(v){var y=210-v*70;gl+='<line x1="50" x2="500" y1="'+y+'" y2="'+y+'" stroke="var(--bd)" stroke-dasharray="3 4"/><text x="8" y="'+(y+4)+'">$'+v+'B</text>'});
+for(var i=1;i<4;i++){var a=D[i-1],b=D[i],x1=X[a[0]],x2=X[b[0]],y1=210-a[1]*70,y2=210-b[1]*70,up=b[1]>=a[1],c=up?'var(--new)':'var(--seiz)',gap=(+b[0])-(+a[0])>1,p=Math.round((b[1]/a[1]-1)*100);
+sg+='<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+c+'" stroke-width="3" stroke-linecap="round"'+(gap?' stroke-dasharray="8 6"':'')+'/>';
+sg+='<text x="'+((x1+x2)/2)+'" y="'+(((y1+y2)/2)-14)+'" text-anchor="middle" font-weight="700" style="fill:'+c+'">'+(up?'▲ +':'▼ ')+p+'%</text>'}
+D.forEach(function(d,i){var x=X[d[0]],y=210-d[1]*70,c=i==0?'var(--ac)':(d[1]>=D[i-1][1]?'var(--new)':'var(--seiz)');dt+='<circle cx="'+x+'" cy="'+y+'" r="6" fill="'+c+'"/><text x="'+x+'" y="'+(y-12)+'" text-anchor="middle" font-weight="700">$'+d[1].toFixed(1)+'B</text><text x="'+x+'" y="232" text-anchor="middle">'+d[0]+'</text>'});
+chartSvg=gl+sg+dt+'<text x="250" y="232" text-anchor="middle" style="fill:var(--mut)">2023: no confirmed figure</text>';
+document.getElementById("tick").innerHTML='<b class="t-New">▲ +30% vs 2024</b> · $2.6B in 2025';})();
+for(var i=0;i<0;i++){var h=D[i][1]*70,x=40+i*120;s+='<rect x="'+x+'" y="'+(210-h)+'" width="70" height="'+h+'" rx="6" fill="var(--ac)"/><text x="'+(x+35)+'" y="'+(202-h)+'" text-anchor="middle" font-weight="700">$'+D[i][1].toFixed(1)+'B</text><text x="'+(x+35)+'" y="232" text-anchor="middle">'+D[i][0]+'</text>'}
+document.getElementById("chart").innerHTML=chartSvg+'<line x1="20" x2="510" y1="210" y2="210" stroke="var(--bd)"/>';
+(function(){var b="";for(var i=0;i<D.length;i++){var h=D[i][1]*70,x=40+i*120;b+='<rect x="'+x+'" y="'+(210-h)+'" width="70" height="'+h+'" rx="6" fill="var(--ac)"/><text x="'+(x+35)+'" y="'+(202-h)+'" text-anchor="middle" font-weight="700">$'+D[i][1].toFixed(1)+'B</text><text x="'+(x+35)+'" y="232" text-anchor="middle">'+D[i][0]+'</text>'}document.getElementById("bars").innerHTML=b+'<line x1="20" x2="510" y1="210" y2="210" stroke="var(--bd)"/>'})();
+function route(){var h=(location.hash||"#overview").slice(1);if(!document.getElementById(h))h="overview";
+document.querySelectorAll("section").forEach(function(x){x.classList.toggle("on",x.id==h)});
+document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")=="#"+h)});window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);route();
+(function(){
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(pointer:fine)').matches,dpr=Math.min(devicePixelRatio||1,2),M={x:-999,y:-999,on:false},T=null;
+if(fine&&!rm)document.body.classList.add('fx');
+function tilt(e){if(!fine||rm)return;var t=e.target.closest&&e.target.closest('.card,details.ev,div.ev');if(T&&T!==t)T.style.transform='';T=t;if(!t)return;var r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform='perspective(800px) rotateX('+(-y*8).toFixed(2)+'deg) rotateY('+(x*10).toFixed(2)+'deg) translateZ(6px)'}
+addEventListener('pointermove',function(e){M.x=e.clientX;M.y=e.clientY;M.on=true;if(fine&&!rm){var c=document.getElementById('cur');c.style.opacity=1;c.style.transform='translate('+e.clientX+'px,'+e.clientY+'px)';c.classList.toggle('hot',!!(e.target.closest&&e.target.closest('a,button,summary,input')))}tilt(e)});
+document.documentElement.addEventListener('pointerleave',function(){M.on=false;if(T){T.style.transform='';T=null}document.getElementById('cur').style.opacity=0});
+var cv=document.getElementById('px'),cx=cv.getContext('2d'),W,H,cols,drops,fs=16,CH='0123456789ABCDEF<>/{}#$%';
+function size(){W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);cols=Math.ceil(W/fs);drops=[];for(var i=0;i<cols;i++)drops.push(Math.random()*H/fs);cx.fillStyle='#04070a';cx.fillRect(0,0,W,H)}
+size();addEventListener('resize',size);
+function rain(){cx.fillStyle='rgba(4,7,10,.14)';cx.fillRect(0,0,W,H);cx.font='14px JetBrains Mono,monospace';
+for(var i=0;i<cols;i++){var x=i*fs,y=drops[i]*fs,dx=x-M.x,dy=y-M.y,d=Math.sqrt(dx*dx+dy*dy)||1,near=d<140;cx.fillStyle=near?'#eafff6':'rgba(0,255,156,'+(.35+Math.random()*.25)+')';cx.fillText(CH[Math.floor(Math.random()*CH.length)],x+(near?dx/d*(140-d)*.15:0),y);if(y>H&&Math.random()>.975)drops[i]=0;drops[i]+=near?.5:1}
+if(M.on)for(var k=0;k<10;k++){var a=Math.random()*6.283,r=Math.random()*90,px=Math.round((M.x+Math.cos(a)*r)/8)*8,py=Math.round((M.y+Math.sin(a)*r)/8)*8;cx.fillStyle='rgba(0,255,156,'+(.25+Math.random()*.5)+')';cx.fillRect(px,py,6,6)}}
+var g=document.getElementById('globe'),gx=g.getContext('2d'),ang=0,tl=.3,P=[],N=[[.6,1],[-.2,2.4],[.3,4.2],[-.5,5.4]];
+function gsize(){var r=g.getBoundingClientRect();g.width=r.width*dpr;g.height=r.height*dpr;gx.setTransform(dpr,0,0,dpr,0,0)}
+for(var la=-75;la<=75;la+=15)for(var lo=0;lo<360;lo+=10)P.push([la*Math.PI/180,lo*Math.PI/180]);
+function pr(la,lo,R,a,b){var x=Math.cos(la)*Math.sin(lo+ang),y=Math.sin(la),z=Math.cos(la)*Math.cos(lo+ang),y2=y*Math.cos(tl)-z*Math.sin(tl),z2=y*Math.sin(tl)+z*Math.cos(tl);return[a+x*R,b-y2*R,z2]}
+function line(f,R,a,b){var on=false;gx.beginPath();for(var i=0;i<=60;i++){var p=f(i);if(p[2]<0){on=false;continue}if(!on){gx.moveTo(p[0],p[1]);on=true}else gx.lineTo(p[0],p[1])}gx.stroke()}
+function gdraw(t){if(!g.offsetParent)return;var w=g.width/dpr,h=g.height/dpr;if(!w)return;var R=Math.min(w,h)*.42,a=w/2,b=h/2;gx.clearRect(0,0,w,h);gx.lineWidth=1;gx.strokeStyle='rgba(0,255,156,.3)';
+for(var l=-60;l<=60;l+=30)line(function(i){return pr(l*Math.PI/180,i*Math.PI/30,R,a,b)},R,a,b);
+for(var m=0;m<360;m+=30)line(function(i){return pr((i-30)*Math.PI/60*1,m*Math.PI/180,R,a,b)},R,a,b);
+P.forEach(function(q){var p=pr(q[0],q[1],R,a,b);gx.fillStyle='rgba(0,255,156,'+(p[2]>0?.3+.6*p[2]:.1)+')';gx.fillRect(p[0],p[1],2.4,2.4)});
+N.forEach(function(q,i){var p=pr(q[0],q[1],R,a,b);if(p[2]<=0)return;var s=7+3*Math.sin((t||0)/300+i);gx.fillStyle='#ff5c7a';gx.fillRect(p[0]-3,p[1]-3,6,6);gx.strokeStyle='rgba(255,92,122,.6)';gx.strokeRect(p[0]-s,p[1]-s,2*s,2*s)})}
+gsize();addEventListener('resize',gsize);
+if(rm){for(var i=0;i<40;i++)rain();gdraw(0)}else{var last=0;(function frame(t){requestAnimationFrame(frame);if(document.hidden)return;ang+=.004+(M.on?(M.x/innerWidth-.5)*.01:0);if(M.on)tl+=((.3+(M.y/innerHeight-.5)*.6)-tl)*.05;if(t-last>45){last=t;rain()}gdraw(t)})(0)}
+})();
+(function(){fetch('feed.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(a){if(!Array.isArray(a))return;
+B=a.slice(0,60).filter(function(e){return e&&e.t&&/^\d{4}-\d\d-\d\d$/.test(e.d||'')}).map(function(e){return{d:e.d,t:['Seizure','Crash','Update','New','Report'].indexOf(e.k)>-1?e.k:'Report',bot:true,ai:!!e.ai,h:String(e.t),b:'',r:String(e.r||''),m:String(e.m||''),s:String(e.s||''),l:String(e.l||''),ts:+e.ts||0}});refreshAll()}).catch(function(){})})();
+var STATS=[
+['\u2248 $2.6B','Estimated crypto flows to darknet markets in 2025','Chainalysis, 2026 Crypto Crime Report'],
+['354','Arrests in Operation TorNado (May 2025 to Oct 2026)','Europol, reported 13 Nov 2026'],
+['$737M','Largest single market in 2024 (Kraken) before later shifts','Chainalysis, 2025 report'],
+['TorZon','Named the dominant Western-facing market after Abacus vanished','Chainalysis, 2026'],
+['373,000','Dark web sites taken offline in Operation Alice, March 2026','Europol via TechRadar'],
+['600,000+','Users of Archetyp Market, the longest-running drug market, taken down June 2025','Eurojust; The Register'],
+['\u2265 \u20ac250M','Transaction volume of Archetyp Market','The Register, Jun 2025'],
+['270','Arrests in Operation RapTOR, May 2025','US ICE'],
+['$1.3B','Estimated darknet market flows in 2022, down from $2.6B after Hydra was seized','Chainalysis via Nasdaq'],
+['$4.2M \u2192 $447K','Average daily market revenue before and after the Hydra seizure','Chainalysis via Nasdaq'],
+['$87.5M','Fraud-shop revenue in 2025, down from about $225M','Chainalysis 2026 via KoinX'],
+['40 years','Federal prison sentence for the Empire Market co-creator','US Department of Justice, Oct 2026'],
+['16.6M','Citizen records claimed in a listing for a Kazakhstan court database (unconfirmed claim)','SOCRadar; Dark Web Decoded']
+];
+var PICK=(function(){var a=STATS.slice(),i,j,t;for(i=a.length-1;i>0;i--){j=Math.floor(Math.random()*(i+1));t=a[i];a[i]=a[j];a[j]=t}return a.slice(0,3)})();
+var BS=null,LU=0;
+function stats(){var el=document.getElementById('stats');if(!el)return;if(BS&&BS.length){el.innerHTML=BS.map(function(x){return '<div class="card"><div class="big">'+esc(x[0])+'</div><div>'+esc(x[1])+'</div><div class="src">'+esc(x[2])+'</div></div>'}).join('');return}var l=sorted()[0],h='';
+if(l)h+='<div class="card"><div class="big">LATEST</div><div>'+esc(l.h)+'</div><div class="src">'+esc(l.s)+' &middot; '+mon(l.d)+'</div></div>';
+PICK.forEach(function(x){h+='<div class="card"><div class="big">'+esc(x[0])+'</div><div>'+esc(x[1])+'</div><div class="src">'+esc(x[2])+'</div></div>'});
+el.innerHTML=h}
+function drawMoney(P){
+P=P.slice().sort(function(a,b){return a.y-b.y});if(!P.length)return;
+var n=P.length,y0=P[0].y,y1=P[n-1].y,mx=0,i,c;P.forEach(function(p){if(p.v>mx)mx=p.v});mx*=1.12;var R=170/mx;
+var YE=Math.max(y1,2029);function X(y){return 50+(y-y0)/((YE-y0)||1)*440}
+function Y(v){return 210-v*R}
+var st=mx<=4?1:mx<=10?2:5,g='',s='',d='',miss=[],fut=[],fy='';for(var yy=y1+1;yy<=YE;yy++){fut.push(yy);fy+='<line x1="'+X(yy)+'" y1="60" x2="'+X(yy)+'" y2="210" stroke="var(--bd)" stroke-dasharray="2 5"/><text x="'+X(yy)+'" y="232" text-anchor="middle" style="opacity:.5">'+yy+'</text><text x="'+X(yy)+'" y="140" text-anchor="middle" style="opacity:.45">?</text>'}
+for(var v=st;v<mx;v+=st)g+='<line x1="50" x2="500" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="var(--bd)" stroke-dasharray="3 4"/><text x="8" y="'+(Y(v)+4)+'">$'+v+'B</text>';
+for(i=1;i<n;i++){var a=P[i-1],b=P[i],up=b.v>=a.v,gap=b.y-a.y>1,pc=Math.round((b.v/a.v-1)*100);c=up?'var(--new)':'var(--seiz)';
+s+='<line x1="'+X(a.y)+'" y1="'+Y(a.v)+'" x2="'+X(b.y)+'" y2="'+Y(b.v)+'" stroke="'+c+'" stroke-width="3" stroke-linecap="round"'+(gap?' stroke-dasharray="8 6"':'')+'/>';
+s+='<text x="'+((X(a.y)+X(b.y))/2)+'" y="'+(((Y(a.v)+Y(b.v))/2)-14)+'" text-anchor="middle" font-weight="700" style="fill:'+c+'">'+(up?'\u25b2 +':'\u25bc ')+pc+'%</text>';
+for(var m=a.y+1;m<b.y;m++)miss.push(m)}
+P.forEach(function(p,i){c=i==0?'var(--ac)':(p.v>=P[i-1].v?'var(--new)':'var(--seiz)');var x=X(p.y),y=Y(p.v);
+d+='<circle cx="'+x+'" cy="'+y+'" r="6" fill="'+(p.u?'var(--bg)':c)+'" stroke="'+c+'" stroke-width="3"/><text x="'+x+'" y="'+(y-12)+'" text-anchor="middle" font-weight="700">$'+p.v.toFixed(1)+'B'+(p.u?'*':'')+'</text><text x="'+x+'" y="232" text-anchor="middle">'+p.y+'</text>'});
+document.getElementById('chart').innerHTML=g+fy+s+d+'<line x1="20" x2="510" y1="210" y2="210" stroke="var(--bd)"/>';
+var slots=YE-y0+1,sp=440/slots,bw=Math.min(60,Math.floor(sp)-8),bs='',k,pt;
+for(k=0;k<slots;k++){var yr=y0+k,x=40+k*sp+(sp-bw)/2;pt=null;P.forEach(function(q){if(q.y==yr)pt=q});
+if(pt){var h=pt.v*R;bs+='<rect x="'+x+'" y="'+(210-h)+'" width="'+bw+'" height="'+h+'" rx="6" fill="var(--ac)" fill-opacity="'+(pt.u?.45:1)+'"/><text x="'+(x+bw/2)+'" y="'+(202-h)+'" text-anchor="middle" font-weight="700">$'+pt.v.toFixed(1)+'B'+(pt.u?'*':'')+'</text><text x="'+(x+bw/2)+'" y="232" text-anchor="middle">'+yr+'</text>'}
+else{bs+='<rect x="'+x+'" y="186" width="'+bw+'" height="24" rx="4" fill="none" stroke="var(--bd)" stroke-dasharray="3 3"/><text x="'+(x+bw/2)+'" y="202" text-anchor="middle" style="opacity:.5">?</text><text x="'+(x+bw/2)+'" y="232" text-anchor="middle" style="opacity:.5">'+yr+'</text>'}}
+document.getElementById('bars').innerHTML=bs+'<line x1="20" x2="510" y1="210" y2="210" stroke="var(--bd)"/>';
+var L2=P[n-1],pv=n>1?P[n-2]:null,t=document.getElementById('tick');
+if(t)t.innerHTML=pv?'<b class="'+(L2.v>=pv.v?'t-New':'t-Crash')+'">'+(L2.v>=pv.v?'\u25b2 +':'\u25bc ')+Math.round((L2.v/pv.v-1)*100)+'% vs '+pv.y+'</b> \u00b7 $'+L2.v.toFixed(1)+'B in '+L2.y:'$'+L2.v.toFixed(1)+'B in '+L2.y;
+var note=document.getElementById('mnote');if(!note){note=document.createElement('div');note.id='mnote';note.className='src';document.getElementById('chart').parentNode.appendChild(note)}
+note.textContent=(fut.length?'Awaiting data: '+fut.join(', ')+'. Annual figures are published after the year ends, and nothing here is a prediction. ':'')+(miss.length?'No confirmed figure for: '+miss.join(', ')+'. ':'')+(P.some(function(p){return p.u})?'* hollow dot or faded bar = added by the bot from a trusted source, not yet confirmed. ':'')+'Chart data comes from money.json, kept by the bot.'}
+var SRC=[
+['Law enforcement','US Department of Justice','justice.gov','Indictments, seizures and sentences'],
+['Law enforcement','Europol','europol.europa.eu','European police coordination'],
+['Law enforcement','Eurojust','eurojust.europa.eu','EU judicial cooperation'],
+['Law enforcement','ICE','ice.gov','US customs and homeland security investigations'],
+['Law enforcement','IRS','irs.gov','US tax crime investigators'],
+['Research','Chainalysis','chainalysis.com','Blockchain analysis, yearly crypto crime reports'],
+['Research','SOCRadar','socradar.io','Dark web threat intelligence'],
+['Research','NordVPN','nordvpn.com','Security research team'],
+['News','BleepingComputer','bleepingcomputer.com','Security news'],
+['News','The Hacker News','thehackernews.com','Security news'],
+['News','SecurityWeek','securityweek.com','Security news'],
+['News','Krebs on Security','krebsonsecurity.com','Investigative cybercrime reporting'],
+['News','Dark Reading','darkreading.com','Security news'],
+['News','The Record','therecord.media','Cybercrime and policy news'],
+['News','The Register','theregister.com','Tech and security news'],
+['News','Help Net Security','helpnetsecurity.com','Security news'],
+['News','Infosecurity Magazine','infosecurity-magazine.com','Security news'],
+['News','CyberScoop','cyberscoop.com','Cybersecurity news'],
+['News','Cyble','cyble.com','Threat research blog'],
+['News','Wired','wired.com','Security reporting'],
+['News','TechRadar','techradar.com','Tech and security news'],
+['News','GBHackers','gbhackers.com','Security news'],
+['News','Nasdaq','nasdaq.com','Republishes Chainalysis findings'],
+['News','Crypto Times','cryptotimes.io','Crypto news'],
+['News','KoinX','koinx.com','Crypto statistics'],
+['News','UPI','upi.com','Wire service'],
+['News','SiliconANGLE','siliconangle.com','Tech news'],
+['Aggregator (secondary)','Dark Web Decoded','darkwebdecoded.com','Collects dark web stories from other outlets'],
+['Aggregator (secondary)','Axis Intelligence','axis-intelligence.com','Statistics roundups']
+];
+function srcPage(){var el=document.getElementById('srclist');if(!el)return;
+var h='<div class="card scroll"><table class="stbl"><tr><th>Source</th><th>Type</th><th>Stories mentioning it</th></tr>',tc=0,tb=0;
+SRC.forEach(function(x){var k=x[1].toLowerCase(),c=0,b=0;E.concat(L).forEach(function(e){if((e.s||'').toLowerCase().indexOf(k)>-1)c++});B.forEach(function(e){if((e.s||'').toLowerCase().indexOf(k)>-1)b++});tc+=c;tb+=b;
+h+='<tr><td><a href="https://'+x[2]+'" target="_blank" rel="noopener">'+esc(x[1])+'</a><div class="src">'+esc(x[3])+'</div></td><td>'+esc(x[0])+'</td><td>'+c+' curated &middot; '+b+' by the bot</td></tr>'});
+el.innerHTML=h+'</table></div>';var s=document.getElementById('srcsum');if(s)s.textContent=SRC.length+' sources listed. The bot checks 15 news and research feeds about every 30 minutes.'}
+function botStatus(){var el=document.getElementById('botstat');if(!el)return;var n=E.length+L.length+B.length;
+if(!LU){el.innerHTML='<span class="dot warn"></span>'+n+' stories tracked &middot; 29 sources &middot; waiting for the bot&rsquo;s first report';return}
+var m=Math.round((Date.now()-LU)/60000),t=m<90?m+' min ago':m<2880?Math.round(m/60)+' hours ago':Math.round(m/1440)+' days ago';
+el.innerHTML='<span class="dot'+(m>180?' warn':'')+'"></span>Bot last checked '+t+(m>180?' (it checks every 30 minutes, so something may be wrong)':'')+' &middot; '+n+' stories tracked &middot; 29 sources'}
+function refreshAll(){rf();render();banner();stats();srcPage();botStatus()}
+stats();
+srcPage();
+botStatus();
+drawMoney([{y:2021,v:2.6},{y:2022,v:1.3},{y:2024,v:2.0},{y:2025,v:2.6}]);
+fetch('money.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(!d||!Array.isArray(d.points))return;var P=d.points.filter(function(p){return p&&Number.isInteger(p.y)&&p.y>2000&&p.y<2100&&typeof p.v=='number'&&p.v>0&&p.v<1000}).map(function(p){return{y:p.y,v:p.v,u:!!p.u}});if(P.length)drawMoney(P)}).catch(function(){});
+fetch('stats.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(!d||!Array.isArray(d.cards))return;LU=+d.updated||0;BS=d.cards.slice(0,4).map(function(c){return[String(c.big||''),String(c.text||''),String(c.src||'')]});stats();botStatus()}).catch(function(){});
+function banner(){var n=L.concat(B).filter(isNew).length,b=document.getElementById("banner");if(!n){b.style.display="none";return}b.style.display="block";b.innerHTML='<b>'+n+' new update'+(n>1?'s':'')+'</b> since you were last here. <button id="mk" style="font:inherit;margin-left:8px;padding:3px 10px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer">Mark as read</button>';document.getElementById("mk").onclick=function(){seen=Date.now();try{localStorage.setItem("dl_seen",String(seen))}catch(e){}refreshAll()}}
+var ready=false,dk=null;
+(async function(){try{
+if(!window.claude)return;
+dk=await claude.use("desktop");
+try{if(dk&&dk.install&&(await dk.install.state())==="available"){var f=document.querySelector("footer .w"),bt=document.createElement("button");bt.textContent="Get desktop alerts";bt.style.cssText="display:block;margin-top:10px;font:inherit;padding:6px 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer";bt.onclick=function(){dk.install.request().catch(function(){})};f.appendChild(bt)}}catch(e){}
+var db=await claude.use("db");if(!db)return;
+var lv=document.getElementById("live");lv.textContent="● live";lv.style.color="var(--new)";
+db.collection("updates").orderBy("ts","desc").limit(100).onSnapshot(function(s){
+var arr=[];s.docs.forEach(function(x){var v=x.data();if(v&&types.indexOf(v.t)>0&&/^\d{4}-\d\d-\d\d$/.test(v.d||"")&&typeof v.h=="string"&&typeof v.b=="string")arr.push({d:v.d,t:v.t,h:v.h,b:v.b,s:String(v.s||""),r:typeof v.r=="string"?v.r:"",m:typeof v.m=="string"?v.m:"",ts:+v.ts||0})});
+var fresh=[];if(ready){var old={};L.forEach(function(e){old[e.h]=1});arr.forEach(function(e){if(!old[e.h])fresh.push(e)})}
+L=arr;ready=true;refreshAll();
+fresh.forEach(function(e){if(dk&&dk.notification){try{dk.notification.show({body:("New: "+e.h).slice(0,300)}).catch(function(){})}catch(x){}}})
+},function(){})
+}catch(e){}})();
+</script></body></html>
