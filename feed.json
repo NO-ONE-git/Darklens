@@ -1,5 +1,16 @@
 [
  {
+  "t": "Liberty Mutual investigates data breach after hackers email customers",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+  "k": "Report",
+  "r": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+  "m": "",
+  "ai": false,
+  "d": "2026-12-07",
+  "ts": 1796606514888
+ },
+ {
   "t": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
   "s": "SecurityWeek",
   "l": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
