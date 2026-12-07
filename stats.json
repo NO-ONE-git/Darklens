@@ -1,23 +1,23 @@
 {
- "updated": 1796637798747,
+ "updated": 1796687698565,
  "cards": [
   {
    "big": "LATEST",
-   "text": "Commerce Department, Air China, Anza, EV Certificate, Law Enforcement Panels, Dachser VPN, and Peru SBS",
-   "src": "SOCRadar · 2026-12-07"
+   "text": "US Power Giant NRG Reveals Customer Data Theft",
+   "src": "SecurityWeek · 2026-12-07"
   },
   {
-   "big": "8",
+   "big": "11",
    "text": "dark web stories found in the last 7 days",
-   "src": "16 tracked in total · checked 10:03 UTC"
+   "src": "19 tracked in total · checked 23:54 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (8 of 8)",
+   "text": "most common story type this week (11 of 11)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
-   "big": "The Hacker News",
+   "big": "SecurityWeek",
    "text": "source with the most dark web stories this week (3)",
    "src": "DarkLens bot"
   }

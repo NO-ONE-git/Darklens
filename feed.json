@@ -1,5 +1,38 @@
 [
  {
+  "t": "US Power Giant NRG Reveals Customer Data Theft",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+  "k": "Report",
+  "r": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.",
+  "m": "",
+  "ai": false,
+  "d": "2026-12-07",
+  "ts": 1796687698565
+ },
+ {
+  "t": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+  "k": "Report",
+  "r": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
+  "m": "",
+  "ai": false,
+  "d": "2026-12-07",
+  "ts": 1796687698565
+ },
+ {
+  "t": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+  "k": "Report",
+  "r": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+  "m": "",
+  "ai": false,
+  "d": "2026-12-07",
+  "ts": 1796687698565
+ },
+ {
   "t": "Commerce Department, Air China, Anza, EV Certificate, Law Enforcement Panels, Dachser VPN, and Peru SBS",
   "s": "SOCRadar",
   "l": "https://socradar.io/blog/commerce-department-air-china-anza-peru-sbs/",
