@@ -1,5 +1,16 @@
 [
  {
+  "t": "Emperador ransomware uses new SystemKiller tool to disable security",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+  "k": "Report",
+  "r": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+  "m": "",
+  "ai": false,
+  "d": "2026-12-09",
+  "ts": 1796843543193
+ },
+ {
   "t": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
   "s": "Dark Reading",
   "l": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",

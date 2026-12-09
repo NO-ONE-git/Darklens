@@ -1,24 +1,24 @@
 {
- "updated": 1796793739366,
+ "updated": 1796843543193,
  "cards": [
   {
    "big": "LATEST",
-   "text": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-   "src": "Dark Reading · 2026-12-09"
+   "text": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "src": "BleepingComputer · 2026-12-09"
   },
   {
-   "big": "12",
+   "big": "13",
    "text": "dark web stories found in the last 7 days",
-   "src": "20 tracked in total · checked 05:22 UTC"
+   "src": "21 tracked in total · checked 19:12 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (12 of 12)",
+   "text": "most common story type this week (13 of 13)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
-   "big": "SecurityWeek",
-   "text": "source with the most dark web stories this week (3)",
+   "big": "BleepingComputer",
+   "text": "source with the most dark web stories this week (4)",
    "src": "DarkLens bot"
   }
  ]
