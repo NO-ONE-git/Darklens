@@ -29,5 +29,5 @@ jobs:
         run: |
           git config user.name "darklens-bot"
           git config user.email "darklens-bot@users.noreply.github.com"
-          git add seen.json feed.json stats.json money.json
+          git add seen.json feed.json stats.json money.json health.json
           git diff --cached --quiet || (git commit -m "update stories" && git push && (gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || true))
