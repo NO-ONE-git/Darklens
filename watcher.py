@@ -24,6 +24,13 @@ FEEDS = {
     "Dark Reading": "https://www.darkreading.com/rss.xml",
     "The Record": "https://therecord.media/feed",
     "SOCRadar": "https://socradar.io/feed/",
+    "US Department of Justice": "https://www.justice.gov/news/rss?type=press_release&m=1",
+    "The Register": "https://www.theregister.com/security/headlines.atom",
+    "Help Net Security": "https://www.helpnetsecurity.com/feed/",
+    "Infosecurity Magazine": "https://www.infosecurity-magazine.com/rss/news/",
+    "CyberScoop": "https://cyberscoop.com/feed/",
+    "Cyble": "https://cyble.com/feed/",
+    "Wired": "https://www.wired.com/feed/category/security/latest/rss",
 }
 
 # A story is kept only if its title or summary contains one of these (lowercase).
@@ -39,6 +46,8 @@ SEEN_FILE = "seen.json"
 FEED_FILE = "feed.json"
 STATS_FILE = "stats.json"
 MONEY_FILE = "money.json"
+HEALTH_FILE = "health.json"
+FAIL_ALERT_AFTER = 6   # runs in a row (about 3 hours) before a failing feed is reported
 # Money figures are only added to the charts automatically from these sources.
 TRUSTED = ("Chainalysis",)
 MONEY_RE = re.compile(r"(?:darknet|dark web)[^.]{0,140}?\$\s?(\d[\d,.]*)\s?(billion|million|B|M)\b", re.I)
@@ -245,18 +254,44 @@ def main():
 
     found = []        # new matching stories since the last run
     matching = []     # every matching story currently in the feeds
+    # Health bot: remember how every feed behaved, so the website can show it
+    old_health = load_json(HEALTH_FILE, {}).get("feeds", {})
+    health = {}
+    now_ms = int(time.time() * 1000)
     for name, url in FEEDS.items():
+        prev = old_health.get(name, {}) if isinstance(old_health.get(name), dict) else {}
+        rec = {"ok": False, "items": 0, "matches": 0, "error": "", "fails": 0,
+               "last_ok": prev.get("last_ok", 0), "last_match": prev.get("last_match", 0)}
         try:
             for uid, title, link, summary in parse(fetch(url)):
+                rec["items"] += 1
                 is_match = matches(title, summary)
                 if is_match:
+                    rec["matches"] += 1
                     matching.append((name, title, link, summary))
                 if uid and uid not in seen:
                     seen.add(uid)
                     if is_match:
                         found.append((name, title, link, summary))
+            rec["ok"] = rec["items"] > 0
+            if not rec["ok"]:
+                rec["error"] = "feed returned no stories"
         except Exception as e:  # one broken feed must not stop the others
+            rec["error"] = str(e)[:80]
             print(f"WARNING: could not read {name}: {e}")
+        if rec["ok"]:
+            rec["last_ok"] = now_ms
+        if rec["matches"]:
+            rec["last_match"] = now_ms
+        rec["fails"] = 0 if rec["ok"] else int(prev.get("fails", 0)) + 1
+        health[name] = rec
+        if not first_run and rec["fails"] == FAIL_ALERT_AFTER:
+            send(token, chat_id, f"Source problem: {name} has failed {FAIL_ALERT_AFTER} checks in a row "
+                                 f"(about 3 hours).\nReason: {rec['error']}\nThe other sources still work.")
+        if not first_run and rec["ok"] and int(prev.get("fails", 0)) >= FAIL_ALERT_AFTER:
+            send(token, chat_id, f"Source recovered: {name} is working again.")
+    with open(HEALTH_FILE, "w", encoding="utf-8") as f:
+        json.dump({"updated": now_ms, "feeds": health}, f, ensure_ascii=False, indent=1)
 
     # Build the cards once (AI explainers only for the first few stories per run)
     cache = {}
@@ -292,31 +327,55 @@ def main():
 
     with open(FEED_FILE, "w", encoding="utf-8") as f:
         json.dump(feed, f, ensure_ascii=False, indent=1)
-    # Money charts: the bot spots dollar figures and keeps money.json
+    # Money charts: the bot spots dollar figures, cross-checks them and keeps money.json
     money = load_json(MONEY_FILE, None)
     if not isinstance(money, dict) or not isinstance(money.get("points"), list):
         money = default_money()
-    years = {p.get("y") for p in money["points"]}
+    pts = {p["y"]: p for p in money["points"] if isinstance(p, dict) and "y" in p}
     cands = money.setdefault("candidates", [])
+    done_links = {c.get("l") for c in cands}
+    this_year = datetime.now(timezone.utc).year
+
+    def close(a, b):
+        return b > 0 and abs(a - b) / b <= 0.05   # within 5 percent
+
     for name, title, link, summary in found:
         hit = find_money(title, summary)
-        if not hit:
+        if not hit or link in done_links or hit["v"] <= 0:
             continue
-        if name in TRUSTED and hit["y"] and hit["final"] and hit["y"] <= datetime.now(timezone.utc).year \
-                and hit["y"] not in years:
-            money["points"].append({"y": hit["y"], "v": hit["v"], "src": f"{name} (added by bot)",
-                                    "u": True, "l": link})
-            years.add(hit["y"])
-            status = "Added to the money charts as UNCONFIRMED (hollow dot). Please check the source."
-        elif link not in {c.get("l") for c in cands}:
-            cands.append({"v": hit["v"], "y": hit["y"], "s": name, "l": link, "t": title})
-            status = "NOT added to the charts. Please check it."
+        done_links.add(link)
+        y, v, msg = hit["y"], hit["v"], None
+        record = {"v": v, "y": y, "s": name, "l": link, "t": title}
+        if not (y and hit["final"] and y <= this_year):
+            msg = "NOT added: it looks like a forecast, a partial year, or has no year. Please check it."
+        elif y in pts:
+            p = pts[y]
+            seen_by = p.setdefault("seen", [])
+            if not close(v, p["v"]):
+                msg = f"CONFLICT: the chart has ${p['v']}B for {y}, but this source says ${v}B. Please check both."
+            elif p.get("u") and name not in seen_by:
+                seen_by.append(name)
+                if len(seen_by) >= 2:
+                    p["u"] = False
+                    p["src"] = " + ".join(seen_by) + " (confirmed by 2 sources)"
+                    msg = f"CONFIRMED: {y} = ${p['v']}B is now reported by 2 sources. The chart point is solid."
         else:
-            continue
-        if not first_run:
-            send(token, chat_id, f"Money figure spotted: ${hit['v']}B\n{hit['sentence']}\n"
-                                 f"Source: {name}\n{link}\n\n{status}")
-    money["candidates"] = cands[-30:]
+            same = [c for c in cands if c.get("y") == y and c.get("s") != name and close(v, c["v"])]
+            if same:
+                pts[y] = {"y": y, "v": v, "src": f"{same[0]['s']} + {name} (confirmed by 2 sources)",
+                          "u": False, "seen": [same[0]["s"], name], "l": link}
+                msg = f"ADDED to the charts: {y} = ${v}B, confirmed by 2 sources."
+            elif name in TRUSTED:
+                pts[y] = {"y": y, "v": v, "src": f"{name} (added by bot)", "u": True,
+                          "seen": [name], "l": link}
+                msg = f"ADDED as UNCONFIRMED: {y} = ${v}B (hollow dot). It turns solid when a second source agrees."
+            else:
+                msg = f"SAVED: {y} = ${v}B from {name}. Waiting for a second source before it goes on the charts."
+        cands.append(record)
+        if msg and not first_run:
+            send(token, chat_id, f"Money figure: ${v}B\n{hit['sentence']}\nSource: {name}\n{link}\n\n{msg}")
+    money["points"] = sorted(pts.values(), key=lambda p: p["y"])
+    money["candidates"] = cands[-60:]
     with open(MONEY_FILE, "w", encoding="utf-8") as f:
         json.dump(money, f, ensure_ascii=False, indent=1)
 
