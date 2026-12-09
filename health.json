@@ -1,0 +1,140 @@
+{
+ "updated": 1796851668078,
+ "feeds": {
+  "BleepingComputer": {
+   "ok": true,
+   "items": 15,
+   "matches": 1,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 1796851668078
+  },
+  "The Hacker News": {
+   "ok": true,
+   "items": 50,
+   "matches": 3,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 1796851668078
+  },
+  "SecurityWeek": {
+   "ok": true,
+   "items": 10,
+   "matches": 0,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 0
+  },
+  "Chainalysis": {
+   "ok": true,
+   "items": 10,
+   "matches": 0,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 0
+  },
+  "Krebs on Security": {
+   "ok": true,
+   "items": 10,
+   "matches": 2,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 1796851668078
+  },
+  "Dark Reading": {
+   "ok": true,
+   "items": 50,
+   "matches": 1,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 1796851668078
+  },
+  "The Record": {
+   "ok": true,
+   "items": 5,
+   "matches": 0,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 0
+  },
+  "SOCRadar": {
+   "ok": true,
+   "items": 10,
+   "matches": 1,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 1796851668078
+  },
+  "US Department of Justice": {
+   "ok": true,
+   "items": 25,
+   "matches": 0,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 0
+  },
+  "The Register": {
+   "ok": true,
+   "items": 50,
+   "matches": 0,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 0
+  },
+  "Help Net Security": {
+   "ok": true,
+   "items": 10,
+   "matches": 2,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 1796851668078
+  },
+  "Infosecurity Magazine": {
+   "ok": true,
+   "items": 250,
+   "matches": 12,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 1796851668078
+  },
+  "CyberScoop": {
+   "ok": true,
+   "items": 10,
+   "matches": 1,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 1796851668078
+  },
+  "Cyble": {
+   "ok": true,
+   "items": 10,
+   "matches": 7,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 1796851668078
+  },
+  "Wired": {
+   "ok": true,
+   "items": 20,
+   "matches": 0,
+   "error": "",
+   "fails": 0,
+   "last_ok": 1796851668078,
+   "last_match": 0
+  }
+ }
+}

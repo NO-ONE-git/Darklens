@@ -1,24 +1,24 @@
 {
- "updated": 1796843543193,
+ "updated": 1796851674857,
  "cards": [
   {
    "big": "LATEST",
-   "text": "Emperador ransomware uses new SystemKiller tool to disable security",
-   "src": "BleepingComputer · 2026-12-09"
+   "text": "EU Sanctions 30 People and Two Entities Over Russian Disinformation and Cyberattacks",
+   "src": "Cyble · 2026-12-09"
   },
   {
-   "big": "13",
+   "big": "35",
    "text": "dark web stories found in the last 7 days",
-   "src": "21 tracked in total · checked 19:12 UTC"
+   "src": "43 tracked in total · checked 21:27 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (13 of 13)",
+   "text": "most common story type this week (31 of 35)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
-   "big": "BleepingComputer",
-   "text": "source with the most dark web stories this week (4)",
+   "big": "Infosecurity Magazine",
+   "text": "source with the most dark web stories this week (12)",
    "src": "DarkLens bot"
   }
  ]
