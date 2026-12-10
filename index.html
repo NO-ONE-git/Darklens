@@ -129,7 +129,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:98;bac
 <div class="grid">
 <a class="card tile" href="#timeline"><b>Timeline</b><p>Every takedown, crash, update and report, with filters and search.</p></a>
 <a class="card tile" href="#money"><b>Money</b><p>Yearly flows as a trading-style chart and a histogram, with the years still to come.</p></a>
-<a class="card tile" href="#breaches"><b>Breaches</b><p>Leaks and stolen data, and how to protect yourself.</p></a>
+<a class="card tile" href="#breaches"><b>Breaches</b><p>Reported leaks, ransomware and stolen data, gathered by a bot, plus how to protect yourself.</p></a>
 <a class="card tile" href="#learn"><b>Learn</b><p>How markets work, and case files on Hydra and Archetyp.</p></a>
 <a class="card tile" href="#outlook"><b>Outlook</b><p>Patterns in the data, labeled as estimates and not predictions.</p></a>
 <a class="card tile" href="#sources"><b>Sources</b><p>Every source the site and bot use, and how often each appears.</p></a>
@@ -162,10 +162,17 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:98;bac
 <p class="note">Reading tip: a market “crash” moves money elsewhere more often than it removes it. After Hydra fell, former Hydra users drove over half of OMG!OMG!’s revenue (Chainalysis).</p></section>
 
 <section id="breaches"><h1>Breaches and leaks</h1>
-<div class="note"><b>Not in this version yet.</b> A trustworthy breach feed needs a data provider and a backend, and I did not want to show unverified numbers. Phase 2 adds a searchable list and a “check my company” box.</div>
+<p>Reported leaks, stolen data and ransomware stories, collected by the Breach bot from public news feeds about every 30 minutes. It reports what each source says. It cannot confirm that a breach is real, and stories that rest on an attacker’s own claim carry a <span class="tag t-Crash">CLAIM</span> tag.</p>
+<div class="grid">
+<div class="card"><div class="big" id="b1">0</div><div>reports tracked</div></div>
+<div class="card"><div class="big" id="b2">0</div><div>resting on a claim</div></div>
+<div class="card"><div class="big" id="b3">0</div><div>added in the last 7 days</div></div>
+</div>
+<div class="chips" id="bchips"></div><input type="search" id="bq" placeholder="Search: ransomware, school, bank…" aria-label="Search breaches">
+<div id="blist"><p class="mut">No reports yet. The Breach bot fills this list after its next run.</p></div>
 <h2>Check yourself today</h2>
-<ul><li>Search your email at <a href="https://haveibeenpwned.com" rel="noopener">haveibeenpwned.com</a> (free).</li><li>Turn on two-factor authentication, and use a password manager with unique passwords.</li><li>Businesses: watch for leaked staff credentials and rotate any that appear.</li></ul>
-<p class="src">Context from Chainalysis: fraud-shop revenue (stolen card and data sales) dropped sharply in 2025, but stolen data still circulates.</p></section>
+<ul><li>Search your email at <a href="https://haveibeenpwned.com" rel="noopener" target="_blank">haveibeenpwned.com</a> (free).</li><li>Turn on two-factor authentication, and use a password manager with unique passwords.</li><li>Businesses: watch for leaked staff credentials and rotate any that appear.</li></ul>
+<p class="note">Limits: DarkLens cannot tell you whether your own account or company is in a leak. The kind label (Ransomware, Data for sale, Confirmed breach, Reported leak) is a keyword guess. Always open the source before relying on a story.</p></section>
 
 <section id="learn"><h1>Learn</h1>
 <div class="card"><b>What is the dark web?</b><p>Websites only reachable through special software such as Tor. Tor has legitimate uses (privacy, journalism). Darknet <i>markets</i> are the illegal-goods part, and a small piece of it.</p></div><br>
@@ -493,12 +500,22 @@ if(!rm){var lt=0,sl=0;(function frame(t){requestAnimationFrame(frame);if(documen
 else{setTimeout(ro,100)}
 sstat();liveRefresh();
 })();
-function refreshAll(){rf();render();banner();stats();srcPage();botStatus();if(window.liveRefresh)liveRefresh()}
+var BR=[],BKIND='All',BKS=['All','Ransomware','Data for sale','Confirmed breach','Reported leak'],BCL={'Ransomware':'Crash','Data for sale':'Seizure','Confirmed breach':'Update','Reported leak':'Report'};
+function bdraw(){var l=document.getElementById('blist');if(!l)return;var q=(document.getElementById('bq').value||'').toLowerCase(),now=Date.now();
+document.getElementById('b1').textContent=BR.length;document.getElementById('b2').textContent=BR.filter(function(e){return e.claim}).length;document.getElementById('b3').textContent=BR.filter(function(e){return e.ts&&now-e.ts<6048e5}).length;
+var c=document.getElementById('bchips');c.innerHTML='';BKS.forEach(function(k){var b=document.createElement('button');b.type='button';b.textContent=k;b.className=k==BKIND?'on':'';b.onclick=function(){BKIND=k;bdraw()};c.appendChild(b)});
+if(!BR.length)return;
+var list=BR.filter(function(e){return(BKIND=='All'||e.k==BKIND)&&(e.t+' '+e.s).toLowerCase().indexOf(q)>-1}).slice(0,60);
+l.innerHTML=list.length?list.map(function(e){return '<div class="ev"><span class="tag t-'+(BCL[e.k]||'Report')+'">'+esc(e.k)+'</span>'+(e.claim?' <span class="tag t-Crash">CLAIM</span>':'')+' <span class="d">'+mon(e.d)+'</span><h3>'+esc(e.t)+'</h3><div class="src">Source: '+esc(e.s)+(/^https?:\/\//.test(e.l||'')?' &middot; <a href="'+ak(e.l)+'" target="_blank" rel="noopener">Read source &rarr;</a>':'')+'</div></div>'}).join(''):'<p class="mut">No matches.</p>'}
+var bqe=document.getElementById('bq');if(bqe)bqe.oninput=bdraw;
+function refreshAll(){rf();render();banner();stats();srcPage();botStatus();if(window.liveRefresh)liveRefresh();bdraw()}
 stats();
 srcPage();
 botStatus();
 drawMoney([{y:2021,v:2.6},{y:2022,v:1.3},{y:2024,v:2.0},{y:2025,v:2.6}]);
 fetch('money.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(!d||!Array.isArray(d.points))return;var P=d.points.filter(function(p){return p&&Number.isInteger(p.y)&&p.y>2000&&p.y<2100&&typeof p.v=='number'&&p.v>0&&p.v<1000}).map(function(p){return{y:p.y,v:p.v,u:!!p.u}});if(P.length)drawMoney(P)}).catch(function(){});
+fetch('breaches.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(a){if(!Array.isArray(a))return;BR=a.filter(function(e){return e&&e.t&&/^\d{4}-\d\d-\d\d$/.test(e.d||'')}).slice(0,200);bdraw()}).catch(function(){});
+bdraw();
 fetch('health.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(d&&d.feeds){HL=d;srcPage();botStatus()}}).catch(function(){});
 fetch('stats.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(!d||!Array.isArray(d.cards))return;LU=+d.updated||0;BS=d.cards.slice(0,4).map(function(c){return[String(c.big||''),String(c.text||''),String(c.src||'')]});stats();botStatus()}).catch(function(){});
 function banner(){var n=L.concat(B).filter(isNew).length,b=document.getElementById("banner");if(!n){b.style.display="none";return}b.style.display="block";b.innerHTML='<b>'+n+' new update'+(n>1?'s':'')+'</b> since you were last here. <button id="mk" style="font:inherit;margin-left:8px;padding:3px 10px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer">Mark as read</button>';document.getElementById("mk").onclick=function(){seen=Date.now();try{localStorage.setItem("dl_seen",String(seen))}catch(e){}refreshAll()}}

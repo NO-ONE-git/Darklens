@@ -47,6 +47,11 @@ FEED_FILE = "feed.json"
 STATS_FILE = "stats.json"
 MONEY_FILE = "money.json"
 HEALTH_FILE = "health.json"
+BREACH_FILE = "breaches.json"
+BREACH_MAX = 200
+BREACH_RE = re.compile(r"\b(data breach|breach(?:ed|es)?|leak(?:ed|s)?|stolen (?:data|credentials)|ransomware|"
+                       r"extortion|infostealer|exposed (?:data|records)|hacked|data for sale|database for sale|"
+                       r"hackers? claim|threat actors? claim)\b", re.I)
 FAIL_ALERT_AFTER = 6   # runs in a row (about 3 hours) before a failing feed is reported
 # Money figures are only added to the charts automatically from these sources.
 TRUSTED = ("Chainalysis",)
@@ -228,6 +233,24 @@ def default_money():
     ]}
 
 
+def breach_kind(title, summary):
+    b = (title + " " + summary).lower()
+    if "ransomware" in b:
+        return "Ransomware"
+    if any(k in b for k in ("for sale", "selling", "sold on", "listing", "offered for")):
+        return "Data for sale"
+    if any(k in b for k in ("confirms", "confirmed", "discloses", "disclosed", "notifies", "notified")):
+        return "Confirmed breach"
+    return "Reported leak"
+
+
+def is_claim(title, summary):
+    """True when the story rests on an attacker's or seller's own claim."""
+    b = (title + " " + summary).lower()
+    return any(k in b for k in ("claims", "claimed", "alleged", "allegedly", "purported", "threat actor",
+                                "hackers say", "says it stole", "for sale"))
+
+
 def load_json(path, default):
     try:
         with open(path, encoding="utf-8") as f:
@@ -254,6 +277,8 @@ def main():
 
     found = []        # new matching stories since the last run
     matching = []     # every matching story currently in the feeds
+    breach_all = []   # every breach or leak story currently in the feeds
+    breach_new = []   # breach or leak stories new since the last run
     # Health bot: remember how every feed behaved, so the website can show it
     old_health = load_json(HEALTH_FILE, {}).get("feeds", {})
     health = {}
@@ -265,12 +290,17 @@ def main():
         try:
             for uid, title, link, summary in parse(fetch(url)):
                 rec["items"] += 1
+                is_breach = bool(BREACH_RE.search(title + " " + summary))
+                if is_breach:
+                    breach_all.append((name, title, link, summary))
                 is_match = matches(title, summary)
                 if is_match:
                     rec["matches"] += 1
                     matching.append((name, title, link, summary))
                 if uid and uid not in seen:
                     seen.add(uid)
+                    if is_breach:
+                        breach_new.append((name, title, link, summary))
                     if is_match:
                         found.append((name, title, link, summary))
             rec["ok"] = rec["items"] > 0
@@ -378,6 +408,20 @@ def main():
     money["candidates"] = cands[-60:]
     with open(MONEY_FILE, "w", encoding="utf-8") as f:
         json.dump(money, f, ensure_ascii=False, indent=1)
+
+    # Breach bot: leaks, stolen data and ransomware stories for the Breaches tab
+    breaches = load_json(BREACH_FILE, None)
+    seeding = not isinstance(breaches, list)
+    if seeding:
+        breaches = []
+    known_b = {b.get("l") for b in breaches if isinstance(b, dict)}
+    for name, title, link, summary in (breach_all[:40] if seeding else breach_new):
+        if link and link not in known_b:
+            known_b.add(link)
+            breaches.insert(0, {"t": title, "s": name, "l": link, "d": now.strftime("%Y-%m-%d"), "ts": ts,
+                                "k": breach_kind(title, summary), "claim": is_claim(title, summary)})
+    with open(BREACH_FILE, "w", encoding="utf-8") as f:
+        json.dump(breaches[:BREACH_MAX], f, ensure_ascii=False, indent=1)
 
     with open(STATS_FILE, "w", encoding="utf-8") as f:
         json.dump({"updated": ts, "cards": build_stats(feed, ts, now)}, f, ensure_ascii=False, indent=1)
