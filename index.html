@@ -209,7 +209,12 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:98;bac
 <div class="card"><b>Totals rebound</b><p>Flows dropped in 2022, then climbed to about $2.6B by 2025 despite repeated takedowns.</p></div>
 <div class="card"><b>Enforcement is shifting to people</b><p>Recent operations (RapTOR, TorNado) chase vendors and buyers of markets already offline.</p></div>
 <div class="card"><b>Product mix is changing</b><p>On-chain fentanyl flows fell sharply in 2025 per Chainalysis.</p></div></div>
-<p class="note">If this pattern holds, expect more takedowns followed by new markets. That is a trend, not a forecast.</p></section>
+<p class="note">If this pattern holds, expect more takedowns followed by new markets. That is a trend, not a forecast.</p>
+<h2>What the bot has counted</h2>
+<p class="mut" id="trnote">Waiting for the Trends bot’s first report.</p>
+<div class="grid" id="trbars"></div>
+<div class="card scroll" id="trtable"></div>
+<p class="note">How to read this: the bot counts the stories and breach reports it finds each week. More stories can mean more news coverage, not more crime, and a short history proves little. These are counts of what was reported, never predictions.</p></section>
 <section id="live"><h1>Live: watch it move</h1>
 <p>Pins mark hand-checked stories where the reporting names a place. Hover or tap a pin to read it. Stories that do not name a place are not on the map.</p>
 <div class="btns"><button class="btn" id="snd" type="button">Sound: off</button></div>
@@ -508,12 +513,24 @@ if(!BR.length)return;
 var list=BR.filter(function(e){return(BKIND=='All'||e.k==BKIND)&&(e.t+' '+e.s).toLowerCase().indexOf(q)>-1}).slice(0,60);
 l.innerHTML=list.length?list.map(function(e){return '<div class="ev"><span class="tag t-'+(BCL[e.k]||'Report')+'">'+esc(e.k)+'</span>'+(e.claim?' <span class="tag t-Crash">CLAIM</span>':'')+' <span class="d">'+mon(e.d)+'</span><h3>'+esc(e.t)+'</h3><div class="src">Source: '+esc(e.s)+(/^https?:\/\//.test(e.l||'')?' &middot; <a href="'+ak(e.l)+'" target="_blank" rel="noopener">Read source &rarr;</a>':'')+'</div></div>'}).join(''):'<p class="mut">No matches.</p>'}
 var bqe=document.getElementById('bq');if(bqe)bqe.oninput=bdraw;
+var TR=null;
+function trBars(el,title,vals,labels,col){var mx=Math.max.apply(null,vals.concat([1])),w=300,h=110,bw=26,s='';
+vals.forEach(function(v,i){var bh=Math.round(v/mx*70),x=8+i*36;s+='<rect x="'+x+'" y="'+(88-bh)+'" width="'+bw+'" height="'+bh+'" rx="4" fill="'+col+'" fill-opacity="'+(i==vals.length-1?.55:1)+'"/><text x="'+(x+bw/2)+'" y="'+(82-bh)+'" text-anchor="middle" style="font-size:11px">'+v+'</text><text x="'+(x+bw/2)+'" y="104" text-anchor="middle" style="font-size:9px;opacity:.7">'+labels[i]+'</text>'});
+return '<div class="card scroll"><b>'+title+'</b><svg viewBox="0 0 '+w+' '+h+'" width="100%" role="img" aria-label="'+title+'">'+s+'</svg><div class="src">Last bar is the current week so far.</div></div>'}
+function trDraw(){var n=document.getElementById('trnote');if(!n||!TR)return;var days=Math.max(1,Math.round((Date.now()-TR.first_seen)/864e5)),wk=TR.weeks||[];
+n.textContent='The bot has been recording for about '+days+' day'+(days>1?'s':'')+'. '+(days<28?'That is too short to call any trend. ':'')+(TR.first_batch>5?'Its first run added '+TR.first_batch+' stories at once, so the first week looks high. ':'')+'Updated '+agoS(TR.updated)+'.';
+var lb=wk.map(function(x){return x.start.slice(5)});
+document.getElementById('trbars').innerHTML=trBars(document.getElementById('trbars'),'Dark web stories found per week',wk.map(function(x){return x.stories}),lb,'#00ff9c')+trBars(null,'Breach reports found per week',wk.map(function(x){return x.breaches}),lb,'#ffb347');
+var a=TR.last7||{},b=TR.prev7||{},rows=[['Dark web stories',a.stories,b.stories],['Breach reports',a.breaches,b.breaches]];
+['Seizure','Crash','Update','New','Report'].forEach(function(k){rows.push([k+' stories',(a.types||{})[k]||0,(b.types||{})[k]||0])});
+document.getElementById('trtable').innerHTML='<table class="stbl"><tr><th>Count</th><th>Last 7 days</th><th>The 7 days before</th><th>Change</th></tr>'+rows.map(function(r){var d=(r[1]||0)-(r[2]||0);return '<tr><td>'+esc(r[0])+'</td><td>'+(r[1]||0)+'</td><td>'+(r[2]||0)+'</td><td>'+(d>0?'<span class="t-New">&#9650; +'+d+'</span>':d<0?'<span class="t-Crash">&#9660; '+d+'</span>':'&#8212;')+'</td></tr>'}).join('')+'</table>'}
 function refreshAll(){rf();render();banner();stats();srcPage();botStatus();if(window.liveRefresh)liveRefresh();bdraw()}
 stats();
 srcPage();
 botStatus();
 drawMoney([{y:2021,v:2.6},{y:2022,v:1.3},{y:2024,v:2.0},{y:2025,v:2.6}]);
 fetch('money.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(!d||!Array.isArray(d.points))return;var P=d.points.filter(function(p){return p&&Number.isInteger(p.y)&&p.y>2000&&p.y<2100&&typeof p.v=='number'&&p.v>0&&p.v<1000}).map(function(p){return{y:p.y,v:p.v,u:!!p.u}});if(P.length)drawMoney(P)}).catch(function(){});
+fetch('trends.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(d&&Array.isArray(d.weeks)){TR=d;trDraw()}}).catch(function(){});
 fetch('breaches.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(a){if(!Array.isArray(a))return;BR=a.filter(function(e){return e&&e.t&&/^\d{4}-\d\d-\d\d$/.test(e.d||'')}).slice(0,200);bdraw()}).catch(function(){});
 bdraw();
 fetch('health.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(d&&d.feeds){HL=d;srcPage();botStatus()}}).catch(function(){});

@@ -12,7 +12,7 @@ from collections import Counter
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 # Edit this list freely. Open each URL in a browser first to check it works.
 FEEDS = {
@@ -48,6 +48,7 @@ STATS_FILE = "stats.json"
 MONEY_FILE = "money.json"
 HEALTH_FILE = "health.json"
 BREACH_FILE = "breaches.json"
+TRENDS_FILE = "trends.json"
 BREACH_MAX = 200
 BREACH_RE = re.compile(r"\b(data breach|breach(?:ed|es)?|leak(?:ed|s)?|stolen (?:data|credentials)|ransomware|"
                        r"extortion|infostealer|exposed (?:data|records)|hacked|data for sale|database for sale|"
@@ -251,6 +252,42 @@ def is_claim(title, summary):
                                 "hackers say", "says it stole", "for sale"))
 
 
+def build_trends(feed, breaches, now_ms):
+    """Trends bot: counts what the bot has found per week, and last 7 days versus the 7 before."""
+    day = 86400000
+    today = datetime.fromtimestamp(now_ms / 1000, timezone.utc).date()
+    this_week = today - timedelta(days=today.weekday())
+    weeks = {(this_week - timedelta(days=7 * i)).isoformat(): {"stories": 0, "breaches": 0}
+             for i in range(7, -1, -1)}
+
+    def week_of(ts):
+        d = datetime.fromtimestamp(ts / 1000, timezone.utc).date()
+        return (d - timedelta(days=d.weekday())).isoformat()
+
+    feed = [i for i in feed if isinstance(i, dict) and i.get("ts")]
+    breaches = [i for i in breaches if isinstance(i, dict) and i.get("ts")]
+    for i in feed:
+        if week_of(int(i["ts"])) in weeks:
+            weeks[week_of(int(i["ts"]))]["stories"] += 1
+    for i in breaches:
+        if week_of(int(i["ts"])) in weeks:
+            weeks[week_of(int(i["ts"]))]["breaches"] += 1
+
+    def window(lo, hi):
+        f = [i for i in feed if lo <= int(i["ts"]) < hi]
+        b = [i for i in breaches if lo <= int(i["ts"]) < hi]
+        types = Counter(i.get("k", "Report") for i in f)
+        return {"stories": len(f), "breaches": len(b), "types": dict(types)}
+
+    stamps = [int(i["ts"]) for i in feed + breaches]
+    first = min(stamps) if stamps else now_ms
+    batch = max(Counter(stamps).values()) if stamps else 0
+    return {"updated": now_ms, "first_seen": first, "first_batch": batch,
+            "weeks": [{"start": k, **v} for k, v in weeks.items()],
+            "last7": window(now_ms - 7 * day, now_ms + 1),
+            "prev7": window(now_ms - 14 * day, now_ms - 7 * day)}
+
+
 def load_json(path, default):
     try:
         with open(path, encoding="utf-8") as f:
@@ -422,6 +459,10 @@ def main():
                                 "k": breach_kind(title, summary), "claim": is_claim(title, summary)})
     with open(BREACH_FILE, "w", encoding="utf-8") as f:
         json.dump(breaches[:BREACH_MAX], f, ensure_ascii=False, indent=1)
+
+    # Trends bot: weekly counts for the Outlook tab
+    with open(TRENDS_FILE, "w", encoding="utf-8") as f:
+        json.dump(build_trends(feed, breaches, ts), f, ensure_ascii=False, indent=1)
 
     with open(STATS_FILE, "w", encoding="utf-8") as f:
         json.dump({"updated": ts, "cards": build_stats(feed, ts, now)}, f, ensure_ascii=False, indent=1)
