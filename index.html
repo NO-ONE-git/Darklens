@@ -338,7 +338,7 @@ gsize();addEventListener('resize',gsize);
 if(rm){for(var i=0;i<40;i++)rain();gdraw(0)}else{var last=0;(function frame(t){requestAnimationFrame(frame);if(document.hidden)return;ang+=.004+(M.on?(M.x/innerWidth-.5)*.01:0);if(M.on)tl+=((.3+(M.y/innerHeight-.5)*.6)-tl)*.05;if(t-last>45){last=t;rain()}gdraw(t)})(0)}
 })();
 (function(){fetch('feed.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(a){if(!Array.isArray(a))return;
-B=a.slice(0,60).filter(function(e){return e&&e.t&&/^\d{4}-\d\d-\d\d$/.test(e.d||'')}).map(function(e){return{d:e.d,t:['Seizure','Crash','Update','New','Report'].indexOf(e.k)>-1?e.k:'Report',bot:true,ai:!!e.ai,h:String(e.t),b:'',r:String(e.r||''),m:String(e.m||''),s:String(e.s||''),l:String(e.l||''),ts:+e.ts||0}});refreshAll()}).catch(function(){})})();
+B=a.slice(0,60).filter(function(e){return e&&e.t&&/^\d{4}-\d\d-\d\d$/.test(e.d||'')}).map(function(e){return{d:e.d,t:['Seizure','Crash','Update','New','Report'].indexOf(e.k)>-1?e.k:'Report',bot:true,ai:!!e.ai,h:String(e.t),b:'',r:String(e.r||''),m:String(e.m||''),s:String(e.s||''),l:String(e.l||''),ts:+e.ts||0}});if(window.setBotPins)setBotPins(a.filter(function(e){return typeof e.la=='number'&&typeof e.lo=='number'&&e.t&&/^\d{4}-\d\d-\d\d$/.test(e.d||'')}).slice(0,50).map(function(e){return{la:e.la,lo:e.lo,t:['Seizure','Crash','Update','New','Report'].indexOf(e.k)>-1?e.k:'Report',d:e.d,h:String(e.t),s:String(e.s||''),pl:String(e.pl||''),bot:true}}));refreshAll()}).catch(function(){})})();
 var STATS=[
 ['\u2248 $2.6B','Estimated crypto flows to darknet markets in 2025','Chainalysis, 2026 Crypto Crime Report'],
 ['354','Arrests in Operation TorNado (May 2025 to Oct 2026)','Europol, reported 13 Nov 2026'],
@@ -432,7 +432,7 @@ el.innerHTML='<span class="dot'+(m>180?' warn':'')+'"></span>Bot last checked '+
 (function(){
 var rm=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(pointer:fine)').matches,dpr=Math.min(devicePixelRatio||1,2);
 var POLY=[[[-168, 66], [-162, 70], [-141, 70], [-125, 70], [-110, 73], [-95, 72], [-85, 70], [-80, 63], [-90, 58], [-95, 52], [-82, 52], [-78, 58], [-70, 60], [-62, 58], [-56, 52], [-66, 45], [-70, 42], [-76, 38], [-81, 31], [-80, 25], [-83, 29], [-90, 30], [-97, 27], [-97, 21], [-90, 21], [-87, 21], [-88, 16], [-83, 10], [-79, 8], [-80, 7], [-85, 10], [-92, 14], [-105, 20], [-110, 24], [-115, 30], [-118, 33], [-124, 40], [-125, 48], [-135, 58], [-150, 60], [-165, 60]], [[-55, 60], [-45, 60], [-20, 70], [-20, 82], [-45, 83], [-65, 80], [-70, 76], [-55, 68]], [[-80, 8], [-72, 12], [-62, 10], [-52, 5], [-50, 0], [-35, -5], [-35, -10], [-40, -20], [-48, -27], [-55, -35], [-58, -39], [-65, -42], [-68, -52], [-70, -55], [-75, -50], [-73, -40], [-71, -30], [-70, -18], [-76, -14], [-81, -5], [-80, 0], [-77, 5]], [[-9, 43], [-9, 37], [-5, 36], [0, 38], [3, 42], [8, 44], [10, 44], [12, 42], [16, 38], [18, 40], [14, 45], [19, 41], [22, 37], [24, 38], [26, 40], [28, 41], [36, 36], [34, 31], [35, 28], [39, 21], [43, 13], [45, 12], [52, 16], [57, 19], [60, 23], [56, 26], [50, 26], [48, 30], [56, 27], [62, 25], [67, 24], [72, 21], [73, 16], [77, 8], [80, 13], [80, 16], [87, 22], [92, 21], [94, 17], [98, 10], [100, 13], [103, 10], [105, 9], [109, 12], [107, 17], [108, 21], [112, 22], [118, 24], [122, 30], [120, 37], [122, 40], [126, 38], [129, 35], [129, 40], [133, 43], [140, 48], [142, 53], [155, 58], [162, 60], [163, 56], [170, 60], [180, 65], [180, 69], [165, 69], [150, 71], [130, 73], [110, 77], [100, 77], [85, 74], [70, 73], [60, 69], [45, 68], [40, 66], [33, 70], [25, 71], [18, 70], [12, 66], [5, 62], [6, 58], [10, 59], [12, 56], [10, 54], [8, 56], [8, 54], [5, 53], [3, 51], [0, 50], [-4, 48], [-2, 47], [-1, 44]], [[-17, 21], [-17, 14], [-12, 8], [-8, 4], [-2, 5], [5, 6], [9, 4], [9, 0], [13, -6], [12, -12], [14, -17], [12, -23], [17, -29], [20, -35], [26, -34], [32, -29], [35, -24], [35, -18], [40, -15], [41, -3], [45, 2], [51, 11], [43, 12], [39, 17], [35, 24], [32, 30], [25, 32], [20, 31], [11, 33], [10, 37], [3, 37], [-2, 35], [-6, 36], [-10, 30], [-13, 27]], [[-5, 50], [2, 51], [1, 53], [-2, 56], [-3, 58], [-6, 58], [-5, 55], [-3, 54], [-5, 52]], [[-10, 52], [-6, 52], [-6, 55], [-10, 54]], [[-24, 64], [-14, 64], [-14, 66], [-22, 66]], [[130, 31], [135, 34], [140, 36], [142, 40], [141, 45], [140, 42], [136, 36], [131, 34]], [[120, 18], [124, 13], [126, 7], [122, 8], [120, 14]], [[109, 1], [117, 7], [119, 1], [116, -4], [110, -3]], [[95, 5], [106, -6], [104, -6], [98, 1]], [[105, -6], [115, -8], [106, -7]], [[131, -1], [141, -3], [150, -10], [141, -9], [135, -4]], [[114, -22], [122, -18], [130, -12], [137, -12], [142, -11], [146, -19], [153, -26], [151, -34], [146, -39], [140, -38], [131, -31], [124, -34], [115, -34], [113, -26]], [[172, -34], [178, -38], [174, -42], [172, -41]], [[168, -46], [174, -41], [170, -46]], [[44, -25], [48, -25], [50, -15], [49, -12], [44, -17]], [[-85, 22], [-74, 20], [-77, 22]]];
-var EV=[
+var EV0=[
 {la:50.1,lo:8.7,t:'Seizure',d:'Apr 2022',h:'Hydra seized by German police with US help',s:'US Justice Department; BleepingComputer',pl:'Germany (BKA, Frankfurt prosecutors)'},
 {la:41.4,lo:2.2,t:'Seizure',d:'Jun 2025',h:'Archetyp Market administrator arrested',s:'The Register; Eurojust',pl:'Barcelona, Spain'},
 {la:52.4,lo:4.9,t:'Seizure',d:'Jun 2025',h:'Archetyp Market servers seized',s:'The Register; Eurojust',pl:'The Netherlands'},
@@ -442,6 +442,7 @@ var EV=[
 {la:51.1,lo:71.4,t:'Update',d:'Nov 2026',h:'Kazakhstan court database listed for sale (a claim)',s:'SOCRadar; Dark Web Decoded',pl:'Kazakhstan (Astana shown)'},
 {la:37.5,lo:-77.4,t:'Update',d:'Nov 2026',h:'Richmond Public Schools: data may be on the dark web',s:'Dark Web Decoded; Government Technology',pl:'Richmond, Virginia, USA'}
 ];
+var EV=EV0.slice();
 var COL={Seizure:'#ff5c7a',Crash:'#ffb347',Update:'#4db8ff',New:'#3dffb0',Report:'#c9a7ff'};
 var live=document.getElementById('live'),AC=null,snd=false;
 function vis(){return live&&live.classList.contains('on')}
@@ -456,12 +457,12 @@ function PX(lo){return (lo-LON0)/(LON1-LON0)*MW}function PY(la){return (LAT1-la)
 function msize(){var r=wm.getBoundingClientRect();if(!r.width)return;wm.width=r.width*dpr;wm.height=r.height*dpr;wx.setTransform(dpr,0,0,dpr,0,0);MW=r.width;MH=r.height}
 function mdraw(t){if(!MW)msize();if(!MW)return;wx.clearRect(0,0,MW,MH);var cell=MW/144,rad=Math.max(1,cell*.3);wx.fillStyle='rgba(0,255,156,.22)';
 LAND.forEach(function(q){wx.fillRect(PX(q[0])-rad,PY(q[1])-rad,rad*2,rad*2)});
-EV.forEach(function(e,i){var x=PX(e.lo),y=PY(e.la),c=COL[e.t]||'#00ff9c',ph=rm?.4:(((t||0)+i*260)%1800)/1800;
+EV.forEach(function(e,i){if(e.bot){var bx=PX(e.lo),by=PY(e.la),bc=COL[e.t]||'#c9a7ff';wx.globalAlpha=i==hot?1:.75;wx.fillStyle=bc;wx.beginPath();wx.arc(bx,by,i==hot?4.5:2.2,0,6.283);wx.fill();wx.globalAlpha=1;return}var x=PX(e.lo),y=PY(e.la),c=COL[e.t]||'#00ff9c',ph=rm?.4:(((t||0)+i*260)%1800)/1800;
 wx.strokeStyle=c;wx.globalAlpha=1-ph;wx.lineWidth=2;wx.beginPath();wx.arc(x,y,5+ph*22,0,6.283);wx.stroke();wx.globalAlpha=1;
 wx.fillStyle=c;wx.shadowColor=c;wx.shadowBlur=i==hot?18:8;wx.beginPath();wx.arc(x,y,i==hot?6:4,0,6.283);wx.fill();wx.shadowBlur=0})}
 function pick(ev){var r=wm.getBoundingClientRect(),mx=ev.clientX-r.left,my=ev.clientY-r.top,b=-1,bd=24;EV.forEach(function(e,i){var d=Math.hypot(PX(e.lo)-mx,PY(e.la)-my);if(d<bd){bd=d;b=i}});
 if(b!==hot){hot=b;if(b>-1)beep(880,.08,.04)}
-if(b<0){tip.style.display='none';return}var e=EV[b];tip.innerHTML='<span class="tag t-'+e.t+'">'+e.t+'</span> <span class="d">'+e.d+'</span><br><b>'+esc(e.h)+'</b><br><span class="src">'+esc(e.pl)+'<br>Source: '+esc(e.s)+'</span>';
+if(b<0){tip.style.display='none';return}var e=EV[b];tip.innerHTML='<span class="tag t-'+e.t+'">'+e.t+'</span>'+(e.bot?' <span class="tag t-Bot">BOT</span>':'')+' <span class="d">'+e.d+'</span><br><b>'+esc(e.h)+'</b><br><span class="src">'+esc(e.pl)+'<br>Source: '+esc(e.s)+'</span>';
 tip.style.display='block';var bw=wm.parentNode.getBoundingClientRect().width,tx=PX(e.lo)+14;if(tx+270>bw)tx=PX(e.lo)-274;tip.style.left=Math.max(4,tx)+'px';tip.style.top=Math.max(4,PY(e.la)-10)+'px';if(rm)mdraw(0)}
 wm.addEventListener('pointermove',pick);wm.addEventListener('pointerdown',pick);wm.addEventListener('pointerleave',function(){hot=-1;tip.style.display='none'});
 document.getElementById('mapnote').textContent=EV.length+' pins. Locations come from the reporting; where it names only a country, a city is shown and marked. Other stories are on the timeline.';
@@ -472,6 +473,7 @@ var tk=document.getElementById('tick2');if(tk)tk.innerHTML=all.slice(0,14).map(f
 if(t0)for(var i=0;i<4;i++){CV[i]=CT[i];document.getElementById('c'+(i+1)).textContent=CT[i]}}
 window.liveRefresh=liveRefresh;
 function cdraw(now){if(!t0)t0=now||1;var k=rm?1:Math.min(1,(now-t0)/1200);k=1-Math.pow(1-k,3);for(var i=0;i<4;i++){var v=Math.round(CT[i]*k);if(v!==CV[i]){CV[i]=v;document.getElementById('c'+(i+1)).textContent=v}}}
+window.setBotPins=function(a){EV=EV0.concat(a);hot=-1;document.getElementById('mapnote').textContent=EV0.length+' hand-checked pins (pulsing) and '+a.length+' bot pins (small dots). The bot places a story at the middle of the first country named in its headline or summary, with a small spread, so a pin shows the country, not the exact spot. Stories that name no country get no pin.';liveRefresh()};
 /* ---- simulator ---- */
 var sc=document.getElementById('sim'),sx=sc.getContext('2d'),SW=0,SH=0,PT=[],phase=0,rate=1,target=1,total=0,lastT=0,acc=0,rv=0;
 var PH=[{n:'Before the seizure',d:4.2e6},{n:'Right after the seizure',d:447e3},{n:'Rivals take over (the 2022 average)',d:1.3e9/365}];

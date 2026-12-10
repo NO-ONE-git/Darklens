@@ -3,6 +3,7 @@ DarkLens card format, and saves them to feed.json so the website shows the same 
 If an ANTHROPIC_API_KEY secret exists, it also writes the "what happened and why" and
 "why it matters" boxes with Claude; without it, it uses the source's own summary.
 Uses only Python's standard library. Reads public RSS/Atom feeds only."""
+import hashlib
 import json
 import os
 import re
@@ -161,6 +162,11 @@ def ai_explain(title, summary, source):
 def enrich(name, title, link, summary, use_ai):
     item = {"t": title, "s": name, "l": link, "k": classify(title, summary),
             "r": tidy(summary), "m": "", "ai": False}
+    g = geo(title, summary, link)
+    if g:
+        item.update({"pl": f"{g[0]} (named in the {g[3]})", "la": g[1], "lo": g[2]})
+    else:
+        item["nogeo"] = True
     if use_ai and AI_KEY:
         try:
             d = ai_explain(title, summary, name)
@@ -288,6 +294,97 @@ def build_trends(feed, breaches, now_ms):
             "prev7": window(now_ms - 14 * day, now_ms - 7 * day)}
 
 
+COUNTRIES = [
+    ('United States', 39.8, -98.6, ['United States', 'U.S.', 'US', 'American', 'Americans', 'America']),
+    ('Canada', 56, -106, ['Canada', 'Canadian']),
+    ('Mexico', 23.6, -102.5, ['Mexico', 'Mexican']),
+    ('Brazil', -10, -52, ['Brazil', 'Brazilian']),
+    ('Argentina', -34, -64, ['Argentina', 'Argentine', 'Argentinian']),
+    ('Colombia', 4.6, -74, ['Colombia', 'Colombian']),
+    ('Chile', -33, -70, ['Chile', 'Chilean']),
+    ('Peru', -9, -75, ['Peru', 'Peruvian']),
+    ('Venezuela', 7, -66, ['Venezuela', 'Venezuelan']),
+    ('United Kingdom', 54, -2, ['United Kingdom', 'U.K.', 'UK', 'Britain', 'British', 'England', 'Scotland', 'Wales']),
+    ('Ireland', 53, -8, ['Ireland', 'Irish']),
+    ('France', 46.6, 2.3, ['France', 'French']),
+    ('Germany', 51, 10, ['Germany', 'German', 'Germans']),
+    ('Netherlands', 52.2, 5.3, ['Netherlands', 'Dutch']),
+    ('Belgium', 50.6, 4.7, ['Belgium', 'Belgian']),
+    ('Spain', 40, -3.7, ['Spain', 'Spanish']),
+    ('Portugal', 39.5, -8, ['Portugal', 'Portuguese']),
+    ('Italy', 42.8, 12.5, ['Italy', 'Italian']),
+    ('Switzerland', 46.8, 8.2, ['Switzerland', 'Swiss']),
+    ('Austria', 47.5, 14.5, ['Austria', 'Austrian']),
+    ('Poland', 52, 19.4, ['Poland', 'Polish']),
+    ('Sweden', 62, 15, ['Sweden', 'Swedish']),
+    ('Norway', 61, 9, ['Norway', 'Norwegian']),
+    ('Denmark', 56, 10, ['Denmark', 'Danish']),
+    ('Finland', 64, 26, ['Finland', 'Finnish']),
+    ('Ukraine', 49, 32, ['Ukraine', 'Ukrainian', 'Ukrainians']),
+    ('Russia', 57, 45, ['Russia', 'Russian', 'Russians']),
+    ('Belarus', 53.7, 28, ['Belarus', 'Belarusian']),
+    ('Romania', 46, 25, ['Romania', 'Romanian']),
+    ('Greece', 39, 22, ['Greece', 'Greek']),
+    ('Turkey', 39, 35, ['Turkey', 'Turkish']),
+    ('Czech Republic', 49.8, 15.5, ['Czech Republic', 'Czechia', 'Czech']),
+    ('Hungary', 47, 19.5, ['Hungary', 'Hungarian']),
+    ('Serbia', 44, 21, ['Serbia', 'Serbian']),
+    ('Bulgaria', 42.7, 25.5, ['Bulgaria', 'Bulgarian']),
+    ('Cyprus', 35, 33, ['Cyprus', 'Cypriot']),
+    ('Israel', 31, 35, ['Israel', 'Israeli']),
+    ('Iran', 32, 53, ['Iran', 'Iranian']),
+    ('Iraq', 33, 44, ['Iraq', 'Iraqi']),
+    ('Syria', 35, 38, ['Syria', 'Syrian']),
+    ('Lebanon', 33.9, 35.9, ['Lebanon', 'Lebanese']),
+    ('Saudi Arabia', 24, 45, ['Saudi Arabia', 'Saudi']),
+    ('United Arab Emirates', 24, 54, ['United Arab Emirates', 'UAE', 'Emirati', 'Dubai']),
+    ('Qatar', 25.3, 51.2, ['Qatar', 'Qatari']),
+    ('Egypt', 26.8, 30, ['Egypt', 'Egyptian']),
+    ('Nigeria', 9, 8, ['Nigeria', 'Nigerian', 'Nigerians']),
+    ('Ghana', 7.9, -1, ['Ghana', 'Ghanaian']),
+    ('Kenya', 0.2, 37.9, ['Kenya', 'Kenyan']),
+    ('South Africa', -29, 24, ['South Africa', 'South African']),
+    ('Morocco', 31.8, -7, ['Morocco', 'Moroccan']),
+    ('Ethiopia', 9, 40, ['Ethiopia', 'Ethiopian']),
+    ('Algeria', 28, 2.6, ['Algeria', 'Algerian']),
+    ('India', 21, 78, ['India', 'Indian', 'Indians']),
+    ('Pakistan', 30, 70, ['Pakistan', 'Pakistani']),
+    ('Bangladesh', 23.7, 90, ['Bangladesh', 'Bangladeshi']),
+    ('Kazakhstan', 48, 68, ['Kazakhstan', 'Kazakh']),
+    ('China', 35, 103, ['China', 'Chinese']),
+    ('Hong Kong', 22.3, 114.2, ['Hong Kong']),
+    ('Taiwan', 23.7, 121, ['Taiwan', 'Taiwanese']),
+    ('Japan', 36, 138, ['Japan', 'Japanese']),
+    ('South Korea', 36, 128, ['South Korea', 'South Korean']),
+    ('North Korea', 40, 127, ['North Korea', 'North Korean']),
+    ('Vietnam', 16, 107.8, ['Vietnam', 'Vietnamese']),
+    ('Thailand', 15, 101, ['Thailand', 'Thai']),
+    ('Indonesia', -2, 118, ['Indonesia', 'Indonesian']),
+    ('Malaysia', 4, 102, ['Malaysia', 'Malaysian']),
+    ('Singapore', 1.35, 103.8, ['Singapore', 'Singaporean']),
+    ('Philippines', 12.9, 122, ['Philippines', 'Philippine', 'Filipino']),
+    ('Australia', -25, 134, ['Australia', 'Australian', 'Australians']),
+    ('New Zealand', -41, 174, ['New Zealand']),
+]
+COUNTRY_RES = [(n, la, lo, re.compile(r"\b(?:" + "|".join(re.escape(a) for a in al) + r")(?![A-Za-z])")) for n, la, lo, al in COUNTRIES]
+
+
+def geo(title, summary, link=""):
+    """Map bot: find the first country named in the headline (else in the summary) and a map position."""
+    for text, where in ((title, "headline"), (summary, "summary")):
+        best = None
+        for name, la, lo, rx in COUNTRY_RES:
+            m = rx.search(text or "")
+            if m and (best is None or m.start() < best[0]):
+                best = (m.start(), name, la, lo)
+        if best:
+            h = int(hashlib.md5((link or title).encode()).hexdigest()[:8], 16)
+            la = round(best[2] + ((h % 1000) / 1000 - 0.5) * 3, 2)       # small spread so pins do not stack
+            lo = round(best[3] + (((h // 1000) % 1000) / 1000 - 0.5) * 4, 2)
+            return best[1], la, lo, where
+    return None
+
+
 def load_json(path, default):
     try:
         with open(path, encoding="utf-8") as f:
@@ -391,6 +488,13 @@ def main():
             card.update({"d": now.strftime("%Y-%m-%d"), "ts": ts})
             feed.insert(0, card)
     feed = feed[:MAX_FEED_ITEMS]
+    for item in feed:   # Map bot: give older stories a place too
+        if isinstance(item, dict) and "la" not in item and not item.get("nogeo"):
+            g = geo(item.get("t", ""), item.get("r", ""), item.get("l", ""))
+            if g:
+                item.update({"pl": f"{g[0]} (named in the {g[3]})", "la": g[1], "lo": g[2]})
+            else:
+                item["nogeo"] = True
 
     with open(FEED_FILE, "w", encoding="utf-8") as f:
         json.dump(feed, f, ensure_ascii=False, indent=1)
