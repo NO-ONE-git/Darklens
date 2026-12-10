@@ -8,7 +8,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-10",
-  "ts": 1796891209034
+  "ts": 1796891209034,
+  "nogeo": true
  },
  {
   "t": "EU Sanctions 30 People and Two Entities Over Russian Disinformation and Cyberattacks",
@@ -19,7 +20,10 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "pl": "Russia (named in the headline)",
+  "la": 55.58,
+  "lo": 45.39
  },
  {
   "t": "Europe’s 2027 Cyber Compliance Year: What’s Fixed, What’s Moving, and What One Incident Looks Like Under Four Laws",
@@ -30,7 +34,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "Patching vCenter Zero-Day Is Only Step One",
@@ -41,7 +46,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "Following the Cryptocurrency Trail Behind Europe’s Illegal Streaming Industry",
@@ -52,7 +58,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "Decoding ShinyHunters: Separating the Real Operators from the Imposters",
@@ -63,7 +70,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "How Can Security Teams Defend Against Agentic Offensive Frameworks? What CISA’s November 2026 Alert Means",
@@ -74,7 +82,10 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "pl": "United States (named in the summary)",
+  "la": 38.87,
+  "lo": -96.79
  },
  {
   "t": "Everything You Need to Know About Post-Quantum Cryptography After the National Security Agency Warning",
@@ -85,7 +96,10 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "pl": "United States (named in the summary)",
+  "la": 39.22,
+  "lo": -100.0
  },
  {
   "t": "Emerging ransomware gang uses custom tool to take out security software",
@@ -96,7 +110,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "Ransomware Affiliate Double-Crosses RaaS Operator to Steal Victim Funds",
@@ -107,7 +122,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "Europol and US Spending Watchdog Sound the Alarm Over Quantum Threats",
@@ -118,7 +134,10 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "pl": "United States (named in the headline)",
+  "la": 40.07,
+  "lo": -97.5
  },
  {
   "t": "Months-Old Palo Alto VPN Vulnerability Remains a Target for Ransomware Groups",
@@ -129,7 +148,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "Luna Moth Leaks Shed Light on Ransomware Group's Inner Workings",
@@ -140,7 +160,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "ICO Reprimands Met Over Third-Party Data Leak",
@@ -151,7 +172,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "New Aoki Infostealer Targets AI Coding Assistant Credentials",
@@ -162,7 +184,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "Ransomware Gangs Increasingly Turn to Threats of Physical Violence to Extort Payments",
@@ -173,7 +196,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "Cyber Incident Forces UNM Health to Cancel Surgeries, Divert Ambulances",
@@ -184,7 +208,10 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "pl": "Mexico (named in the summary)",
+  "la": 24.43,
+  "lo": -103.2
  },
  {
   "t": "Vanderbilt University Takes Systems Offline After Cyber Incident",
@@ -195,7 +222,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "Maersk Reveals Data Breach as Extortion Group Demands $5m",
@@ -206,7 +234,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "JPMorgan Confirms Customer Data Breach Following Third-Party Compromise",
@@ -217,7 +246,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "StormStealer Infostealer Hides Payload Inside Playable MP4 Video",
@@ -228,7 +258,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware",
@@ -239,7 +270,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "nogeo": true
  },
  {
   "t": "Woolworths halts online shopping after second cyberattack, customer data offered on dark web",
@@ -250,7 +282,10 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796851674857
+  "ts": 1796851674857,
+  "pl": "Australia (named in the summary)",
+  "la": -24.91,
+  "lo": 134.08
  },
  {
   "t": "Emperador ransomware uses new SystemKiller tool to disable security",
@@ -261,7 +296,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796843543193
+  "ts": 1796843543193,
+  "nogeo": true
  },
  {
   "t": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
@@ -272,7 +308,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-09",
-  "ts": 1796793739366
+  "ts": 1796793739366,
+  "nogeo": true
  },
  {
   "t": "US Power Giant NRG Reveals Customer Data Theft",
@@ -283,7 +320,10 @@
   "m": "",
   "ai": false,
   "d": "2026-12-07",
-  "ts": 1796687698565
+  "ts": 1796687698565,
+  "pl": "United States (named in the headline)",
+  "la": 39.38,
+  "lo": -97.13
  },
  {
   "t": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
@@ -294,7 +334,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-07",
-  "ts": 1796687698565
+  "ts": 1796687698565,
+  "nogeo": true
  },
  {
   "t": "Hackers flood GitHub with fake Windows apps to spread infostealers",
@@ -305,7 +346,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-07",
-  "ts": 1796687698565
+  "ts": 1796687698565,
+  "nogeo": true
  },
  {
   "t": "Commerce Department, Air China, Anza, EV Certificate, Law Enforcement Panels, Dachser VPN, and Peru SBS",
@@ -316,7 +358,10 @@
   "m": "",
   "ai": false,
   "d": "2026-12-07",
-  "ts": 1796637798747
+  "ts": 1796637798747,
+  "pl": "China (named in the headline)",
+  "la": 33.81,
+  "lo": 102.69
  },
  {
   "t": "Liberty Mutual investigates data breach after hackers email customers",
@@ -327,7 +372,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-07",
-  "ts": 1796606514888
+  "ts": 1796606514888,
+  "nogeo": true
  },
  {
   "t": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
@@ -338,7 +384,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-04",
-  "ts": 1796369286183
+  "ts": 1796369286183,
+  "nogeo": true
  },
  {
   "t": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
@@ -349,7 +396,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-04",
-  "ts": 1796369286183
+  "ts": 1796369286183,
+  "nogeo": true
  },
  {
   "t": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
@@ -360,7 +408,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-04",
-  "ts": 1796369286183
+  "ts": 1796369286183,
+  "nogeo": true
  },
  {
   "t": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
@@ -371,7 +420,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-04",
-  "ts": 1796369286183
+  "ts": 1796369286183,
+  "nogeo": true
  },
  {
   "t": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
@@ -382,7 +432,10 @@
   "m": "",
   "ai": false,
   "d": "2026-12-04",
-  "ts": 1796369286183
+  "ts": 1796369286183,
+  "pl": "United Kingdom (named in the headline)",
+  "la": 52.66,
+  "lo": -1.35
  },
  {
   "t": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
@@ -393,7 +446,8 @@
   "m": "",
   "ai": false,
   "d": "2026-12-03",
-  "ts": 1796298606660
+  "ts": 1796298606660,
+  "nogeo": true
  },
  {
   "t": "McKesson, Alaska Airlines, BAE Systems, Alfa Bank, Windows Zero-Day, FortiGate Access, and Heritage Telecom",
@@ -404,7 +458,8 @@
   "m": "",
   "ai": false,
   "d": "2026-11-30",
-  "ts": 1796032282516
+  "ts": 1796032282516,
+  "nogeo": true
  },
  {
   "t": "Webz.io launches self-service dark web APIs with free monthly credits",
@@ -415,7 +470,8 @@
   "m": "",
   "ai": false,
   "d": "2026-11-29",
-  "ts": 1795962266012
+  "ts": 1795962266012,
+  "nogeo": true
  },
  {
   "t": "Extortion Group Luna Moth Flits Into Law Firms a Second Time",
@@ -426,7 +482,8 @@
   "m": "",
   "ai": false,
   "d": "2026-11-29",
-  "ts": 1795937603130
+  "ts": 1795937603130,
+  "nogeo": true
  },
  {
   "t": "Ransomware Attacks Increase Behind AI, but Payments Decline",
@@ -437,7 +494,8 @@
   "m": "",
   "ai": false,
   "d": "2026-11-29",
-  "ts": 1795937603130
+  "ts": 1795937603130,
+  "nogeo": true
  },
  {
   "t": "U.K. Sanctions Cryptomus for RU Money Laundering",
@@ -448,7 +506,10 @@
   "m": "",
   "ai": false,
   "d": "2026-11-29",
-  "ts": 1795937603130
+  "ts": 1795937603130,
+  "pl": "United Kingdom (named in the headline)",
+  "la": 52.98,
+  "lo": -0.85
  },
  {
   "t": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
@@ -459,7 +520,10 @@
   "m": "",
   "ai": false,
   "d": "2026-11-29",
-  "ts": 1795937603130
+  "ts": 1795937603130,
+  "pl": "United States (named in the summary)",
+  "la": 40.53,
+  "lo": -100.29
  },
  {
   "t": "Who Runs the Ransomware Group Qilin?",
@@ -470,13 +534,15 @@
   "m": "",
   "ai": false,
   "d": "2026-11-29",
-  "ts": 1795937603130
+  "ts": 1795937603130,
+  "nogeo": true
  },
  {
   "t": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
   "s": "The Hacker News",
   "l": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
   "d": "2026-11-28",
-  "ts": 1795888566340
+  "ts": 1795888566340,
+  "nogeo": true
  }
 ]

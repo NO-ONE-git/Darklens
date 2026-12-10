@@ -1,0 +1,362 @@
+[
+ {
+  "t": "Boston Scientific Notifies Customers About Personal Data Breach",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "RuneScape Developer Jagex Urges Password Changes After Breach",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/jagex-runescape-breach/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Japanese Power Generation Giant JERA Reveals Breach",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Canada Detects Suspected AI-Enabled Intrusions in Government Networks",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Canada Says Export Permit Breach Affected 125,000 Documents",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Ransomware Attacks Hit Record Monthly High in November",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Ransomware",
+  "claim": true
+ },
+ {
+  "t": "Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/woolworths-attack-personal/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "DoorDash Hit by AI Attack, Customer Data Breached",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Australia Post Breach Hits Five Million Customers and Staff",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "UK Government Unveils National Cyber Action Plan with Urgent Call to Action",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "StormStealer Infostealer Hides Payload Inside Playable MP4 Video",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+  "s": "The Register",
+  "l": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Italy fines security firm €2M for watching the watchmen",
+  "s": "The Register",
+  "l": "https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Foxconn confirms cyberattack as extortion crew demands $15M",
+  "s": "The Register",
+  "l": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Confirmed breach",
+  "claim": true
+ },
+ {
+  "t": "UK tells public services to stop paying the ransomware racket",
+  "s": "The Register",
+  "l": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
+  "s": "The Register",
+  "l": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
+  "s": "The Register",
+  "l": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Hargreaves Lansdown breach exposes investor details and holdings balances",
+  "s": "The Register",
+  "l": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Nvidia blames ransomware gang's leak on third-party supplier",
+  "s": "The Register",
+  "l": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "KmeX Operation: IMSS Breach Exposes 280M+ Mexican Records",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/kmex-operation-imss-breach-280m-mexican-record/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Japanese opposition party discloses data breach affecting hundreds of members",
+  "s": "The Record",
+  "l": "https://therecord.media/japan-cyberattack-political-party",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "International Bank of Commerce says hackers stole customer data before extortion threat",
+  "s": "The Record",
+  "l": "https://therecord.media/texas-bank-cyberattack-ransomware",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "What We Missed: 1Password Breached Via GitHub Account",
+  "s": "Dark Reading",
+  "l": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+  "s": "Dark Reading",
+  "l": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+  "s": "Dark Reading",
+  "l": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
+  "s": "Krebs on Security",
+  "l": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Who Runs the Ransomware Group Qilin?",
+  "s": "Krebs on Security",
+  "l": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+  "s": "Krebs on Security",
+  "l": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Ransomware",
+  "claim": true
+ },
+ {
+  "t": "Lawmakers Probe Data Security at ID Verification Firms",
+  "s": "Krebs on Security",
+  "l": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Australia Post Data Breach Impacts 5.3 Million People",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Emperador ransomware uses new SystemKiller tool to disable security",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Bare metal host Latitude.sh breach led to customer server hacks",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "HashiCorp confirms Terraform cloud breach, suspends services",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+  "d": "2026-12-10",
+  "ts": 1796899872658,
+  "k": "Confirmed breach",
+  "claim": false
+ }
+]
