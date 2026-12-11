@@ -1,5 +1,43 @@
 [
  {
+  "t": "UK Launches National Cyber Action Plan With World-First Ransomware Payment Ban",
+  "s": "Cyble",
+  "l": "https://cyble.com/blog/uk-national-cyber-action-plan/",
+  "k": "New",
+  "r": "The UK government has unveiled its National Cyber Action Plan , a package of more than 40 measures that Security Minister Dan Jarvis says will set a new baseline for UK cybersecurity \"at a time of national reckoning.\" Published by the Cabinet Office on 9 December, the plan was presented to CEOs and industry leaders at...",
+  "m": "",
+  "ai": false,
+  "pl": "United Kingdom (named in the headline)",
+  "la": 53.0,
+  "lo": -3.54,
+  "d": "2026-12-11",
+  "ts": 1797009555758
+ },
+ {
+  "t": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
+  "k": "Report",
+  "r": "Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs.",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-11",
+  "ts": 1797009555758
+ },
+ {
+  "t": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+  "k": "Seizure",
+  "r": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-11",
+  "ts": 1797009555758
+ },
+ {
   "t": "Threat hunting with Wazuh: Finding threats that evade detection",
   "s": "BleepingComputer",
   "l": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",

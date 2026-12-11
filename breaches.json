@@ -1,5 +1,113 @@
 [
  {
+  "t": "UK Launches National Cyber Action Plan With World-First Ransomware Payment Ban",
+  "s": "Cyble",
+  "l": "https://cyble.com/blog/uk-national-cyber-action-plan/",
+  "d": "2026-12-11",
+  "ts": 1797009555758,
+  "k": "Ransomware",
+  "claim": true
+ },
+ {
+  "t": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
+  "d": "2026-12-11",
+  "ts": 1797009555758,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
+  "s": "The Record",
+  "l": "https://therecord.media/runa-britain-gift-card-cyberattacks",
+  "d": "2026-12-11",
+  "ts": 1797009555758,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+  "s": "The Record",
+  "l": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+  "d": "2026-12-11",
+  "ts": 1797009555758,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Avant Data Breach Impacts Close to 11 Million People",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+  "d": "2026-12-11",
+  "ts": 1797009555758,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Authorities Dismantle Chaos Ransomware Infrastructure",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+  "d": "2026-12-11",
+  "ts": 1797009555758,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+  "d": "2026-12-11",
+  "ts": 1797009555758,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+  "d": "2026-12-11",
+  "ts": 1797009555758,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+  "d": "2026-12-11",
+  "ts": 1797009555758,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "Hackers reportedly breach US Cyber Command, target Pentagon",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+  "d": "2026-12-11",
+  "ts": 1797009555758,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "GitHub says hackers breached 4,300 internal repos in May incident",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+  "d": "2026-12-11",
+  "ts": 1797009555758,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+  "d": "2026-12-11",
+  "ts": 1797009555758,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
   "t": "Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony",
   "s": "CyberScoop",
   "l": "https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/",

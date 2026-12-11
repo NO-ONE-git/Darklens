@@ -1,5 +1,5 @@
 {
- "updated": 1796953572736,
+ "updated": 1797009555758,
  "first_seen": 1795888566340,
  "first_batch": 40,
  "weeks": [
@@ -40,23 +40,24 @@
   },
   {
    "start": "2026-12-07",
-   "stories": 31,
-   "breaches": 54
+   "stories": 34,
+   "breaches": 66
   }
  ],
  "last7": {
-  "stories": 36,
-  "breaches": 54,
+  "stories": 34,
+  "breaches": 66,
   "types": {
-   "Report": 32,
-   "Seizure": 4
+   "New": 1,
+   "Report": 28,
+   "Seizure": 5
   }
  },
  "prev7": {
-  "stories": 9,
+  "stories": 14,
   "breaches": 0,
   "types": {
-   "Report": 8,
+   "Report": 13,
    "New": 1
   }
  }
