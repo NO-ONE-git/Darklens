@@ -1,5 +1,131 @@
 [
  {
+  "t": "Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony",
+  "s": "CyberScoop",
+  "l": "https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/",
+  "d": "2026-12-11",
+  "ts": 1796953572736,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
+  "d": "2026-12-11",
+  "ts": 1796953572736,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/",
+  "d": "2026-12-11",
+  "ts": 1796953572736,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
+  "d": "2026-12-11",
+  "ts": 1796953572736,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "HCP Terraform breached, HashiCorp suspends service to contain intrusion",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
+  "d": "2026-12-11",
+  "ts": 1796953572736,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "IIS2Bleed (CVE-2026-145705) Leaks IIS machineKeys, Opens Path to RCE",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/iis2bleed-cve-2026-145705-http-sys-iis-machinekey-leak/",
+  "d": "2026-12-11",
+  "ts": 1796953572736,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gentlemen and Krybit",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/",
+  "d": "2026-12-11",
+  "ts": 1796953572736,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Nestlé confirms data breach after two hacking groups claim responsibility",
+  "s": "The Record",
+  "l": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+  "d": "2026-12-11",
+  "ts": 1796953572736,
+  "k": "Confirmed breach",
+  "claim": true
+ },
+ {
+  "t": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+  "s": "Dark Reading",
+  "l": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+  "d": "2026-12-11",
+  "ts": 1796953572736,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Emperador Ransomware Attack Spills From One Company to Another",
+  "s": "Dark Reading",
+  "l": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+  "d": "2026-12-11",
+  "ts": 1796953572736,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Nestlé confirms cyberattack impacting customer, partner data",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+  "d": "2026-12-11",
+  "ts": 1796953572736,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Threat hunting with Wazuh: Finding threats that evade detection",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+  "d": "2026-12-11",
+  "ts": 1796953572736,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+  "d": "2026-12-11",
+  "ts": 1796953572736,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+  "d": "2026-12-11",
+  "ts": 1796953572736,
+  "k": "Ransomware",
+  "claim": true
+ },
+ {
   "t": "Boston Scientific Notifies Customers About Personal Data Breach",
   "s": "Infosecurity Magazine",
   "l": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",

@@ -1,5 +1,17 @@
 [
  {
+  "t": "Threat hunting with Wazuh: Finding threats that evade detection",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+  "k": "Report",
+  "r": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-11",
+  "ts": 1796953572736
+ },
+ {
   "t": "Nvidia blames ransomware gang's leak on third-party supplier",
   "s": "The Register",
   "l": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
