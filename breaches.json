@@ -1,5 +1,23 @@
 [
  {
+  "t": "International Police Take Down Chaos Ransomware, Arrest 4",
+  "s": "Dark Reading",
+  "l": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+  "d": "2026-12-12",
+  "ts": 1797065650568,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Ryanair data breach at payment provider impacts 500,000 passengers",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+  "d": "2026-12-12",
+  "ts": 1797065650568,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "UK Launches National Cyber Action Plan With World-First Ransomware Payment Ban",
   "s": "Cyble",
   "l": "https://cyble.com/blog/uk-national-cyber-action-plan/",
