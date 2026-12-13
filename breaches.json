@@ -1,5 +1,14 @@
 [
  {
+  "t": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
+  "d": "2026-12-13",
+  "ts": 1797170315038,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
   "t": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
   "s": "The Hacker News",
   "l": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
