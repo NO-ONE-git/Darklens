@@ -1,24 +1,24 @@
 {
- "updated": 1797223819677,
+ "updated": 1797284978823,
  "cards": [
   {
    "big": "LATEST",
-   "text": "UK Launches National Cyber Action Plan With World-First Ransomware Payment Ban",
-   "src": "Cyble · 2026-12-11"
+   "text": "Akira ransomware gang’s infrastructure seized in 12-country crackdown",
+   "src": "CyberScoop · 2026-12-14"
   },
   {
-   "big": "33",
+   "big": "44",
    "text": "dark web stories found in the last 7 days",
-   "src": "48 tracked in total · checked 04:50 UTC"
+   "src": "60 tracked in total · checked 21:49 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (27 of 33)",
+   "text": "most common story type this week (30 of 44)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
    "big": "Infosecurity Magazine",
-   "text": "source with the most dark web stories this week (12)",
+   "text": "source with the most dark web stories this week (14)",
    "src": "DarkLens bot"
   }
  ]

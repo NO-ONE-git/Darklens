@@ -1,5 +1,230 @@
 [
  {
+  "t": "Akira ransomware gang’s infrastructure seized in 12-country crackdown",
+  "s": "CyberScoop",
+  "l": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "International Law Enforcement Dismantles Kazu Ransomware Operation",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Global Law Enforcement Operation Targets Akira Ransomware Gang",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "EVE Online players warned their secret identities are no longer safe after data breach",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/14/eve-online-data-breach-player-identities/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Deloitte breach exposes employees’ bank account numbers, compensation details",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Police disrupt over 300 servers and domains used by Akira ransomware",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": true
+ },
+ {
+  "t": "Travelodge checks in with customers after booking system breach",
+  "s": "The Register",
+  "l": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Remember Gumtree? Time to change that password",
+  "s": "The Register",
+  "l": "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": true
+ },
+ {
+  "t": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
+  "s": "The Register",
+  "l": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+  "s": "The Register",
+  "l": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "U.S. and Foreign Partners Disrupt One of the World’s Largest Ransomware Networks",
+  "s": "US Department of Justice",
+  "l": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "International law enforcement maneuver takes down Akira ransomware gang",
+  "s": "The Record",
+  "l": "https://therecord.media/akira-ransomware-takedown",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+  "s": "The Record",
+  "l": "https://therecord.media/ransomware-kazu-morocco-arrest",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": true
+ },
+ {
+  "t": "Five European Airlines Disclose Customer Data Breaches",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Deloitte Notifies US Employees of Payroll Data Breach",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Confirmed breach",
+  "claim": true
+ },
+ {
+  "t": "MedCom Solutions Data Breach Affects 500,000 People",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Deloitte discloses data breach affecting employee payroll info",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Backup is now a security control: Building the 2027 MSP stack",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+  "d": "2026-12-14",
+  "ts": 1797284978823,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
   "t": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
   "s": "Help Net Security",
   "l": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
