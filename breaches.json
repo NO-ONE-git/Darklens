@@ -1,5 +1,86 @@
 [
  {
+  "t": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/",
+  "d": "2026-12-15",
+  "ts": 1797349889336,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "AJ Bell admits intruder accessed customer account information",
+  "s": "The Register",
+  "l": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+  "d": "2026-12-15",
+  "ts": 1797349889336,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Operation Dystopia: Akira Takedown Hits 300+ Servers and Domains",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/operation-dystopia-akira-ransomware-takedown/",
+  "d": "2026-12-15",
+  "ts": 1797349889336,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+  "d": "2026-12-15",
+  "ts": 1797349889336,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+  "d": "2026-12-15",
+  "ts": 1797349889336,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+  "d": "2026-12-15",
+  "ts": 1797349889336,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+  "d": "2026-12-15",
+  "ts": 1797349889336,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+  "d": "2026-12-15",
+  "ts": 1797349889336,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Barnes & Noble discloses data breach exposing customer info",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+  "d": "2026-12-15",
+  "ts": 1797349889336,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "Akira ransomware gang’s infrastructure seized in 12-country crackdown",
   "s": "CyberScoop",
   "l": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/",

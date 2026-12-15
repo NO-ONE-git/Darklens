@@ -1,5 +1,17 @@
 [
  {
+  "t": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+  "k": "Report",
+  "r": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert.",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-15",
+  "ts": 1797349889336
+ },
+ {
   "t": "Akira ransomware gang’s infrastructure seized in 12-country crackdown",
   "s": "CyberScoop",
   "l": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/",
