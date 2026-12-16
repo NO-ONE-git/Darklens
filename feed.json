@@ -1,5 +1,43 @@
 [
  {
+  "t": "Com-linked extortion group shows signs of using ARTEX",
+  "s": "CyberScoop",
+  "l": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
+  "k": "Report",
+  "r": "Unit 42 says the \"moderate to high confidence\" finding is a first for the Com, but can't say whether Inception ran the AI framework itself or partnered with an access broker.",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-16",
+  "ts": 1797445820489
+ },
+ {
+  "t": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
+  "k": "Report",
+  "r": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-16",
+  "ts": 1797445820489
+ },
+ {
+  "t": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+  "k": "Report",
+  "r": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+  "m": "",
+  "ai": false,
+  "pl": "United States (named in the summary)",
+  "la": 39.53,
+  "lo": -99.04,
+  "d": "2026-12-16",
+  "ts": 1797445820489
+ },
+ {
   "t": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
   "s": "BleepingComputer",
   "l": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",

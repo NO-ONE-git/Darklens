@@ -1,5 +1,95 @@
 [
  {
+  "t": "Com-linked extortion group shows signs of using ARTEX",
+  "s": "CyberScoop",
+  "l": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
+  "d": "2026-12-16",
+  "ts": 1797445820489,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
+  "d": "2026-12-16",
+  "ts": 1797445820489,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/",
+  "d": "2026-12-16",
+  "ts": 1797445820489,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
+  "d": "2026-12-16",
+  "ts": 1797445820489,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+  "s": "The Register",
+  "l": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+  "d": "2026-12-16",
+  "ts": 1797445820489,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+  "s": "The Record",
+  "l": "https://therecord.media/trend-micro-nemesiis-breach",
+  "d": "2026-12-16",
+  "ts": 1797445820489,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Scottish health board warned twice before hackers stole two decades of patient data",
+  "s": "The Record",
+  "l": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+  "d": "2026-12-16",
+  "ts": 1797445820489,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Trend Micro Hacked via NemesIIS Vulnerability",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+  "d": "2026-12-16",
+  "ts": 1797445820489,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+  "d": "2026-12-16",
+  "ts": 1797445820489,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+  "d": "2026-12-16",
+  "ts": 1797445820489,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
   "t": "MetLife confirms cyberattack that exposed data on employee benefits portals",
   "s": "The Record",
   "l": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",

@@ -1,24 +1,24 @@
 {
- "updated": 1797406413049,
+ "updated": 1797445820489,
  "cards": [
   {
    "big": "LATEST",
-   "text": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "src": "BleepingComputer · 2026-12-16"
+   "text": "Com-linked extortion group shows signs of using ARTEX",
+   "src": "CyberScoop · 2026-12-16"
   },
   {
-   "big": "42",
+   "big": "45",
    "text": "dark web stories found in the last 7 days",
-   "src": "62 tracked in total · checked 07:33 UTC"
+   "src": "65 tracked in total · checked 18:30 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (28 of 42)",
+   "text": "most common story type this week (31 of 45)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
    "big": "Infosecurity Magazine",
-   "text": "source with the most dark web stories this week (14)",
+   "text": "source with the most dark web stories this week (15)",
    "src": "DarkLens bot"
   }
  ]
