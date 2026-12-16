@@ -1,5 +1,17 @@
 [
  {
+  "t": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+  "k": "Report",
+  "r": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-16",
+  "ts": 1797406413049
+ },
+ {
   "t": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
   "s": "The Hacker News",
   "l": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",

@@ -1,5 +1,77 @@
 [
  {
+  "t": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+  "s": "The Record",
+  "l": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+  "d": "2026-12-16",
+  "ts": 1797406413049,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+  "s": "Dark Reading",
+  "l": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+  "d": "2026-12-16",
+  "ts": 1797406413049,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "AI Attack Tools are Making Margin Calls on Tech Debt",
+  "s": "Krebs on Security",
+  "l": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "d": "2026-12-16",
+  "ts": 1797406413049,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+  "d": "2026-12-16",
+  "ts": 1797406413049,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Trend Micro discloses data breach after NemesIIS attacks",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+  "d": "2026-12-16",
+  "ts": 1797406413049,
+  "k": "Confirmed breach",
+  "claim": true
+ },
+ {
+  "t": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+  "d": "2026-12-16",
+  "ts": 1797406413049,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+  "d": "2026-12-16",
+  "ts": 1797406413049,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Insurance giant MetLife discloses breach of groups benefits portals",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+  "d": "2026-12-16",
+  "ts": 1797406413049,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
   "s": "Infosecurity Magazine",
   "l": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/",
