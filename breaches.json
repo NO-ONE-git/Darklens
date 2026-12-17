@@ -1,5 +1,41 @@
 [
  {
+  "t": "France Widens Cybersecurity Rules to More Than 15,000 Organizations as Resilience Bill Clears Parliament",
+  "s": "Cyble",
+  "l": "https://cyble.com/blog/france-national-assembly-cybersecurity-bill/",
+  "d": "2026-12-17",
+  "ts": 1797489935499,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "You may be paying for a small business’s last hack",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/",
+  "d": "2026-12-17",
+  "ts": 1797489935499,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "What you type can leak when AI agents train on your device",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/",
+  "d": "2026-12-17",
+  "ts": 1797489935499,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "US Justice Department confirms cyberattack amid AI hacking wave",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+  "d": "2026-12-17",
+  "ts": 1797489935499,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
   "s": "The Record",
   "l": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
