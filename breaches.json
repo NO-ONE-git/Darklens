@@ -1,5 +1,68 @@
 [
  {
+  "t": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
+  "d": "2026-12-17",
+  "ts": 1797515593099,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/",
+  "d": "2026-12-17",
+  "ts": 1797515593099,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Kids' card details caught up in HyperJar payment processor breach",
+  "s": "The Register",
+  "l": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+  "d": "2026-12-17",
+  "ts": 1797515593099,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Redis GitHub Breach: Hijacked Accounts Dump CI Secrets",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/redis-github-breach-ci-secrets/",
+  "d": "2026-12-17",
+  "ts": 1797515593099,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+  "d": "2026-12-17",
+  "ts": 1797515593099,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+  "d": "2026-12-17",
+  "ts": 1797515593099,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+  "d": "2026-12-17",
+  "ts": 1797515593099,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
   "t": "France Widens Cybersecurity Rules to More Than 15,000 Organizations as Resilience Bill Clears Parliament",
   "s": "Cyble",
   "l": "https://cyble.com/blog/france-national-assembly-cybersecurity-bill/",
