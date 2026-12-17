@@ -1,5 +1,32 @@
 [
  {
+  "t": "What We Missed: Chinese Code Found in Air Force's Platform One",
+  "s": "Dark Reading",
+  "l": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+  "d": "2026-12-17",
+  "ts": 1797547011716,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Redis suffers security breach exposing customer database backups",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+  "d": "2026-12-17",
+  "ts": 1797547011716,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Booking.com warns of third-party breach exposing ID verification data",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+  "d": "2026-12-17",
+  "ts": 1797547011716,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
   "t": "Italian luxury fashion houses investigating suspected ransomware attacks",
   "s": "The Record",
   "l": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
