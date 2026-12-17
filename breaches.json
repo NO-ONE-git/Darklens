@@ -1,5 +1,32 @@
 [
  {
+  "t": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+  "s": "The Record",
+  "l": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+  "d": "2026-12-17",
+  "ts": 1797468011994,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Hostelworld data breach exposes guest bookings, contact details",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+  "d": "2026-12-17",
+  "ts": 1797468011994,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+  "d": "2026-12-17",
+  "ts": 1797468011994,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "Com-linked extortion group shows signs of using ARTEX",
   "s": "CyberScoop",
   "l": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",

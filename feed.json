@@ -1,5 +1,17 @@
 [
  {
+  "t": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+  "s": "The Record",
+  "l": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+  "k": "Report",
+  "r": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-17",
+  "ts": 1797468011994
+ },
+ {
   "t": "Com-linked extortion group shows signs of using ARTEX",
   "s": "CyberScoop",
   "l": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",

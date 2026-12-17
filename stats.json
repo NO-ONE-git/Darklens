@@ -1,24 +1,24 @@
 {
- "updated": 1797445820489,
+ "updated": 1797468011994,
  "cards": [
   {
    "big": "LATEST",
-   "text": "Com-linked extortion group shows signs of using ARTEX",
-   "src": "CyberScoop · 2026-12-16"
+   "text": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+   "src": "The Record · 2026-12-17"
   },
   {
-   "big": "45",
+   "big": "23",
    "text": "dark web stories found in the last 7 days",
-   "src": "65 tracked in total · checked 18:30 UTC"
+   "src": "66 tracked in total · checked 00:40 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (31 of 45)",
+   "text": "most common story type this week (13 of 23)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
-   "big": "Infosecurity Magazine",
-   "text": "source with the most dark web stories this week (15)",
+   "big": "BleepingComputer",
+   "text": "source with the most dark web stories this week (5)",
    "src": "DarkLens bot"
   }
  ]
