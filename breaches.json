@@ -1,5 +1,32 @@
 [
  {
+  "t": "Italian luxury fashion houses investigating suspected ransomware attacks",
+  "s": "The Record",
+  "l": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+  "d": "2026-12-17",
+  "ts": 1797533111689,
+  "k": "Ransomware",
+  "claim": true
+ },
+ {
+  "t": "Redis Development Systems Hacked, Customer Data Exposed",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+  "d": "2026-12-17",
+  "ts": 1797533111689,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "NemesIIS exploitation: From reconnaissance to ransomware",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+  "d": "2026-12-17",
+  "ts": 1797533111689,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
   "t": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
   "s": "Infosecurity Magazine",
   "l": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
