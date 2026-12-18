@@ -1,5 +1,59 @@
 [
  {
+  "t": "Booking.com discloses second breach this year, customers’ ID verification data exposed",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
+  "d": "2026-12-18",
+  "ts": 1797603268417,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "GitLab 19.7 adds safeguards for agent-driven software development",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/",
+  "d": "2026-12-18",
+  "ts": 1797603268417,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Blue Badge holders' personal details exposed in parking supplier breach",
+  "s": "The Register",
+  "l": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+  "d": "2026-12-18",
+  "ts": 1797603268417,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+  "s": "The Record",
+  "l": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+  "d": "2026-12-18",
+  "ts": 1797603268417,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "1Password links November security breach to fake job interview",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+  "d": "2026-12-18",
+  "ts": 1797603268417,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Deloitte data breach exposed info of nearly 390,000 employees",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+  "d": "2026-12-18",
+  "ts": 1797603268417,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
   "t": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
   "s": "Dark Reading",
   "l": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",

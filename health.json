@@ -1,5 +1,5 @@
 {
- "updated": 1797578959262,
+ "updated": 1797603260550,
  "feeds": {
   "BleepingComputer": {
    "ok": true,
@@ -7,7 +7,7 @@
    "matches": 0,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
+   "last_ok": 1797603260550,
    "last_match": 1797489928723
   },
   "The Hacker News": {
@@ -16,8 +16,8 @@
    "matches": 2,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
-   "last_match": 1797578959262
+   "last_ok": 1797603260550,
+   "last_match": 1797603260550
   },
   "SecurityWeek": {
    "ok": true,
@@ -25,7 +25,7 @@
    "matches": 0,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
+   "last_ok": 1797603260550,
    "last_match": 1797284969298
   },
   "Chainalysis": {
@@ -34,7 +34,7 @@
    "matches": 0,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
+   "last_ok": 1797603260550,
    "last_match": 0
   },
   "Krebs on Security": {
@@ -43,8 +43,8 @@
    "matches": 1,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
-   "last_match": 1797578959262
+   "last_ok": 1797603260550,
+   "last_match": 1797603260550
   },
   "Dark Reading": {
    "ok": true,
@@ -52,8 +52,8 @@
    "matches": 1,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
-   "last_match": 1797578959262
+   "last_ok": 1797603260550,
+   "last_match": 1797603260550
   },
   "The Record": {
    "ok": true,
@@ -61,7 +61,7 @@
    "matches": 0,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
+   "last_ok": 1797603260550,
    "last_match": 1797533104908
   },
   "SOCRadar": {
@@ -70,7 +70,7 @@
    "matches": 0,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
+   "last_ok": 1797603260550,
    "last_match": 1797515584641
   },
   "US Department of Justice": {
@@ -79,7 +79,7 @@
    "matches": 0,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
+   "last_ok": 1797603260550,
    "last_match": 1797533104908
   },
   "The Register": {
@@ -88,17 +88,17 @@
    "matches": 1,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
-   "last_match": 1797578959262
+   "last_ok": 1797603260550,
+   "last_match": 1797603260550
   },
   "Help Net Security": {
    "ok": true,
    "items": 10,
-   "matches": 0,
+   "matches": 1,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
-   "last_match": 1797284969298
+   "last_ok": 1797603260550,
+   "last_match": 1797603260550
   },
   "Infosecurity Magazine": {
    "ok": true,
@@ -106,8 +106,8 @@
    "matches": 12,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
-   "last_match": 1797578959262
+   "last_ok": 1797603260550,
+   "last_match": 1797603260550
   },
   "CyberScoop": {
    "ok": true,
@@ -115,8 +115,8 @@
    "matches": 1,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
-   "last_match": 1797578959262
+   "last_ok": 1797603260550,
+   "last_match": 1797603260550
   },
   "Cyble": {
    "ok": true,
@@ -124,8 +124,8 @@
    "matches": 7,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
-   "last_match": 1797578959262
+   "last_ok": 1797603260550,
+   "last_match": 1797603260550
   },
   "Wired": {
    "ok": true,
@@ -133,7 +133,7 @@
    "matches": 0,
    "error": "",
    "fails": 0,
-   "last_ok": 1797578959262,
+   "last_ok": 1797603260550,
    "last_match": 0
   }
  }

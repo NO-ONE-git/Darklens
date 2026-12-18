@@ -1,5 +1,17 @@
 [
  {
+  "t": "Fiorano AI Shield detects malicious requests before they reach critical business systems",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/",
+  "k": "Report",
+  "r": "Fiorano Software has announced Fiorano AI Shield, an on-premise AI cybersecurity threat protection product that can sit beside API gateways, AI agents and applications. Enterprises are adopting agentic digital transformation faster than they can secure it.",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-18",
+  "ts": 1797603268417
+ },
+ {
   "t": "Italian luxury fashion houses investigating suspected ransomware attacks",
   "s": "The Record",
   "l": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
