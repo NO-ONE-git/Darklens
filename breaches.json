@@ -1,5 +1,50 @@
 [
  {
+  "t": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+  "s": "The Register",
+  "l": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+  "d": "2026-12-18",
+  "ts": 1797620812719,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+  "s": "The Record",
+  "l": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+  "d": "2026-12-18",
+  "ts": 1797620812719,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+  "s": "The Record",
+  "l": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+  "d": "2026-12-18",
+  "ts": 1797620812719,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Fake Job Interview Led to 1Password Data Breach",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+  "d": "2026-12-18",
+  "ts": 1797620812719,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+  "d": "2026-12-18",
+  "ts": 1797620812719,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
   "t": "Booking.com discloses second breach this year, customers’ ID verification data exposed",
   "s": "Help Net Security",
   "l": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
