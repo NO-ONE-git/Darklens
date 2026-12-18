@@ -1,5 +1,23 @@
 [
  {
+  "t": "Side-channel attack could leak 1Password vault data to any site",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+  "d": "2026-12-18",
+  "ts": 1797634569224,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+  "d": "2026-12-18",
+  "ts": 1797634569224,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
   "s": "The Register",
   "l": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
