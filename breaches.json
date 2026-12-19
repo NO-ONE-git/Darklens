@@ -1,5 +1,14 @@
 [
  {
+  "t": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+  "d": "2026-12-19",
+  "ts": 1797702290986,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "Side-channel attack could leak 1Password vault data to any site",
   "s": "BleepingComputer",
   "l": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
