@@ -1,23 +1,23 @@
 {
- "updated": 1797838196663,
+ "updated": 1797872692356,
  "cards": [
   {
    "big": "LATEST",
-   "text": "Fiorano AI Shield detects malicious requests before they reach critical business systems",
-   "src": "Help Net Security · 2026-12-18"
+   "text": "Washington Post, Mayo Clinic, PepsiCo, Generali, WinRAR Zero-Day, Police Accounts, and CMS Energy",
+   "src": "SOCRadar · 2026-12-21"
   },
   {
-   "big": "22",
+   "big": "25",
    "text": "dark web stories found in the last 7 days",
-   "src": "70 tracked in total · checked 07:29 UTC"
+   "src": "73 tracked in total · checked 17:04 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (13 of 22)",
+   "text": "most common story type this week (16 of 25)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
-   "big": "The Record",
+   "big": "BleepingComputer",
    "text": "source with the most dark web stories this week (4)",
    "src": "DarkLens bot"
   }

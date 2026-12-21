@@ -1,5 +1,43 @@
 [
  {
+  "t": "Washington Post, Mayo Clinic, PepsiCo, Generali, WinRAR Zero-Day, Police Accounts, and CMS Energy",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/washington-post-mayo-clinic-pepsico-winrar-zero-day/",
+  "k": "Report",
+  "r": "The SOCRadar Dark Web Team observed several notable underground posts this week, including reposted leaks naming The Washington Post, Logitech and Broadcom, a claimed Mayo Clinic blood-donor data leak, 420,000 alleged PepsiCo employee records, a 7.1-million-record Generali France sale, a $60,000 WinRAR zero-day, compro...",
+  "m": "",
+  "ai": false,
+  "pl": "France (named in the summary)",
+  "la": 47.04,
+  "lo": 3.94,
+  "d": "2026-12-21",
+  "ts": 1797872692356
+ },
+ {
+  "t": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+  "k": "Report",
+  "r": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-21",
+  "ts": 1797872692356
+ },
+ {
+  "t": "Why Infostealer-Stolen Passwords Outlive the Infection",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+  "k": "Report",
+  "r": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-21",
+  "ts": 1797872692356
+ },
+ {
   "t": "Fiorano AI Shield detects malicious requests before they reach critical business systems",
   "s": "Help Net Security",
   "l": "https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/",
