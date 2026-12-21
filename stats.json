@@ -1,24 +1,24 @@
 {
- "updated": 1797872692356,
+ "updated": 1797896560258,
  "cards": [
   {
    "big": "LATEST",
-   "text": "Washington Post, Mayo Clinic, PepsiCo, Generali, WinRAR Zero-Day, Police Accounts, and CMS Energy",
-   "src": "SOCRadar · 2026-12-21"
+   "text": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "src": "Krebs on Security · 2026-12-21"
   },
   {
-   "big": "25",
+   "big": "15",
    "text": "dark web stories found in the last 7 days",
-   "src": "73 tracked in total · checked 17:04 UTC"
+   "src": "75 tracked in total · checked 23:42 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (16 of 25)",
+   "text": "most common story type this week (13 of 15)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
-   "big": "BleepingComputer",
-   "text": "source with the most dark web stories this week (4)",
+   "big": "The Hacker News",
+   "text": "source with the most dark web stories this week (3)",
    "src": "DarkLens bot"
   }
  ]

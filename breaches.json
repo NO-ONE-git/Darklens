@@ -1,5 +1,50 @@
 [
  {
+  "t": "1Password Breach Illustrates the Dangers of Fake Interviews",
+  "s": "Dark Reading",
+  "l": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+  "d": "2026-12-21",
+  "ts": 1797896560258,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+  "s": "Krebs on Security",
+  "l": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+  "d": "2026-12-21",
+  "ts": 1797896560258,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+  "d": "2026-12-21",
+  "ts": 1797896560258,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Coinbase discloses vendor data breach exposing KYC verification info",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+  "d": "2026-12-21",
+  "ts": 1797896560258,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Yazio data breach exposes personal data of 26.5 million users",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+  "d": "2026-12-21",
+  "ts": 1797896560258,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
   "t": "ICO Warns of Record Year for Cyber-Related Data Breaches",
   "s": "Infosecurity Magazine",
   "l": "https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/",
