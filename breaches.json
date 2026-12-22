@@ -1,5 +1,95 @@
 [
  {
+  "t": "A Criminal Fraud Platform Got Robbed, Too. We Found 7.7 Million Cardholders Paying for It.",
+  "s": "Cyble",
+  "l": "https://cyble.com/blog/checkerccv-card-service-exposes-payment-cards/",
+  "d": "2026-12-22",
+  "ts": 1797967825729,
+  "k": "Data for sale",
+  "claim": false
+ },
+ {
+  "t": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+  "s": "CyberScoop",
+  "l": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+  "d": "2026-12-22",
+  "ts": 1797967825729,
+  "k": "Confirmed breach",
+  "claim": true
+ },
+ {
+  "t": "Thousands of Fake AI Agent Skills Push Windows Infostealer",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/",
+  "d": "2026-12-22",
+  "ts": 1797967825729,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/",
+  "d": "2026-12-22",
+  "ts": 1797967825729,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+  "d": "2026-12-22",
+  "ts": 1797967825729,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Ivanti ITSM Breach: Storm-3429 Hits Microsoft 365 Tenants",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/ivanti-itsm-breach-storm-3429-microsoft-365/",
+  "d": "2026-12-22",
+  "ts": 1797967825729,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "1 Million Email Addresses Exposed in Nestle Data Breach",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+  "d": "2026-12-22",
+  "ts": 1797967825729,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Hackers Accessed Data of 26.5 Million Yazio Users",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+  "d": "2026-12-22",
+  "ts": 1797967825729,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+  "d": "2026-12-22",
+  "ts": 1797967825729,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+  "d": "2026-12-22",
+  "ts": 1797967825729,
+  "k": "Confirmed breach",
+  "claim": true
+ },
+ {
   "t": "ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw",
   "s": "Infosecurity Magazine",
   "l": "https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/",
