@@ -1,5 +1,41 @@
 [
  {
+  "t": "ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw",
+  "s": "Infosecurity Magazine",
+  "l": "https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/",
+  "d": "2026-12-22",
+  "ts": 1797941852760,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+  "s": "The Record",
+  "l": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+  "d": "2026-12-22",
+  "ts": 1797941852760,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+  "d": "2026-12-22",
+  "ts": 1797941852760,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "US charges ShinyHunters members of operating BreachForums hacker forum",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+  "d": "2026-12-22",
+  "ts": 1797941852760,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
   "t": "1Password Breach Illustrates the Dangers of Fake Interviews",
   "s": "Dark Reading",
   "l": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",

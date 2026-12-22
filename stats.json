@@ -1,24 +1,24 @@
 {
- "updated": 1797914639102,
+ "updated": 1797941852760,
  "cards": [
   {
    "big": "LATEST",
-   "text": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-   "src": "Krebs on Security · 2026-12-21"
+   "text": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "src": "The Hacker News · 2026-12-22"
   },
   {
-   "big": "15",
+   "big": "17",
    "text": "dark web stories found in the last 7 days",
-   "src": "75 tracked in total · checked 04:43 UTC"
+   "src": "77 tracked in total · checked 12:17 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (13 of 15)",
+   "text": "most common story type this week (14 of 17)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
    "big": "The Hacker News",
-   "text": "source with the most dark web stories this week (3)",
+   "text": "source with the most dark web stories this week (4)",
    "src": "DarkLens bot"
   }
  ]
