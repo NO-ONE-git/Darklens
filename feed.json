@@ -1,5 +1,31 @@
 [
  {
+  "t": "Cargo Hijack: Three-Pronged Attack on European Logistics",
+  "s": "Cyble",
+  "l": "https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/",
+  "k": "Seizure",
+  "r": "CRIL uncovers an active campaign targeting European freight firms with call-diverting Android spyware, a Windows loader, and live MFA phishing.",
+  "m": "",
+  "ai": false,
+  "pl": "Russia (named in the summary)",
+  "la": 57.38,
+  "lo": 45.73,
+  "d": "2026-12-23",
+  "ts": 1798006867560
+ },
+ {
+  "t": "A 90-day plan for securing enterprise AI",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
+  "k": "Report",
+  "r": "In this Help Net Security video, Ben Pietrabella, President of AI-Z Group, talks about securing enterprise AI already in use. Employees use chat assistants, developers use coding assistants, and teams connect agents to company systems, often before anyone asks security.",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-23",
+  "ts": 1798006867560
+ },
+ {
   "t": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
   "s": "CyberScoop",
   "l": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
