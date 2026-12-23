@@ -1,5 +1,41 @@
 [
  {
+  "t": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+  "s": "The Record",
+  "l": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+  "d": "2026-12-23",
+  "ts": 1797984105456,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+  "s": "Dark Reading",
+  "l": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+  "d": "2026-12-23",
+  "ts": 1797984105456,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+  "d": "2026-12-23",
+  "ts": 1797984105456,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+  "d": "2026-12-23",
+  "ts": 1797984105456,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "A Criminal Fraud Platform Got Robbed, Too. We Found 7.7 Million Cardholders Paying for It.",
   "s": "Cyble",
   "l": "https://cyble.com/blog/checkerccv-card-service-exposes-payment-cards/",
