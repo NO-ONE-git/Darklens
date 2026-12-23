@@ -1,5 +1,95 @@
 [
  {
+  "t": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
+  "d": "2026-12-23",
+  "ts": 1798034915466,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "LeaderboardCoup Floods skills.sh With 10,000 Malicious AI Skills",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/leaderboardcoup-skills-sh-malicious-ai-agent-skills/",
+  "d": "2026-12-23",
+  "ts": 1798034915466,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "DigiCert Breach: QuickFetch Card Skimmer Found on Shopping Cart via OneLink",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/digicert-breach-quickfetch-card-skimmer/",
+  "d": "2026-12-23",
+  "ts": 1798034915466,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Voya Financial Discloses Data Breach Impacting Thousands",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+  "d": "2026-12-23",
+  "ts": 1798034915466,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+  "d": "2026-12-23",
+  "ts": 1798034915466,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+  "d": "2026-12-23",
+  "ts": 1798034915466,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+  "d": "2026-12-23",
+  "ts": 1798034915466,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+  "d": "2026-12-23",
+  "ts": 1798034915466,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Financial services giant Voya discloses data breach affecting advisors",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+  "d": "2026-12-23",
+  "ts": 1798034915466,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Game marketplace itch.io discloses data breach affecting early users",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+  "d": "2026-12-23",
+  "ts": 1798034915466,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
   "s": "The Record",
   "l": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
@@ -1707,87 +1797,6 @@
   "d": "2026-12-10",
   "ts": 1796899872658,
   "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Australia Post Data Breach Impacts 5.3 Million People",
-  "s": "SecurityWeek",
-  "l": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-  "s": "The Hacker News",
-  "l": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-  "s": "The Hacker News",
-  "l": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Ransomware",
-  "claim": false
- },
- {
-  "t": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-  "s": "The Hacker News",
-  "l": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": true
- },
- {
-  "t": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-  "s": "The Hacker News",
-  "l": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Emperador ransomware uses new SystemKiller tool to disable security",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Ransomware",
-  "claim": false
- },
- {
-  "t": "Bare metal host Latitude.sh breach led to customer server hacks",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "HashiCorp confirms Terraform cloud breach, suspends services",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Confirmed breach",
   "claim": false
  }
 ]

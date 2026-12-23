@@ -1,5 +1,53 @@
 [
  {
+  "t": "LeaderboardCoup Floods skills.sh With 10,000 Malicious AI Skills",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/leaderboardcoup-skills-sh-malicious-ai-agent-skills/",
+  "k": "Report",
+  "r": "A campaign tracked as LeaderboardCoup has filled skills.sh, Vercel’s public directory of AI agent skills, with about 10,000 malicious skills. The fakes copied the names of popular skills and climbed into the Hot and Trending lists.",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-23",
+  "ts": 1798034915466
+ },
+ {
+  "t": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+  "k": "Report",
+  "r": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in.",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-23",
+  "ts": 1798034915466
+ },
+ {
+  "t": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+  "k": "Report",
+  "r": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate.",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-23",
+  "ts": 1798034915466
+ },
+ {
+  "t": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+  "k": "Report",
+  "r": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.",
+  "m": "",
+  "ai": false,
+  "nogeo": true,
+  "d": "2026-12-23",
+  "ts": 1798034915466
+ },
+ {
   "t": "Cargo Hijack: Three-Pronged Attack on European Logistics",
   "s": "Cyble",
   "l": "https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/",
