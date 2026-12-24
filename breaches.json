@@ -1,5 +1,32 @@
 [
  {
+  "t": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+  "s": "Dark Reading",
+  "l": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+  "d": "2026-12-24",
+  "ts": 1798122631714,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+  "d": "2026-12-24",
+  "ts": 1798122631714,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+  "d": "2026-12-24",
+  "ts": 1798122631714,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
   "s": "The Record",
   "l": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
@@ -1771,32 +1798,5 @@
   "ts": 1796899872658,
   "k": "Reported leak",
   "claim": false
- },
- {
-  "t": "What We Missed: 1Password Breached Via GitHub Account",
-  "s": "Dark Reading",
-  "l": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-  "s": "Dark Reading",
-  "l": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
-  "s": "Dark Reading",
-  "l": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": true
  }
 ]
