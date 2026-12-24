@@ -1,5 +1,23 @@
 [
  {
+  "t": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+  "s": "The Record",
+  "l": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+  "d": "2026-12-24",
+  "ts": 1798072406563,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Casio says Yotpo breach exposed 1.35 million customer records",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+  "d": "2026-12-24",
+  "ts": 1798072406563,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "Fidelity becomes latest UK investment platform to report data breach",
   "s": "The Record",
   "l": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
@@ -1780,23 +1798,5 @@
   "ts": 1796899872658,
   "k": "Reported leak",
   "claim": true
- },
- {
-  "t": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
-  "s": "Krebs on Security",
-  "l": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Ransomware",
-  "claim": false
- },
- {
-  "t": "Who Runs the Ransomware Group Qilin?",
-  "s": "Krebs on Security",
-  "l": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Ransomware",
-  "claim": false
  }
 ]
