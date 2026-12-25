@@ -1,5 +1,14 @@
 [
  {
+  "t": "Singapore healthcare data breach impacts 1.1 million people",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+  "d": "2026-12-25",
+  "ts": 1798158389055,
+  "k": "Confirmed breach",
+  "claim": true
+ },
+ {
   "t": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
   "s": "Dark Reading",
   "l": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
@@ -1788,15 +1797,6 @@
   "d": "2026-12-10",
   "ts": 1796899872658,
   "k": "Confirmed breach",
-  "claim": false
- },
- {
-  "t": "International Bank of Commerce says hackers stole customer data before extortion threat",
-  "s": "The Record",
-  "l": "https://therecord.media/texas-bank-cyberattack-ransomware",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
   "claim": false
  }
 ]
