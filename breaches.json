@@ -1,5 +1,14 @@
 [
  {
+  "t": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+  "d": "2026-12-25",
+  "ts": 1798208622584,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
   "t": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
   "s": "The Hacker News",
   "l": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
@@ -1788,15 +1797,6 @@
   "d": "2026-12-10",
   "ts": 1796899872658,
   "k": "Ransomware",
-  "claim": false
- },
- {
-  "t": "KmeX Operation: IMSS Breach Exposes 280M+ Mexican Records",
-  "s": "SOCRadar",
-  "l": "https://socradar.io/blog/kmex-operation-imss-breach-280m-mexican-record/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
   "claim": false
  }
 ]
