@@ -1,5 +1,23 @@
 [
  {
+  "t": "Rogers warns of data breach impacting internet and TV customers",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+  "d": "2026-12-27",
+  "ts": 1798396695658,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Vodafone data breach exposes banking details of some UK customers",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+  "d": "2026-12-27",
+  "ts": 1798396695658,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
   "s": "The Hacker News",
   "l": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -1776,24 +1794,6 @@
   "t": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
   "s": "The Register",
   "l": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
-  "s": "The Register",
-  "l": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Hargreaves Lansdown breach exposes investor details and holdings balances",
-  "s": "The Register",
-  "l": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
   "d": "2026-12-10",
   "ts": 1796899872658,
   "k": "Reported leak",
