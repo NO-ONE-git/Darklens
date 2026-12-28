@@ -1,5 +1,50 @@
 [
  {
+  "t": "Ecuador Registry, eBay, US Sanctions Files, iBUYPOWER, Mouser, Shopify Stores, and Zero-Day Broker",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/ecuador-civil-registry-ebay-ibuypower-mouser/",
+  "d": "2026-12-28",
+  "ts": 1798454025788,
+  "k": "Ransomware",
+  "claim": true
+ },
+ {
+  "t": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+  "d": "2026-12-28",
+  "ts": 1798454025788,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+  "d": "2026-12-28",
+  "ts": 1798454025788,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Blackboard Breach Triggers Global Learning Platform Outage",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+  "d": "2026-12-28",
+  "ts": 1798454025788,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+  "d": "2026-12-28",
+  "ts": 1798454025788,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
   "t": "Rogers warns of data breach impacting internet and TV customers",
   "s": "BleepingComputer",
   "l": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
@@ -1749,51 +1794,6 @@
   "t": "StormStealer Infostealer Hides Payload Inside Playable MP4 Video",
   "s": "Infosecurity Magazine",
   "l": "https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
-  "s": "The Register",
-  "l": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Italy fines security firm €2M for watching the watchmen",
-  "s": "The Register",
-  "l": "https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Foxconn confirms cyberattack as extortion crew demands $15M",
-  "s": "The Register",
-  "l": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Confirmed breach",
-  "claim": true
- },
- {
-  "t": "UK tells public services to stop paying the ransomware racket",
-  "s": "The Register",
-  "l": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Ransomware",
-  "claim": false
- },
- {
-  "t": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
-  "s": "The Register",
-  "l": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
   "d": "2026-12-10",
   "ts": 1796899872658,
   "k": "Reported leak",

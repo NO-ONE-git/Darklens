@@ -1,5 +1,5 @@
 {
- "updated": 1798425023668,
+ "updated": 1798454025788,
  "first_seen": 1795888566340,
  "first_batch": 37,
  "weeks": [
@@ -40,15 +40,15 @@
   },
   {
    "start": "2026-12-28",
-   "stories": 0,
-   "breaches": 0
+   "stories": 1,
+   "breaches": 5
   }
  ],
  "last7": {
-  "stories": 20,
-  "breaches": 62,
+  "stories": 21,
+  "breaches": 67,
   "types": {
-   "Report": 15,
+   "Report": 16,
    "Seizure": 1,
    "Update": 4
   }

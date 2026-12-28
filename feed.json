@@ -1,5 +1,19 @@
 [
  {
+  "t": "Ecuador Registry, eBay, US Sanctions Files, iBUYPOWER, Mouser, Shopify Stores, and Zero-Day Broker",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/ecuador-civil-registry-ebay-ibuypower-mouser/",
+  "k": "Report",
+  "r": "The SOCRadar Dark Web Team observed several notable underground posts this week, including an alleged breach of Ecuador’s Civil Registry with 166 million fingerprint records, a 13.3-million-line eBay database, U.S.",
+  "m": "",
+  "ai": false,
+  "pl": "United States (named in the headline)",
+  "la": 39.87,
+  "lo": -99.51,
+  "d": "2026-12-28",
+  "ts": 1798454025788
+ },
+ {
   "t": "LeaderboardCoup Floods skills.sh With 10,000 Malicious AI Skills",
   "s": "SOCRadar",
   "l": "https://socradar.io/blog/leaderboardcoup-skills-sh-malicious-ai-agent-skills/",
