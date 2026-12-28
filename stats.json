@@ -1,24 +1,24 @@
 {
- "updated": 1798454025788,
+ "updated": 1798492490445,
  "cards": [
   {
    "big": "LATEST",
-   "text": "Ecuador Registry, eBay, US Sanctions Files, iBUYPOWER, Mouser, Shopify Stores, and Zero-Day Broker",
-   "src": "SOCRadar · 2026-12-28"
+   "text": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+   "src": "The Record · 2026-12-28"
   },
   {
-   "big": "21",
+   "big": "19",
    "text": "dark web stories found in the last 7 days",
-   "src": "91 tracked in total · checked 10:33 UTC"
+   "src": "92 tracked in total · checked 21:14 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (16 of 21)",
+   "text": "most common story type this week (14 of 19)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
    "big": "The Hacker News",
-   "text": "source with the most dark web stories this week (6)",
+   "text": "source with the most dark web stories this week (5)",
    "src": "DarkLens bot"
   }
  ]

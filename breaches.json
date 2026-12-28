@@ -1,5 +1,50 @@
 [
  {
+  "t": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+  "s": "The Record",
+  "l": "https://therecord.media/france-cyberattack-ransomware-anubis",
+  "d": "2026-12-28",
+  "ts": 1798492490445,
+  "k": "Ransomware",
+  "claim": true
+ },
+ {
+  "t": "Cyberattack disrupts access to hundreds of scientific journals",
+  "s": "The Record",
+  "l": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+  "d": "2026-12-28",
+  "ts": 1798492490445,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+  "d": "2026-12-28",
+  "ts": 1798492490445,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+  "d": "2026-12-28",
+  "ts": 1798492490445,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Mistral AI discloses breach, asks users to rotate credentials",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+  "d": "2026-12-28",
+  "ts": 1798492490445,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "Ecuador Registry, eBay, US Sanctions Files, iBUYPOWER, Mouser, Shopify Stores, and Zero-Day Broker",
   "s": "SOCRadar",
   "l": "https://socradar.io/blog/ecuador-civil-registry-ebay-ibuypower-mouser/",
@@ -1752,51 +1797,6 @@
   "d": "2026-12-10",
   "ts": 1796899872658,
   "k": "Confirmed breach",
-  "claim": false
- },
- {
-  "t": "DoorDash Hit by AI Attack, Customer Data Breached",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Australia Post Breach Hits Five Million Customers and Staff",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "UK Government Unveils National Cyber Action Plan with Urgent Call to Action",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Ransomware",
-  "claim": false
- },
- {
-  "t": "StormStealer Infostealer Hides Payload Inside Playable MP4 Video",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
   "claim": false
  }
 ]
