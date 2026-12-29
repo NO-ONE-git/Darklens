@@ -1,5 +1,23 @@
 [
  {
+  "t": "Blackboard confirms security breach behind global LMS outage",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+  "d": "2026-12-29",
+  "ts": 1798516135235,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Japan suspends some online services after My Number Portal breach",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+  "d": "2026-12-29",
+  "ts": 1798516135235,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
   "s": "The Record",
   "l": "https://therecord.media/france-cyberattack-ransomware-anubis",
@@ -1779,24 +1797,6 @@
   "d": "2026-12-10",
   "ts": 1796899872658,
   "k": "Ransomware",
-  "claim": false
- },
- {
-  "t": "Ransomware Attacks Hit Record Monthly High in November",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Ransomware",
-  "claim": true
- },
- {
-  "t": "Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/woolworths-attack-personal/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Confirmed breach",
   "claim": false
  }
 ]

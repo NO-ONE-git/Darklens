@@ -1,5 +1,5 @@
 {
- "updated": 1798492490445,
+ "updated": 1798516135235,
  "cards": [
   {
    "big": "LATEST",
@@ -7,18 +7,18 @@
    "src": "The Record · 2026-12-28"
   },
   {
-   "big": "19",
+   "big": "17",
    "text": "dark web stories found in the last 7 days",
-   "src": "92 tracked in total · checked 21:14 UTC"
+   "src": "92 tracked in total · checked 03:48 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (14 of 19)",
+   "text": "most common story type this week (13 of 17)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
    "big": "The Hacker News",
-   "text": "source with the most dark web stories this week (5)",
+   "text": "source with the most dark web stories this week (4)",
    "src": "DarkLens bot"
   }
  ]
