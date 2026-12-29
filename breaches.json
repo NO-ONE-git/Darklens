@@ -1,5 +1,167 @@
 [
  {
+  "t": "The Worst Hacks of 2026",
+  "s": "Wired",
+  "l": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "The Most Active Ransomware Groups of 2026: Qilin, The Gentlemen, n0n and more",
+  "s": "Cyble",
+  "l": "https://cyble.com/blog/most-active-ransomware-groups/",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Ransomware",
+  "claim": true
+ },
+ {
+  "t": "Hackers breached Citrix’s cloud service for managing work devices",
+  "s": "CyberScoop",
+  "l": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Most public safety workers worry about colleagues snooping in sensitive records",
+  "s": "Help Net Security",
+  "l": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Citrix Endpoint Management Cloud Breach Exposes Customer Secrets",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/citrix-endpoint-management-cloud-breach/",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Voided Forum Breach: What Its Private Messages Reveal",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/voided-forum-breach-private-messages/",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+  "s": "The Record",
+  "l": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
+  "t": "Citrix says breach exposed customers’ device management credentials",
+  "s": "The Record",
+  "l": "https://therecord.media/citrix-cyberattack-breach-cloud",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+  "s": "The Record",
+  "l": "https://therecord.media/starlink-hack-vienna-students",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Citrix discloses breach, urges customers to rotate credentials",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Red Hat takes Ansible Galaxy offline following security breach",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Google confirms hackers stole Gemini 4 AI model code in breach",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+  "d": "2026-12-29",
+  "ts": 1798572032779,
+  "k": "Confirmed breach",
+  "claim": true
+ },
+ {
   "t": "Blackboard confirms security breach behind global LMS outage",
   "s": "BleepingComputer",
   "l": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
@@ -1635,168 +1797,6 @@
   "d": "2026-12-11",
   "ts": 1796953572736,
   "k": "Confirmed breach",
-  "claim": false
- },
- {
-  "t": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/",
-  "d": "2026-12-11",
-  "ts": 1796953572736,
-  "k": "Ransomware",
-  "claim": false
- },
- {
-  "t": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
-  "d": "2026-12-11",
-  "ts": 1796953572736,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "HCP Terraform breached, HashiCorp suspends service to contain intrusion",
-  "s": "Help Net Security",
-  "l": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
-  "d": "2026-12-11",
-  "ts": 1796953572736,
-  "k": "Confirmed breach",
-  "claim": false
- },
- {
-  "t": "IIS2Bleed (CVE-2026-145705) Leaks IIS machineKeys, Opens Path to RCE",
-  "s": "SOCRadar",
-  "l": "https://socradar.io/blog/iis2bleed-cve-2026-145705-http-sys-iis-machinekey-leak/",
-  "d": "2026-12-11",
-  "ts": 1796953572736,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gentlemen and Krybit",
-  "s": "SOCRadar",
-  "l": "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/",
-  "d": "2026-12-11",
-  "ts": 1796953572736,
-  "k": "Ransomware",
-  "claim": false
- },
- {
-  "t": "Nestlé confirms data breach after two hacking groups claim responsibility",
-  "s": "The Record",
-  "l": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
-  "d": "2026-12-11",
-  "ts": 1796953572736,
-  "k": "Confirmed breach",
-  "claim": true
- },
- {
-  "t": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
-  "s": "Dark Reading",
-  "l": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
-  "d": "2026-12-11",
-  "ts": 1796953572736,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Emperador Ransomware Attack Spills From One Company to Another",
-  "s": "Dark Reading",
-  "l": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
-  "d": "2026-12-11",
-  "ts": 1796953572736,
-  "k": "Ransomware",
-  "claim": false
- },
- {
-  "t": "Nestlé confirms cyberattack impacting customer, partner data",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-  "d": "2026-12-11",
-  "ts": 1796953572736,
-  "k": "Confirmed breach",
-  "claim": false
- },
- {
-  "t": "Threat hunting with Wazuh: Finding threats that evade detection",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-  "d": "2026-12-11",
-  "ts": 1796953572736,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-  "d": "2026-12-11",
-  "ts": 1796953572736,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-  "d": "2026-12-11",
-  "ts": 1796953572736,
-  "k": "Ransomware",
-  "claim": true
- },
- {
-  "t": "Boston Scientific Notifies Customers About Personal Data Breach",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Confirmed breach",
-  "claim": false
- },
- {
-  "t": "RuneScape Developer Jagex Urges Password Changes After Breach",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/jagex-runescape-breach/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Japanese Power Generation Giant JERA Reveals Breach",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Canada Detects Suspected AI-Enabled Intrusions in Government Networks",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Confirmed breach",
-  "claim": false
- },
- {
-  "t": "Canada Says Export Permit Breach Affected 125,000 Documents",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/",
-  "d": "2026-12-10",
-  "ts": 1796899872658,
-  "k": "Ransomware",
   "claim": false
  }
 ]
