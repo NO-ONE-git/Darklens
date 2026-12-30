@@ -1,5 +1,32 @@
 [
  {
+  "t": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+  "d": "2026-12-30",
+  "ts": 1798615702558,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+  "d": "2026-12-30",
+  "ts": 1798615702558,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+  "d": "2026-12-30",
+  "ts": 1798615702558,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
   "t": "The Worst Hacks of 2026",
   "s": "Wired",
   "l": "https://www.wired.com/story/the-worst-hacks-of-2026/",
@@ -1770,33 +1797,6 @@
   "d": "2026-12-11",
   "ts": 1797009555758,
   "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-  "d": "2026-12-11",
-  "ts": 1797009555758,
-  "k": "Ransomware",
-  "claim": false
- },
- {
-  "t": "Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony",
-  "s": "CyberScoop",
-  "l": "https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/",
-  "d": "2026-12-11",
-  "ts": 1796953572736,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
-  "s": "Infosecurity Magazine",
-  "l": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
-  "d": "2026-12-11",
-  "ts": 1796953572736,
-  "k": "Confirmed breach",
   "claim": false
  }
 ]
