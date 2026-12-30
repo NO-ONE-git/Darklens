@@ -1,5 +1,41 @@
 [
  {
+  "t": "Ansible Galaxy Breach Exposed Admin Credentials and GitHub Tokens",
+  "s": "SOCRadar",
+  "l": "https://socradar.io/blog/ansible-galaxy-breach-collections-github-tokens/",
+  "d": "2026-12-30",
+  "ts": 1798644330006,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+  "s": "The Record",
+  "l": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+  "d": "2026-12-30",
+  "ts": 1798644330006,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Oscar Health Data Breaches Impact 8.1 Million People",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+  "d": "2026-12-30",
+  "ts": 1798644330006,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Apache Software Foundation discloses breach, resets credentials",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+  "d": "2026-12-30",
+  "ts": 1798644330006,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "ezTaxReturn Data Breach Impacts 2.6 Million People",
   "s": "SecurityWeek",
   "l": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
@@ -1758,42 +1794,6 @@
   "t": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
   "s": "The Hacker News",
   "l": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-  "d": "2026-12-11",
-  "ts": 1797009555758,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-  "s": "The Hacker News",
-  "l": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-  "d": "2026-12-11",
-  "ts": 1797009555758,
-  "k": "Confirmed breach",
-  "claim": false
- },
- {
-  "t": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-  "s": "The Hacker News",
-  "l": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-  "d": "2026-12-11",
-  "ts": 1797009555758,
-  "k": "Reported leak",
-  "claim": true
- },
- {
-  "t": "Hackers reportedly breach US Cyber Command, target Pentagon",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-  "d": "2026-12-11",
-  "ts": 1797009555758,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "GitHub says hackers breached 4,300 internal repos in May incident",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
   "d": "2026-12-11",
   "ts": 1797009555758,
   "k": "Reported leak",

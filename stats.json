@@ -1,5 +1,5 @@
 {
- "updated": 1798615702558,
+ "updated": 1798644330006,
  "cards": [
   {
    "big": "LATEST",
@@ -7,18 +7,18 @@
    "src": "Cyble · 2026-12-29"
   },
   {
-   "big": "7",
+   "big": "3",
    "text": "dark web stories found in the last 7 days",
-   "src": "93 tracked in total · checked 07:28 UTC"
+   "src": "93 tracked in total · checked 15:25 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (6 of 7)",
+   "text": "most common story type this week (2 of 3)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
-   "big": "The Hacker News",
-   "text": "source with the most dark web stories this week (3)",
+   "big": "Cyble",
+   "text": "source with the most dark web stories this week (1)",
    "src": "DarkLens bot"
   }
  ]
