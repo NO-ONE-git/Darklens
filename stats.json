@@ -1,23 +1,23 @@
 {
- "updated": 1798682429304,
+ "updated": 1798709976866,
  "cards": [
   {
    "big": "LATEST",
-   "text": "The Most Active Ransomware Groups of 2026: Qilin, The Gentlemen, n0n and more",
-   "src": "Cyble · 2026-12-29"
+   "text": "The identity security blind spots attackers are counting on",
+   "src": "Help Net Security · 2026-12-31"
   },
   {
-   "big": "3",
+   "big": "4",
    "text": "dark web stories found in the last 7 days",
-   "src": "93 tracked in total · checked 02:00 UTC"
+   "src": "94 tracked in total · checked 09:39 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (2 of 3)",
+   "text": "most common story type this week (3 of 4)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
-   "big": "Cyble",
+   "big": "Help Net Security",
    "text": "source with the most dark web stories this week (1)",
    "src": "DarkLens bot"
   }
