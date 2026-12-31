@@ -1,24 +1,24 @@
 {
- "updated": 1798709976866,
+ "updated": 1798738562768,
  "cards": [
   {
    "big": "LATEST",
-   "text": "The identity security blind spots attackers are counting on",
-   "src": "Help Net Security · 2026-12-31"
+   "text": "7 Cybersecurity Predictions for 2027",
+   "src": "Cyble · 2026-12-31"
   },
   {
-   "big": "4",
+   "big": "6",
    "text": "dark web stories found in the last 7 days",
-   "src": "94 tracked in total · checked 09:39 UTC"
+   "src": "96 tracked in total · checked 17:36 UTC"
   },
   {
    "big": "REPORT",
-   "text": "most common story type this week (3 of 4)",
+   "text": "most common story type this week (5 of 6)",
    "src": "Types are guessed from keywords unless AI is enabled"
   },
   {
-   "big": "Help Net Security",
-   "text": "source with the most dark web stories this week (1)",
+   "big": "Cyble",
+   "text": "source with the most dark web stories this week (2)",
    "src": "DarkLens bot"
   }
  ]

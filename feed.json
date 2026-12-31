@@ -1,5 +1,33 @@
 [
  {
+  "t": "7 Cybersecurity Predictions for 2027",
+  "s": "Cyble",
+  "l": "https://cyble.com/blog/7-cybersecurity-predictions-for-2027/",
+  "k": "Report",
+  "r": "In January 2026, Microsoft’s Patch Tuesday fixed 112 of its own vulnerabilities. In October it fixed 1,413 . Software didn’t get 12 times worse in nine months. AI got very good at finding what was already broken.",
+  "m": "",
+  "ai": false,
+  "pl": "China (named in the summary)",
+  "la": 35.44,
+  "lo": 103.77,
+  "d": "2026-12-31",
+  "ts": 1798738562768
+ },
+ {
+  "t": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+  "s": "The Record",
+  "l": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+  "k": "Report",
+  "r": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+  "m": "",
+  "ai": false,
+  "pl": "Italy (named in the headline)",
+  "la": 43.01,
+  "lo": 12.3,
+  "d": "2026-12-31",
+  "ts": 1798738562768
+ },
+ {
   "t": "The identity security blind spots attackers are counting on",
   "s": "Help Net Security",
   "l": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",

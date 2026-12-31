@@ -1,5 +1,77 @@
 [
  {
+  "t": "7 Cybersecurity Predictions for 2027",
+  "s": "Cyble",
+  "l": "https://cyble.com/blog/7-cybersecurity-predictions-for-2027/",
+  "d": "2026-12-31",
+  "ts": 1798738562768,
+  "k": "Ransomware",
+  "claim": false
+ },
+ {
+  "t": "European banks shut off online services as cyberattacks surge",
+  "s": "The Record",
+  "l": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+  "d": "2026-12-31",
+  "ts": 1798738562768,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+  "s": "The Record",
+  "l": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+  "d": "2026-12-31",
+  "ts": 1798738562768,
+  "k": "Ransomware",
+  "claim": true
+ },
+ {
+  "t": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+  "s": "SecurityWeek",
+  "l": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+  "d": "2026-12-31",
+  "ts": 1798738562768,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+  "d": "2026-12-31",
+  "ts": 1798738562768,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Zoho confirms data breach after hackers compromise employee accounts",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+  "d": "2026-12-31",
+  "ts": 1798738562768,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+  "d": "2026-12-31",
+  "ts": 1798738562768,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "Anthropic confirms failed cyberattacks amid Google AI breach",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+  "d": "2026-12-31",
+  "ts": 1798738562768,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "The identity security blind spots attackers are counting on",
   "s": "Help Net Security",
   "l": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
@@ -1724,78 +1796,6 @@
   "l": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
   "d": "2026-12-13",
   "ts": 1797170315038,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-  "s": "The Hacker News",
-  "l": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-  "d": "2026-12-13",
-  "ts": 1797122623019,
-  "k": "Confirmed breach",
-  "claim": false
- },
- {
-  "t": "EVE Online data breach exposes players' real-world identities",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-  "d": "2026-12-13",
-  "ts": 1797122623019,
-  "k": "Reported leak",
-  "claim": true
- },
- {
-  "t": "International Police Take Down Chaos Ransomware, Arrest 4",
-  "s": "Dark Reading",
-  "l": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-  "d": "2026-12-12",
-  "ts": 1797065650568,
-  "k": "Ransomware",
-  "claim": false
- },
- {
-  "t": "Ryanair data breach at payment provider impacts 500,000 passengers",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-  "d": "2026-12-12",
-  "ts": 1797065650568,
-  "k": "Confirmed breach",
-  "claim": false
- },
- {
-  "t": "UK Launches National Cyber Action Plan With World-First Ransomware Payment Ban",
-  "s": "Cyble",
-  "l": "https://cyble.com/blog/uk-national-cyber-action-plan/",
-  "d": "2026-12-11",
-  "ts": 1797009555758,
-  "k": "Ransomware",
-  "claim": true
- },
- {
-  "t": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
-  "s": "Help Net Security",
-  "l": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
-  "d": "2026-12-11",
-  "ts": 1797009555758,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
-  "s": "The Record",
-  "l": "https://therecord.media/runa-britain-gift-card-cyberattacks",
-  "d": "2026-12-11",
-  "ts": 1797009555758,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
-  "s": "The Record",
-  "l": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
-  "d": "2026-12-11",
-  "ts": 1797009555758,
   "k": "Reported leak",
   "claim": false
  }
