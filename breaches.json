@@ -1,5 +1,23 @@
 [
  {
+  "t": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+  "d": "2027-01-01",
+  "ts": 1798803203237,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
+  "t": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+  "d": "2027-01-01",
+  "ts": 1798803203237,
+  "k": "Confirmed breach",
+  "claim": false
+ },
+ {
   "t": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
   "s": "The Hacker News",
   "l": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
@@ -1779,24 +1797,6 @@
   "d": "2026-12-14",
   "ts": 1797284978823,
   "k": "Confirmed breach",
-  "claim": false
- },
- {
-  "t": "Backup is now a security control: Building the 2027 MSP stack",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-  "d": "2026-12-14",
-  "ts": 1797284978823,
-  "k": "Ransomware",
-  "claim": false
- },
- {
-  "t": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-  "s": "BleepingComputer",
-  "l": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-  "d": "2026-12-14",
-  "ts": 1797284978823,
-  "k": "Ransomware",
   "claim": false
  }
 ]
