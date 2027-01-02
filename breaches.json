@@ -1,5 +1,23 @@
 [
  {
+  "t": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+  "d": "2027-01-02",
+  "ts": 1798919140708,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
+  "t": "The biggest cybersecurity and cyberattack stories of 2026",
+  "s": "BleepingComputer",
+  "l": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+  "d": "2027-01-02",
+  "ts": 1798919140708,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
   "t": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
   "s": "The Hacker News",
   "l": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
@@ -1780,23 +1798,5 @@
   "ts": 1797284978823,
   "k": "Confirmed breach",
   "claim": true
- },
- {
-  "t": "MedCom Solutions Data Breach Affects 500,000 People",
-  "s": "SecurityWeek",
-  "l": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
-  "d": "2026-12-14",
-  "ts": 1797284978823,
-  "k": "Reported leak",
-  "claim": false
- },
- {
-  "t": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-  "s": "SecurityWeek",
-  "l": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-  "d": "2026-12-14",
-  "ts": 1797284978823,
-  "k": "Ransomware",
-  "claim": false
  }
 ]
