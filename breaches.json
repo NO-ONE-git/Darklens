@@ -1,5 +1,14 @@
 [
  {
+  "t": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+  "d": "2027-01-02",
+  "ts": 1798874447592,
+  "k": "Reported leak",
+  "claim": true
+ },
+ {
   "t": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
   "s": "BleepingComputer",
   "l": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
@@ -1788,15 +1797,6 @@
   "d": "2026-12-14",
   "ts": 1797284978823,
   "k": "Confirmed breach",
-  "claim": false
- },
- {
-  "t": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-  "s": "The Hacker News",
-  "l": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-  "d": "2026-12-14",
-  "ts": 1797284978823,
-  "k": "Ransomware",
   "claim": false
  }
 ]
