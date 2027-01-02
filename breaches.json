@@ -1,5 +1,14 @@
 [
  {
+  "t": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+  "s": "The Hacker News",
+  "l": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+  "d": "2027-01-02",
+  "ts": 1798900919335,
+  "k": "Reported leak",
+  "claim": false
+ },
+ {
   "t": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
   "s": "The Hacker News",
   "l": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
@@ -1788,15 +1797,6 @@
   "d": "2026-12-14",
   "ts": 1797284978823,
   "k": "Ransomware",
-  "claim": false
- },
- {
-  "t": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-  "s": "The Hacker News",
-  "l": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-  "d": "2026-12-14",
-  "ts": 1797284978823,
-  "k": "Confirmed breach",
   "claim": false
  }
 ]
